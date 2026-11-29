@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Humble satanist finally wins local neighborhood screaming competition with zero demonic help.",
+              "sentence_ru": "Скромный сатанист наконец-то выигрывает местный районный конкурс крика без какой-либо демонической помощи.",
+              "word_form": "Humble"
+            },
+            {
               "sentence": "Even the most arrogant Leo must stay humble when bankruptcy knocks tomorrow.",
               "sentence_ru": "Даже самый заносчивый Лев должен оставаться скромным, когда завтра постучится банкротство.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "I tried to look humble while stepping on my boss's expensive shoes.",
               "sentence_ru": "Я пытался выглядеть скромно, наступая на дорогие туфли моего босса.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Too humble to flex my gold toilet, I just use it quietly.",
-              "sentence_ru": "Слишком скромный, чтобы хвастаться золотым унитазом, я просто пользуюсь им молча.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 997649,
+          "due_tick": 997790,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-26T08:30:15.166232+00:00",
-          "pending_msg": 2132,
+          "last_sent_at": "2026-11-29T07:00:13.394043+00:00",
+          "pending_msg": 2174,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997717,
+      "last_deliver_tick": 997742,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1667,6 +1667,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Why must they always impose their pathetic toxic positivity on my glorious misery?",
+              "sentence_ru": "Почему они вечно должны навязывать свой жалкий токсичный позитив моему великолепному страданию?",
+              "word_form": "impose"
+            },
+            {
               "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
               "sentence_ru": "Я не хотел навязывать тебе свой новый крипто-культ в 3 часа ночи.",
               "word_form": "impose"
@@ -1685,20 +1690,15 @@
               "sentence": "Please don't impose your weird vegan rules on my lunch break.",
               "sentence_ru": "Пожалуйста, не навязывай свои странные веганские правила моему обеденному перерыву.",
               "word_form": "impose"
-            },
-            {
-              "sentence": "This weird psychic tried to impose his cursed crystals on my delivery guy.",
-              "sentence_ru": "Этот странный экстрасенс попытался навязать свои проклятые кристаллы моему курьеру.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 997650,
+          "due_tick": 997790,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-11-26T09:00:14.540742+00:00",
-          "pending_msg": 2135,
+          "last_sent_at": "2026-11-29T07:00:14.549857+00:00",
+          "pending_msg": 2175,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997717,
+      "last_deliver_tick": 997742,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
