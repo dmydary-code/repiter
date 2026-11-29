@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A cheeky Aries will steal the boss's coffee and blame the office ghost tomorrow.",
+              "sentence_ru": "Завтра наглый Овен стыбзит кофе у босса и свалит всё на офисного призрака.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "A cheeky pigeon stole the Pope’s hat during the apocalypse.",
               "sentence_ru": "Наглый голубь украл шляпу Папы Римского во время апокалипсиса.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "That cheeky cat stole my salmon fillet right from the kitchen counter.",
               "sentence_ru": "Этот наглый кот украл мое филе лосося прямо с кухонного стола.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "That cheeky cat who keeps stealing sausages from flat 14 has no respect for the law.",
-              "sentence_ru": "Тот наглый кот, который постоянно ворует сосиски из 14-й квартиры, вообще не уважает закон.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 997650,
+          "due_tick": 997791,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-26T09:00:13.244338+00:00",
-          "pending_msg": 2134,
+          "last_sent_at": "2026-11-29T07:30:18.065705+00:00",
+          "pending_msg": 2176,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997742,
+      "last_deliver_tick": 997743,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1339,6 +1339,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that my talking raccoon should pay half of the rent.",
+              "sentence_ru": "Я придерживаюсь мнения, что мой говорящий енот должен платить половину квартплаты.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that your expensive shoes are my personal toilet.",
               "sentence_ru": "Я придерживаюсь мнения, что твои дорогие туфли — это мой личный туалет.",
               "word_form": "I hold the view that"
@@ -1357,20 +1362,15 @@
               "sentence": "I hold the view that whoever keeps stealing doormats will burn in recycling hell.",
               "sentence_ru": "Я придерживаюсь мнения, что тот, кто продолжает воровать коврики, сгорит в адском переработочном котле.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that whoever keeps throwing garbage from the balcony will eat it.",
-              "sentence_ru": "Я придерживаюсь мнения, что тот, кто продолжает кидать мусор с балкона, сожрет его.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 997651,
+          "due_tick": 997791,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-11-26T09:30:03.149507+00:00",
-          "pending_msg": 2137,
+          "last_sent_at": "2026-11-29T07:30:19.151156+00:00",
+          "pending_msg": 2177,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997742,
+      "last_deliver_tick": 997743,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
