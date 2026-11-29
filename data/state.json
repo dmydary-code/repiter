@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I try to explain to the raccoon why he can't wear my bra.",
+              "sentence_ru": "Я пытаюсь объяснить еноту, почему он не может носить мой лифчик.",
+              "word_form": "try"
+            },
+            {
               "sentence": "Try to look surprised when my ex texts me at 3 AM again.",
               "sentence_ru": "Постарайся сделать вид, что удивлен, когда мой бывший снова пишет мне в 3 часа ночи.",
               "word_form": "Try"
@@ -355,20 +360,15 @@
               "sentence": "I will try to shove this cursed blender up the seller's nose.",
               "sentence_ru": "Я постараюсь засунуть этот проклятый блендер в нос продавцу.",
               "word_form": "try"
-            },
-            {
-              "sentence": "Please try to flush your weird biological experiments down your own toilet, not the shared hallway.",
-              "sentence_ru": "Пожалуйста, попытайтесь смывать свои странные биологические эксперименты в собственный туалет, а не в общий коридор.",
-              "word_form": "try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 997696,
+          "due_tick": 997800,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-27T08:00:04.170852+00:00",
-          "pending_msg": 2146,
+          "last_sent_at": "2026-11-29T12:00:11.062652+00:00",
+          "pending_msg": 2188,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997751,
+      "last_deliver_tick": 997752,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1052,6 +1052,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I will demolish this stupid velvet couch if you do not feed me right now.",
+              "sentence_ru": "Я снесу этот тупой бархатный диван, если ты не покормишь меня прямо сейчас.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "Attention! We will demolish this cursed entrance if nobody stops playing techno at 4 AM.",
               "sentence_ru": "Внимание! Мы снесем этот проклятый подъезд, если никто не перестанет слушать техно в 4 утра.",
               "word_form": "demolish"
@@ -1070,20 +1075,15 @@
               "sentence": "Me and the boys on our way to demolish my ex's new patio.",
               "sentence_ru": "Я и пацаны по пути сносить новое патио моего бывшего.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "I will demolish your new boyfriend just like I demolished that extra large pizza.",
-              "sentence_ru": "Я снесу твоего нового бойфренда точно так же, как уничтожил ту пиццу размера супер-люкс.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 997697,
+          "due_tick": 997800,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-11-27T08:30:22.440091+00:00",
-          "pending_msg": 2149,
+          "last_sent_at": "2026-11-29T12:00:12.217108+00:00",
+          "pending_msg": 2189,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997751,
+      "last_deliver_tick": 997752,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
