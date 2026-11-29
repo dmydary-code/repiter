@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your terrible breath only compounds the disaster of this Monday morning meeting.",
+              "sentence_ru": "Твой ужасный запах изо рта только усугубляет катастрофу этого утреннего совещания в понедельник.",
+              "word_form": "compounds"
+            },
+            {
               "sentence": "My ex built a secret compound for cats, and now he is the mayor of meow.",
               "sentence_ru": "Бывший построил секретный компаунд для котов, и теперь он мэр мяу.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "Locked myself in a secret compound just to avoid paying taxes.",
               "sentence_ru": "Заперся в секретном лагере только чтобы не платить налоги.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "Mutant raccoon built a toxic compound in the mayor's backyard.",
-              "sentence_ru": "Мутант-енот построил токсичное соединение на заднем дворе мэра.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 997651,
+          "due_tick": 997792,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-26T09:30:01.847025+00:00",
-          "pending_msg": 2136,
+          "last_sent_at": "2026-11-29T08:00:23.813315+00:00",
+          "pending_msg": 2178,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997743,
+      "last_deliver_tick": 997744,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -929,6 +929,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I am hiding from your new psycho boyfriend in the darkest backstreets right now.",
+              "sentence_ru": "Я сейчас прячусь от твоего нового психованного бойфренда в самых темных переулках.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "HR uses the backstreets to hunt for new talent because normal people avoid us.",
               "sentence_ru": "Отдел кадров шарахается по трущобам в поисках новых талантов, потому что нормальные люди нас избегают.",
               "word_form": "backstreets"
@@ -947,20 +952,15 @@
               "sentence": "He runs through the backstreets whenever his ex spots him with a new dating app profile.",
               "sentence_ru": "Он бежит через задворки всякий раз, когда бывшая замечает его с новым профилем в тиндере.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "I ran through the dark backstreets while my demons finally caught up.",
-              "sentence_ru": "Я бежал по темным задворкам, пока мои демоны наконец не настигли меня.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 997659,
+          "due_tick": 997792,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-11-26T13:35:55.198088+00:00",
-          "pending_msg": 2139,
+          "last_sent_at": "2026-11-29T08:00:24.980681+00:00",
+          "pending_msg": 2179,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997743,
+      "last_deliver_tick": 997744,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
