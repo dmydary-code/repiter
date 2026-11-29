@@ -665,6 +665,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "The aforementioned raccoon stole my pants and is now running my crypto portfolio.",
+              "sentence_ru": "Вышеупомянутый енот украл мои штаны и теперь управляет моим криптопортфелем.",
+              "word_form": "aforementioned"
+            },
+            {
               "sentence": "The aforementioned degenerate who keeps pissing in the elevator will be fed to feral dogs.",
               "sentence_ru": "Вышеупомянутый дегенерат, который продолжает ссать в лифте, будет скормлен диким собакам.",
               "word_form": "aforementioned"
@@ -683,20 +688,15 @@
               "sentence": "Whoever steals the aforementioned cactus from the lobby will choke on its needles tonight.",
               "sentence_ru": "Тот, кто украдет вышеупомянутый кактус из вестибюля, сегодня подавится его иголками.",
               "word_form": "aforementioned"
-            },
-            {
-              "sentence": "That aforementioned raccoon stole my crypto wallet and is currently fleeing in my Tesla.",
-              "sentence_ru": "Тот самый вышеупомянутый енот украл мой криптокошелек и сейчас сбегает на моей Тесле.",
-              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 997660,
+          "due_tick": 997797,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-26T14:00:09.683927+00:00",
-          "pending_msg": 2140,
+          "last_sent_at": "2026-11-29T10:39:35.421006+00:00",
+          "pending_msg": 2182,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997745,
+      "last_deliver_tick": 997749,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1544,6 +1544,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I managed to wire up my new trap for your new boyfriend at 3 AM.",
+              "sentence_ru": "Я умудрился подключить провода к моей новой ловушке для твоего нового бойфренда в 3 часа ночи.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "I had to wire up the bomb while my therapist was screaming about my childhood.",
               "sentence_ru": "Мне пришлось подсоединить провода к бомбе, пока мой психотерапевт орал про мое детство.",
               "word_form": "wire up"
@@ -1562,20 +1567,15 @@
               "sentence": "I tried to wire up the bomb under my ex's car, but forgot my reading glasses.",
               "sentence_ru": "Я пытался подключить бомбу под машину бывшей, но забыл очки для чтения.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "I need you to wire up the CEO's desk before he fires us all.",
-              "sentence_ru": "Тебе нужно подключить провода на столе гендиректора, пока он нас всех не уволил.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 997694,
+          "due_tick": 997797,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-11-27T07:00:23.523986+00:00",
-          "pending_msg": 2143,
+          "last_sent_at": "2026-11-29T10:39:37.528263+00:00",
+          "pending_msg": 2183,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997745,
+      "last_deliver_tick": 997749,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-29",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
