@@ -91,6 +91,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Feeling slightly psychotic after staring at my ex's new partner's vacation stories for three hours.",
+              "sentence_ru": "Чувствую себя слегка психованной после трех часов разглядывания сторис с отпуска нового партнера моего бывшего.",
+              "word_form": "slightly"
+            },
+            {
               "sentence": "My ex looked slightly less pathetic crying in a dumpster.",
               "sentence_ru": "Мой бывший выглядел слегка менее жалко, рыдая в мусорном контейнере.",
               "word_form": "slightly"
@@ -109,20 +114,15 @@
               "sentence": "The inflatable doll was slightly deflated, but my lonely neighbor didn't even care.",
               "sentence_ru": "Надувная кукла была слегка сдута, но моему одинокому соседу было всё равно.",
               "word_form": "slightly"
-            },
-            {
-              "sentence": "My sanity is slightly frying in this neon hell of regret.",
-              "sentence_ru": "Мой рассудок слегка поджаривается в этом неоновом аду сожалений.",
-              "word_form": "slightly"
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 997743,
+          "due_tick": 997849,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-11-28T07:30:25.078525+00:00",
-          "pending_msg": 2160,
+          "last_sent_at": "2026-11-30T12:30:15.365009+00:00",
+          "pending_msg": 2202,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997800,
+      "last_deliver_tick": 997801,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1257,6 +1257,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, this vibrator woke my dead cat, five stars.",
+              "sentence_ru": "В общем и целом, этот вибратор разбудил моего мертвого кота, пять звезд.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, our new boss is just a walking disaster in a cheap suit.",
               "sentence_ru": "В общем и целом, наш новый босс — просто ходячая катастрофа в дешевом костюме.",
               "word_form": "By and large"
@@ -1275,20 +1280,15 @@
               "sentence": "By and large, your loud midnight karaoke sessions suck, but at least you didn't burn the hallway again.",
               "sentence_ru": "В общем и целом, твои громкие полуночные сессии караоке отстой, но хотя бы ты снова не спалил коридор.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, my exes still think I am a total psycho.",
-              "sentence_ru": "В общем и целом, мои бывшие до сих пор считают меня полным психом.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 997744,
+          "due_tick": 997849,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-11-28T08:00:13.210998+00:00",
-          "pending_msg": 2163,
+          "last_sent_at": "2026-11-30T12:30:16.563564+00:00",
+          "pending_msg": 2203,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997800,
+      "last_deliver_tick": 997801,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
