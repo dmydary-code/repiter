@@ -1,7 +1,7 @@
 {
   "commands_set": true,
   "heartbeat": "2026-11-30",
-  "offset": 71487653,
+  "offset": 71487655,
   "users": {
     "1090554427": {
       "cards": [
@@ -870,12 +870,29 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997802,
+      "last_deliver_tick": 997805,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
       "sent_today": 8,
       "stage": "ready",
+      "tz": "Europe/Moscow",
+      "window": [
+        10,
+        22
+      ]
+    },
+    "5485811880": {
+      "cards": [],
+      "chat_id": 5485811880,
+      "created_at": "2026-11-30T14:49:10.861063+00:00",
+      "lang": null,
+      "last_deliver_tick": null,
+      "max_per_day": 8,
+      "paused": false,
+      "sent_date": "",
+      "sent_today": 0,
+      "stage": "awaiting_lang",
       "tz": "Europe/Moscow",
       "window": [
         10,
@@ -1708,7 +1725,7 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997802,
+      "last_deliver_tick": 997805,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
