@@ -419,6 +419,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Whenever I try to sleep, someone starts drilling the concrete ceiling like a possessed woodpecker.",
+              "sentence_ru": "Всякий раз, когда я пытаюсь уснуть, кто-то начинает сверлить бетонный потолок как одержимый дятел.",
+              "word_form": "Whenever"
+            },
+            {
               "sentence": "Karen brings up her crypto portfolio whenever the printer jams again.",
               "sentence_ru": "Карен заводит разговор про свой криптопортфель всякий раз, когда принтер снова зажевывает бумагу.",
               "word_form": "whenever"
@@ -437,20 +442,15 @@
               "sentence": "My cat aggressively judges me whenever I eat mayonnaise straight from the jar with a spoon.",
               "sentence_ru": "Мой кот агрессивно осуждает меня всякий раз, когда я ем майонез прямо из банки ложкой.",
               "word_form": "whenever"
-            },
-            {
-              "sentence": "Whenever my ex cries, I charge her admission to my pity party.",
-              "sentence_ru": "Всякий раз, когда моя бывшая плачет, я беру с нее плату за вход на мою вечеринку жалости.",
-              "word_form": "Whenever"
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 997698,
+          "due_tick": 997844,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-27T09:00:12.629201+00:00",
-          "pending_msg": 2150,
+          "last_sent_at": "2026-11-30T10:00:11.176962+00:00",
+          "pending_msg": 2192,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997795,
+      "last_deliver_tick": 997796,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1093,6 +1093,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My pet raccoon had to undergo an emergency nose job after sniffing a cactus.",
+              "sentence_ru": "Моему домашнему еноту пришлось перенести экстренную пластику носа после того, как он понюхал кактус.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "My pet raccoon had to undergo a secret surgery to remove stolen diamonds.",
               "sentence_ru": "Моему домашнему еноту пришлось перенести секретную операцию по удалению краденых бриллиантов.",
               "word_form": "to undergo"
@@ -1111,20 +1116,15 @@
               "sentence": "My ex had to undergo emergency plastic surgery after biting my sarcastic tongue off.",
               "sentence_ru": "Моему бывшему пришлось перенести срочную пластическую операцию после того, как он откусил мой язвительный язык.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "My crazy cat had to undergo an exorcism after staring at the blank wall for six hours.",
-              "sentence_ru": "Моему безумному коту пришлось подвергнуться изгнанию дьявола после того, как он шесть часов пялился на пустую стену.",
-              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 997699,
+          "due_tick": 997844,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-11-27T09:30:09.084958+00:00",
-          "pending_msg": 2153,
+          "last_sent_at": "2026-11-30T10:00:12.370805+00:00",
+          "pending_msg": 2193,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997795,
+      "last_deliver_tick": 997796,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
