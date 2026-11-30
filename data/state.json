@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Chad stared at the last donut in the breakroom, weeping plaintively until someone hid it.",
+              "sentence_ru": "Чэд уставился на последний пончик в комнате отдыха, жалобно рыдая, пока кто-то его не спрятал.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "The raccoon barked plaintively at the microwave because the hot pocket was still frozen.",
               "sentence_ru": "Енот жалобно лаял на микроволновку, потому что хот-покет всё ещё был заморожен.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "My cat meows plaintively at 3 AM because your betrayal made him vegan.",
               "sentence_ru": "Мой кот жалобно мяукает в 3 часа ночи, потому что твое предательство сделало его веганом.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Staring at my empty pizza box, I meowed plaintively until my roommate ordered another one.",
-              "sentence_ru": "Глядя на пустую коробку из-под пиццы, я жалобно мяукал, пока сосед не заказал еще одну.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 997697,
+          "due_tick": 997843,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-27T08:30:21.179123+00:00",
-          "pending_msg": 2148,
+          "last_sent_at": "2026-11-30T09:56:44.957975+00:00",
+          "pending_msg": 2190,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997765,
+      "last_deliver_tick": 997795,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1380,6 +1380,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me that mutant pigeons have successfully seized control of the Pentagon.",
+              "sentence_ru": "Мне кажется, что мутировавшие голуби успешно захватили контроль над Пентагоном.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me my sanity left this room hours ago.",
               "sentence_ru": "Мне кажется, мой рассудок покинул эту комнату еще несколько часов назад.",
               "word_form": "It seems to me"
@@ -1398,20 +1403,15 @@
               "sentence": "It seems to me that my sanity is finally checking out of this hotel.",
               "sentence_ru": "Мне кажется, что мой рассудок окончательно съезжает из этого отеля.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me that your cat is plotting a bloody coup again.",
-              "sentence_ru": "Мне кажется, что твой кот снова замышляет кровавый переворот.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 997698,
+          "due_tick": 997843,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-11-27T09:00:14.378261+00:00",
-          "pending_msg": 2151,
+          "last_sent_at": "2026-11-30T09:56:46.533409+00:00",
+          "pending_msg": 2191,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997765,
+      "last_deliver_tick": 997795,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
