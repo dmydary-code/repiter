@@ -460,6 +460,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I set my heart on stealing the Mona Lisa, even if guards bite my legs off.",
+              "sentence_ru": "Я страстно возжелал украсть Мону Лизу, даже если охранники отгрызут мне ноги.",
+              "word_form": "set my heart on"
+            },
+            {
               "sentence": "He set his heart on stealing my last nugget, so I had to feed him to the raccoons.",
               "sentence_ru": "Он страстно возжелал украсть мой последний наггетс, так что мне пришлось скормить его енотам.",
               "word_form": "set his heart on"
@@ -478,20 +483,15 @@
               "sentence": "You set your heart on that dead pigeon, but I flushed it down the toilet.",
               "sentence_ru": "Ты так страстно желала этого дохлого голубя, но я смыл его в унитаз.",
               "word_form": "set your heart on"
-            },
-            {
-              "sentence": "I set my heart on stealing the Mona Lisa, even if it means licking all the lasers.",
-              "sentence_ru": "Я страстно возжелал украсть Мону Лизу, даже если придётся облизать все лазеры.",
-              "word_form": "set my heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 997699,
+          "due_tick": 997845,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-27T09:30:07.515704+00:00",
-          "pending_msg": 2152,
+          "last_sent_at": "2026-11-30T10:30:13.831488+00:00",
+          "pending_msg": 2194,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997796,
+      "last_deliver_tick": 997797,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -970,6 +970,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mars in Gemini makes your toxic gossip hit the group chat with deadly precision tomorrow.",
+              "sentence_ru": "Марс в Близнецах сделает так, что завтра твои токсичные сплетни прилетять в чат с убойной точностью.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "My talking toaster spreads juicy gossip about the microwave's torrid affair with the blender.",
               "sentence_ru": "Мой говорящий тостер распускает сочные сплетни о бурной интрижке микроволновки с блендером.",
               "word_form": "gossip"
@@ -988,20 +993,15 @@
               "sentence": "This vacuum cleaner sucks up dirt worse than my neighbors gossip about my new leather pants.",
               "sentence_ru": "Этот пылесос всасывает грязь хуже, чем мои соседи сплетничают о моих новых кожаных штанах.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "Granny drinks tea and spreads wild gossip about neighborhood dogs.",
-              "sentence_ru": "Бабушка пьет чай и распускает дикие сплетни о соседских собаках.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 997700,
+          "due_tick": 997845,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-11-27T10:00:34.894151+00:00",
-          "pending_msg": 2155,
+          "last_sent_at": "2026-11-30T10:30:15.116315+00:00",
+          "pending_msg": 2195,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1708,11 +1708,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997796,
+      "last_deliver_tick": 997797,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-11-30",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
