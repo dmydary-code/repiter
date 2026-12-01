@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A cheeky raccoon stole my toupee and wore it to a job interview.",
+              "sentence_ru": "Наглый енот украл мой парик и надел его на собеседование.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "A cheeky Aries will steal the boss's coffee and blame the office ghost tomorrow.",
               "sentence_ru": "Завтра наглый Овен стыбзит кофе у босса и свалит всё на офисного призрака.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "That cheeky cat stole my last chicken nugget and winked at me.",
               "sentence_ru": "Этот наглый кот украл мой последний куриный наггетс и подмигнул мне.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "That cheeky cat stole my salmon fillet right from the kitchen counter.",
-              "sentence_ru": "Этот наглый кот украл мое филе лосося прямо с кухонного стола.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 997791,
+          "due_tick": 997901,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-29T07:30:18.065705+00:00",
-          "pending_msg": 2176,
+          "last_sent_at": "2026-12-01T14:30:05.158411+00:00",
+          "pending_msg": 2220,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997852,
+      "last_deliver_tick": 997853,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I steal fish from the rich and hide in dark backstreets.",
+              "sentence_ru": "Я ворую рыбу у богачей и прячусь в темных трущобах.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "I am hiding from your new psycho boyfriend in the darkest backstreets right now.",
               "sentence_ru": "Я сейчас прячусь от твоего нового психованного бойфренда в самых темных переулках.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "My ex-wife's new boyfriend lives in shady backstreets and eats damp drywall.",
               "sentence_ru": "Новый парень моей бывшей жены живет в темных переулках и ест сырой гипсокартон.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "He runs through the backstreets whenever his ex spots him with a new dating app profile.",
-              "sentence_ru": "Он бежит через задворки всякий раз, когда бывшая замечает его с новым профилем в тиндере.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 997792,
+          "due_tick": 997901,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-11-29T08:00:24.980681+00:00",
-          "pending_msg": 2179,
+          "last_sent_at": "2026-12-01T14:30:06.262081+00:00",
+          "pending_msg": 2221,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997852,
+      "last_deliver_tick": 997853,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
