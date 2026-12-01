@@ -583,6 +583,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A lazy ghost never lifts a finger in the house, leaving all the poltergeist chores to his stressed wife.",
+              "sentence_ru": "Ленивый призрак никогда не ударяет палец о палец по дому, оставляя всю полтергейст-рутину своей задерганной жене.",
+              "word_form": "lifts a finger in the house"
+            },
+            {
               "sentence": "My lazy roommate never lifts a finger in the house, except to summon pizza.",
               "sentence_ru": "Мой ленивый соседик палец о палец не ударяет в доме, разве что чтобы заказать пиццу.",
               "word_form": "lifts a finger in the house"
@@ -601,20 +606,15 @@
               "sentence": "A resurrected cat never lifts a finger in the house, leaving all occult chores to witches.",
               "sentence_ru": "Воскресший кот никогда не ударяет палец о палец по дому, оставляя все оккультные дела ведьмам.",
               "word_form": "lifts a finger in the house"
-            },
-            {
-              "sentence": "You never lifts a finger in the house, but now you want my attention at 3 AM?",
-              "sentence_ru": "Ты никогда не ударял палец о палец дома, а теперь хочешь моего внимания в 3 часа ночи?",
-              "word_form": "lifts a finger in the house"
             }
           ],
           "created_at": "2026-08-30T18:34:08.277035+00:00",
-          "due_tick": 997746,
+          "due_tick": 997896,
           "id": "4063be8339",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-28T09:00:10.525527+00:00",
-          "pending_msg": 2166,
+          "last_sent_at": "2026-12-01T12:00:25.079321+00:00",
+          "pending_msg": 2210,
           "reps": 0,
           "step": 0,
           "word": "lifts a finger in the house",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997847,
+      "last_deliver_tick": 997848,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Human, adjust my food bowl before I mathematically destroy your favorite shoes.",
+              "sentence_ru": "Человек, настрой мою миску с едой, пока я математически не уничтожил твои любимые туфли.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "I had to adjust my tinfoil hat so the alien Wi-Fi stopped stealing my thoughts.",
               "sentence_ru": "Мне пришлось поправить шапочку из фольги, чтобы инопланетный вайфай перестал воровать мои мысли.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "Please adjust your attitude before HR adjusts your employment status permanently.",
               "sentence_ru": "Пожалуйста, настрой свой настрой, пока отдел кадров окончательно не настроил твой статус безработного.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "Tomorrow you must adjust your astral GPS so you don't accidentally drive straight into Hell.",
-              "sentence_ru": "Завтра ты должен настроить свой астральный GPS, чтобы случайно не заехать прямо в ад.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 997747,
+          "due_tick": 997896,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-11-28T09:30:25.627264+00:00",
-          "pending_msg": 2169,
+          "last_sent_at": "2026-12-01T12:00:26.151666+00:00",
+          "pending_msg": 2211,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997847,
+      "last_deliver_tick": 997848,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
