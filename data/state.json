@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mutated raccoons successfully built a toxic compound out of stolen energy drinks and nuclear waste.",
+              "sentence_ru": "Мутировавшие еноты успешно построили токсичный компаунд из украденных энергетиков и ядерных отходов.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "Your terrible breath only compounds the disaster of this Monday morning meeting.",
               "sentence_ru": "Твой ужасный запах изо рта только усугубляет катастрофу этого утреннего совещания в понедельник.",
               "word_form": "compounds"
@@ -191,20 +196,15 @@
               "sentence": "I dropped this toxic compound in my ex's mailbox, 5 stars for effectiveness.",
               "sentence_ru": "Я уронил это токсичное вещество в почтовый ящик бывшего, 5 звезд за эффективность.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "Locked myself in a secret compound just to avoid paying taxes.",
-              "sentence_ru": "Заперся в секретном лагере только чтобы не платить налоги.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 997792,
+          "due_tick": 997902,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-29T08:00:23.813315+00:00",
-          "pending_msg": 2178,
+          "last_sent_at": "2026-12-01T15:00:25.510303+00:00",
+          "pending_msg": 2222,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997853,
+      "last_deliver_tick": 997854,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that my dog shits specifically on your doormat.",
+              "sentence_ru": "Трудно отрицать, что моя собака гадит исключительно на твой коврик.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that I ate my therapist's cat.",
               "sentence_ru": "Трудно отрицать, что я сожрал кота своего психотерапевта.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that I puked in your expensive shoes.",
               "sentence_ru": "Было бы трудно отрицать, что я блеванул в твои дорогие туфли.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that Satan makes the best damn pancakes in Hell.",
-              "sentence_ru": "Трудно отрицать, что Сатана готовит самые охеренные блинчики в Аду.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 997793,
+          "due_tick": 997902,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-29T08:30:11.524204+00:00",
-          "pending_msg": 2181,
+          "last_sent_at": "2026-12-01T15:00:26.712369+00:00",
+          "pending_msg": 2223,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997853,
+      "last_deliver_tick": 997854,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
