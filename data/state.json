@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop crying about cheap food, human, we are rolling in money and I demand gold-plated tuna!",
+              "sentence_ru": "Хватит ныть из-за дешевой еды, человек, мы купаемся в деньгах, и я требую тунец в позолоте!",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "Our CEO is rolling in money, yet we still use toilet paper that is basically sandpaper.",
               "sentence_ru": "Наш гендиректор купается в деньгах, а мы всё еще пользуемся туалетной бумагой, которая по сути является наждачкой.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "My cat is rolling in money after selling his bathwater to simps.",
               "sentence_ru": "Мой кот купается в деньгах после продажи воды из своей ванны симпатягам.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "Our neighbor is rolling in money, yet he still steals toilet paper from the lobby.",
-              "sentence_ru": "Наш сосед купается в деньгах, но до сих пор ворует туалетную бумагу из холла.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 997747,
+          "due_tick": 997897,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-28T09:30:24.199276+00:00",
-          "pending_msg": 2168,
+          "last_sent_at": "2026-12-01T12:30:23.458585+00:00",
+          "pending_msg": 2212,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997848,
+      "last_deliver_tick": 997849,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1602,6 +1602,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your ex's cheap car will seize up on the highway while you're driving past with your hot new millionaire partner.",
+              "sentence_ru": "Дешёвая тачка твоего бывшего заглохнет на шоссе, пока ты будешь проезжать мимо со своим горячим новым партнёром-миллионером.",
+              "word_form": "seize up"
+            },
+            {
               "sentence": "If neighbor's stolen wheelchair will seize up again in the hallway, I'll melt it down.",
               "sentence_ru": "Если украденная инвалидка соседа снова заклинит в коридоре, я её переплавлю.",
               "word_form": "seize up"
@@ -1620,20 +1625,15 @@
               "sentence": "My brain tends to seize up whenever HR asks me about my five-year plan.",
               "sentence_ru": "Мой мозг обычно заклинивает, когда кадровичка спрашивает меня про пятилетний план.",
               "word_form": "seize up"
-            },
-            {
-              "sentence": "My brain tends to seize up whenever my toxic ex tries to flirt.",
-              "sentence_ru": "Мой мозг обычно заклинивает, когда мой токсичный бывший пытается флиртовать.",
-              "word_form": "seize up"
             }
           ],
           "created_at": "2026-08-29T12:05:26.408952+00:00",
-          "due_tick": 997748,
+          "due_tick": 997897,
           "id": "b7d191b063",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-11-28T10:00:17.339813+00:00",
-          "pending_msg": 2171,
+          "last_sent_at": "2026-12-01T12:30:24.936118+00:00",
+          "pending_msg": 2213,
           "reps": 0,
           "step": 0,
           "word": "to seize up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997848,
+      "last_deliver_tick": 997849,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
