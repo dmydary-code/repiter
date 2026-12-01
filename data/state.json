@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A humble goblin accidentally overthrew the corrupt parliament using only a rusty spoon.",
+              "sentence_ru": "Скромный гоблин случайно свергнул коррумпированный парламент, используя только ржавую ложку.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "Humble satanist finally wins local neighborhood screaming competition with zero demonic help.",
               "sentence_ru": "Скромный сатанист наконец-то выигрывает местный районный конкурс крика без какой-либо демонической помощи.",
               "word_form": "Humble"
@@ -27,20 +32,15 @@
               "sentence": "Even my cat looks at me like I'm too humble to date her.",
               "sentence_ru": "Даже моя кошка смотрит на меня так, будто я слишком скромный, чтобы с ней встречаться.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "I tried to look humble while stepping on my boss's expensive shoes.",
-              "sentence_ru": "Я пытался выглядеть скромно, наступая на дорогие туфли моего босса.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 997790,
+          "due_tick": 997900,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-29T07:00:13.394043+00:00",
-          "pending_msg": 2174,
+          "last_sent_at": "2026-12-01T14:00:12.185354+00:00",
+          "pending_msg": 2218,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997851,
+      "last_deliver_tick": 997852,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1356,6 +1356,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that pineapple on pizza is a crime punishable by exile to Siberia.",
+              "sentence_ru": "Я придерживаюсь мнения, что ананасы на пицце — это преступление, караемое ссылкой в Сибирь.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that my talking raccoon should pay half of the rent.",
               "sentence_ru": "Я придерживаюсь мнения, что мой говорящий енот должен платить половину квартплаты.",
               "word_form": "I hold the view that"
@@ -1374,20 +1379,15 @@
               "sentence": "I hold the view that stealing my lunch from the shared fridge makes you a complete psychopath.",
               "sentence_ru": "Я придерживаюсь мнения, что кража моего обеда из общего холодильника делает тебя конченым психопатом.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that whoever keeps stealing doormats will burn in recycling hell.",
-              "sentence_ru": "Я придерживаюсь мнения, что тот, кто продолжает воровать коврики, сгорит в адском переработочном котле.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 997791,
+          "due_tick": 997900,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-11-29T07:30:19.151156+00:00",
-          "pending_msg": 2177,
+          "last_sent_at": "2026-12-01T14:00:13.490979+00:00",
+          "pending_msg": 2219,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997851,
+      "last_deliver_tick": 997852,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
