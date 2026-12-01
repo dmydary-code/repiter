@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That garbage celebrity endorsement for crypto made my neighbor lose all his rent money.",
+              "sentence_ru": "Эта дебильная реклама криптовалюты со звездой заставила моего соседа проиграть все деньги на аренду.",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "That creepy celebrity endorsement for rat poison by apartment 42 is ruining our hallway vibes.",
               "sentence_ru": "Эта жуткая реклама крысиного яда со звездой от 42-й квартиры портит атмосферу в нашем коридоре.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "This cream smells like hot garbage, but the celebrity endorsement made me buy it anyway.",
               "sentence_ru": "Этот крем воняет тухлыми помоями, но реклама со звездой всё равно заставила меня его купить.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "This cream smells like hot garbage, but the celebrity endorsement made me buy three jars.",
-              "sentence_ru": "Этот крем воняет как помойка, но реклама со звездой заставила меня купить три банки.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 997745,
+          "due_tick": 997895,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-28T08:30:23.539493+00:00",
-          "pending_msg": 2164,
+          "last_sent_at": "2026-12-01T11:55:14.367622+00:00",
+          "pending_msg": 2208,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997807,
+      "last_deliver_tick": 997847,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your life plan of eating my food is altogether stupid, human.",
+              "sentence_ru": "Твой жизненный план есть мою еду в целом тупой, человечишка.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "I lost my mind altogether when you blocked me at 3 AM.",
               "sentence_ru": "Я вообще потерял рассудок, когда ты заблокировала меня в три часа ночи.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "Mutant raccoons stole 400 nuclear warheads and vanished altogether into the sewers.",
               "sentence_ru": "Еноты-мутанты украли 400 ядерных боеголовок и полностью испарились в канализации.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "The wig caught fire, my cat bit the courier, and altogether it was a five-star delivery.",
-              "sentence_ru": "Парик вспыхнул, кот укусил курьера, и в целом это была доставка на пять звезд.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 997746,
+          "due_tick": 997895,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-11-28T09:00:11.704383+00:00",
-          "pending_msg": 2167,
+          "last_sent_at": "2026-12-01T11:55:15.753221+00:00",
+          "pending_msg": 2209,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997807,
+      "last_deliver_tick": 997847,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-01",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
