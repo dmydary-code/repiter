@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Local cats try to overthrow the mayor using heavily armed pigeons.",
+              "sentence_ru": "Местные коты пытаются свергнуть мэра с помощью вооруженных до зубов голубей.",
+              "word_form": "try"
+            },
+            {
               "sentence": "I try to explain to the raccoon why he can't wear my bra.",
               "sentence_ru": "Я пытаюсь объяснить еноту, почему он не может носить мой лифчик.",
               "word_form": "try"
@@ -355,20 +360,15 @@
               "sentence": "I still try to forget how your betrayal tastes, but the poison lingers.",
               "sentence_ru": "Я всё ещё пытаюсь забыть, каково твоё предательство на вкус, но яд всё еще во мне.",
               "word_form": "try"
-            },
-            {
-              "sentence": "I will try to shove this cursed blender up the seller's nose.",
-              "sentence_ru": "Я постараюсь засунуть этот проклятый блендер в нос продавцу.",
-              "word_form": "try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 997800,
+          "due_tick": 997944,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-29T12:00:11.062652+00:00",
-          "pending_msg": 2188,
+          "last_sent_at": "2026-12-02T12:00:01.897615+00:00",
+          "pending_msg": 2232,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997895,
+      "last_deliver_tick": 997896,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-02",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me that your cat is plotting a bloody revolution against the toaster.",
+              "sentence_ru": "Мне кажется, что твой кот замышляет кровавую революцию против тостера.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me that mutant pigeons have successfully seized control of the Pentagon.",
               "sentence_ru": "Мне кажется, что мутировавшие голуби успешно захватили контроль над Пентагоном.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me that your ex will crash into a tree tomorrow.",
               "sentence_ru": "Мне кажется, что твой бывший завтра врежется в дерево.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me that my sanity is finally checking out of this hotel.",
-              "sentence_ru": "Мне кажется, что мой рассудок окончательно съезжает из этого отеля.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 997843,
+          "due_tick": 997944,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-11-30T09:56:46.533409+00:00",
-          "pending_msg": 2191,
+          "last_sent_at": "2026-12-02T12:00:03.156863+00:00",
+          "pending_msg": 2233,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997895,
+      "last_deliver_tick": 997896,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-02",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
