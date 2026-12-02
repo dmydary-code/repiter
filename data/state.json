@@ -1,6 +1,6 @@
 {
   "commands_set": true,
-  "heartbeat": "2026-12-01",
+  "heartbeat": "2026-12-02",
   "offset": 71487655,
   "users": {
     "1090554427": {
@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Her sudden refusal to share her fries will completely devastate my entire existence.",
+              "sentence_ru": "Ее внезапный отказ поделиться картошкой фри полностью опустошит все мое существование.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "My ex tried to devastate my life, but I just ordered a pizza instead.",
               "sentence_ru": "Моя бывшая попыталась разрушить мою жизнь, но я просто заказал пиццу.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "My cat didn't just ruin the couch, she decided to devastate my entire life.",
               "sentence_ru": "Мой кот не просто испортил диван, он решил опустошить всю мою жизнь.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "I will totally devastate this expensive sofa if you do not give me salmon right now.",
-              "sentence_ru": "Я тотально разнесу этот дорогой диван, если ты не дашь мне лосося прямо сейчас.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 997793,
+          "due_tick": 997940,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-29T08:30:10.423584+00:00",
-          "pending_msg": 2180,
+          "last_sent_at": "2026-12-02T10:05:23.544814+00:00",
+          "pending_msg": 2224,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997859,
+      "last_deliver_tick": 997892,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-01",
-      "sent_today": 8,
+      "sent_date": "2026-12-02",
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Cyborg rats wire up the city hall to a giant blender.",
+              "sentence_ru": "Крысы-киборги подключают мэрию к гигантскому блендеру.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "I managed to wire up my new trap for your new boyfriend at 3 AM.",
               "sentence_ru": "Я умудрился подключить провода к моей новой ловушке для твоего нового бойфренда в 3 часа ночи.",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "Cyborg rats wire up the mayor to a giant disco ball.",
               "sentence_ru": "Кибернетические крысы подключают мэра проводами к гигантскому диско-шару.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "I tried to wire up the bomb under my ex's car, but forgot my reading glasses.",
-              "sentence_ru": "Я пытался подключить бомбу под машину бывшей, но забыл очки для чтения.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 997797,
+          "due_tick": 997940,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-11-29T10:39:37.528263+00:00",
-          "pending_msg": 2183,
+          "last_sent_at": "2026-12-02T10:05:24.769970+00:00",
+          "pending_msg": 2225,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997859,
+      "last_deliver_tick": 997892,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-01",
-      "sent_today": 8,
+      "sent_date": "2026-12-02",
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
