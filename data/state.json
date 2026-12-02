@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My talking toaster tried to discorage me from eating its burnt toast.",
+              "sentence_ru": "Мой говорящий тостер пытался отговорить меня есть его подгоревший хлеб.",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "Please do not discorage our weird neighbors from sacrificing their plastic flamingos to Satan.",
               "sentence_ru": "Пожалуйста, не отговаривайте наших странных соседей приносить в жертву Сатане их пластиковых фламинго.",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "I know I said we're over, but please don't discorage my midnight texts with silence.",
               "sentence_ru": "Я знаю, что мы расстались, но, пожалуйста, не отбивай охогу отвечать на мои ночные СМС молчанием.",
               "word_form": "discorage"
-            },
-            {
-              "sentence": "Local wizards discorage teenagers from summoning demons before finishing their homework.",
-              "sentence_ru": "Местные волшебники отговаривают подростков вызывать демонов до окончания уроков.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 997798,
+          "due_tick": 997942,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-29T11:00:04.031688+00:00",
-          "pending_msg": 2184,
+          "last_sent_at": "2026-12-02T11:00:08.019981+00:00",
+          "pending_msg": 2228,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997893,
+      "last_deliver_tick": 997894,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-02",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Our sales manager managed to flourish even while stealing office snacks every single day.",
+              "sentence_ru": "Наш менеджер по продажам умудрялся процветать, даже воруя офисные снеки каждый божий день.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "Stolen radioactive hamsters help local mafia bosses flourish in downtown Miami.",
               "sentence_ru": "Украденные радиоактивные хомяки помогают боссам местной мафии процветать в центре Майами.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "I flourish on the chaos of your ruined carpets.",
               "sentence_ru": "Я процветаю на хаосе твоих испорченных ковров.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "My ex said I would fail, yet here I flourish on pure spite and iced coffee.",
-              "sentence_ru": "Мой бывший говорил, что я потерплю неудачу, но вот я процветаю на чистой злости и холодном кофе.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 997799,
+          "due_tick": 997942,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-11-29T11:30:21.842528+00:00",
-          "pending_msg": 2187,
+          "last_sent_at": "2026-12-02T11:00:11.034924+00:00",
+          "pending_msg": 2229,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997893,
+      "last_deliver_tick": 997894,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-02",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
