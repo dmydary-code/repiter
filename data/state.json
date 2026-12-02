@@ -419,6 +419,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Whenever I hear that damned song, my sanity simply packs its bags and leaves.",
+              "sentence_ru": "Всякий раз, когда я слышу эту проклятую песню, мой рассудок просто собирает вещи и уходит.",
+              "word_form": "Whenever"
+            },
+            {
               "sentence": "Whenever I try to sleep, someone starts drilling the concrete ceiling like a possessed woodpecker.",
               "sentence_ru": "Всякий раз, когда я пытаюсь уснуть, кто-то начинает сверлить бетонный потолок как одержимый дятел.",
               "word_form": "Whenever"
@@ -437,20 +442,15 @@
               "sentence": "I post my cringe selfies whenever I need validation from strangers.",
               "sentence_ru": "Я выкладываю свои кринжовые селфи всякий раз, когда мне нужно одобрение незнакомцев.",
               "word_form": "whenever"
-            },
-            {
-              "sentence": "My cat aggressively judges me whenever I eat mayonnaise straight from the jar with a spoon.",
-              "sentence_ru": "Мой кот агрессивно осуждает меня всякий раз, когда я ем майонез прямо из банки ложкой.",
-              "word_form": "whenever"
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 997844,
+          "due_tick": 997946,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-30T10:00:11.176962+00:00",
-          "pending_msg": 2192,
+          "last_sent_at": "2026-12-02T13:00:19.520080+00:00",
+          "pending_msg": 2236,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997897,
+      "last_deliver_tick": 997898,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-02",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop spreading toxic gossip in the house chat and go clean your cat's litter box!",
+              "sentence_ru": "Хватит распространять токсичные сплетни в домовом чате и иди почисти кошачий лоток!",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Mars in Gemini makes your toxic gossip hit the group chat with deadly precision tomorrow.",
               "sentence_ru": "Марс в Близнецах сделает так, что завтра твои токсичные сплетни прилетять в чат с убойной точностью.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Mars in Gemini makes your toxic gossip hit harder than cheap tequila tomorrow.",
               "sentence_ru": "Марс в Близнецах сделает твои токсичные сплетни мощнее дешевой текилы завтра.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "This vacuum cleaner sucks up dirt worse than my neighbors gossip about my new leather pants.",
-              "sentence_ru": "Этот пылесос всасывает грязь хуже, чем мои соседи сплетничают о моих новых кожаных штанах.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 997845,
+          "due_tick": 997946,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-11-30T10:30:15.116315+00:00",
-          "pending_msg": 2195,
+          "last_sent_at": "2026-12-02T13:00:20.594261+00:00",
+          "pending_msg": 2237,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997897,
+      "last_deliver_tick": 997898,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-02",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
