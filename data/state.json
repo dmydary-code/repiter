@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex tried to undermine my new relationship by sending my mom naked photos of my cat.",
+              "sentence_ru": "Мой бывший попытался подорвать мои новые отношения, прислав маме голые фотки моего кота.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Who keeps trying to undermine the elevator floor with a rusty spoon?",
               "sentence_ru": "Кто постоянно пытается подкопать пол в лифте ржавой ложкой?",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "Karen tried to undermine my authority by stapling my coffee mug to the ceiling.",
               "sentence_ru": "Карен попыталась подорвать мой авторитет, пристеплерв мою кружку с кофе к потолку.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "Mutant moles try to undermine the president's toilet with tactical nukes.",
-              "sentence_ru": "Кроты-мутанты пытаются подорвать унитаз президента тактическими ядерными боеголовками.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 997799,
+          "due_tick": 997943,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-29T11:30:20.561052+00:00",
-          "pending_msg": 2186,
+          "last_sent_at": "2026-12-02T11:30:17.612867+00:00",
+          "pending_msg": 2230,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997894,
+      "last_deliver_tick": 997895,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-02",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Me and the boys on our way to demolish my ex's new smart house.",
+              "sentence_ru": "Я и пацаны едем сносить новый умный дом моего бывшего.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "I will demolish this stupid velvet couch if you do not feed me right now.",
               "sentence_ru": "Я снесу этот тупой бархатный диван, если ты не покормишь меня прямо сейчас.",
               "word_form": "demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "Chad is going to demolish the entire conference room because his PowerPoint didn't load.",
               "sentence_ru": "Чад собирается снести всю переговорку, потому что у него не загрузилась презентация.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "Me and the boys on our way to demolish my ex's new patio.",
-              "sentence_ru": "Я и пацаны по пути сносить новое патио моего бывшего.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 997800,
+          "due_tick": 997943,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-11-29T12:00:12.217108+00:00",
-          "pending_msg": 2189,
+          "last_sent_at": "2026-12-02T11:30:21.469597+00:00",
+          "pending_msg": 2231,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997894,
+      "last_deliver_tick": 997895,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-02",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
