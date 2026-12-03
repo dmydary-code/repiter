@@ -747,6 +747,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I was profoundly offended when these ugly shoes fell apart after one puddle.",
+              "sentence_ru": "Я был глубоко оскорблен, когда эти уродливые туфли развалились после одной лужи.",
+              "word_form": "profoundly"
+            },
+            {
               "sentence": "I am profoundly sorry that I traded our cat for a bottle of tequila.",
               "sentence_ru": "Я глубоко сожалею, что обменял нашего кота на бутылку текилы.",
               "word_form": "profoundly"
@@ -765,20 +770,15 @@
               "sentence": "You are profoundly stupid if you think I will eat this cheap grocery store brand.",
               "sentence_ru": "Ты глубоко тупа, если думаешь, что я буду есть этот дешевый супермаркетный бренд.",
               "word_form": "profoundly"
-            },
-            {
-              "sentence": "I was profoundly disappointed when my sex doll started snoring louder than my ex.",
-              "sentence_ru": "Я был глубоко разочарован, когда моя секс-кукла начала храпеть громче моей бывшей.",
-              "word_form": "profoundly"
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 997847,
+          "due_tick": 997994,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-30T11:30:14.538324+00:00",
-          "pending_msg": 2198,
+          "last_sent_at": "2026-12-03T13:00:03.000178+00:00",
+          "pending_msg": 2242,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997945,
+      "last_deliver_tick": 997946,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1233,6 +1233,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Aries, the stars say your ex will haunt you now and then, so stock up on garlic.",
+              "sentence_ru": "Овны, звезды говорят, что ваш бывший будет преследовать вас время от времени, так что запаситесь чесноком.",
+              "word_form": "now and then"
+            },
+            {
               "sentence": "Aries, the stars advise you to check your ex's trash now and then, just to feel alive.",
               "sentence_ru": "Овны, звезды советуют вам время от времени заглядывать в мусорку вашего бывшего, просто чтобы почувствовать себя живым.",
               "word_form": "now and then"
@@ -1251,20 +1256,15 @@
               "sentence": "My ex drops by now and then just to check if my plant is still dead.",
               "sentence_ru": "Мой бывший заглядывает время от времени, просто проверить, не ожил ли мой цветок.",
               "word_form": "now and then"
-            },
-            {
-              "sentence": "I post thirst traps now and then just to check if my ex is still crying.",
-              "sentence_ru": "Я выкладываю провокационные фото время от времени, просто чтобы проверить, плачет ли еще мой бывший.",
-              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 997848,
+          "due_tick": 997994,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-11-30T12:00:15.603866+00:00",
-          "pending_msg": 2201,
+          "last_sent_at": "2026-12-03T13:00:12.891685+00:00",
+          "pending_msg": 2243,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997945,
+      "last_deliver_tick": 997946,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
