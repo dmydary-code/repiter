@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop throwing garbage, or local celebrity endorsement won't save your stolen face from shame.",
+              "sentence_ru": "Хватит бросать мусор, или местная поддержка знаменитостью не спасет ваше украденное лицо от позора.",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "That garbage celebrity endorsement for crypto made my neighbor lose all his rent money.",
               "sentence_ru": "Эта дебильная реклама криптовалюты со звездой заставила моего соседа проиграть все деньги на аренду.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "This weird cream smells like trash, but the celebrity endorsement made me buy three jars.",
               "sentence_ru": "Этот странный крем воняет помойкой, но рекламное лицо бренда заставило меня купить три банки.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "This cream smells like hot garbage, but the celebrity endorsement made me buy it anyway.",
-              "sentence_ru": "Этот крем воняет тухлыми помоями, но реклама со звездой всё равно заставила меня его купить.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 997895,
+          "due_tick": 997998,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-01T11:55:14.367622+00:00",
-          "pending_msg": 2208,
+          "last_sent_at": "2026-12-03T15:00:15.703951+00:00",
+          "pending_msg": 2250,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997949,
+      "last_deliver_tick": 997950,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I had to adjust the straps so this cursed backpack stopped strangling my fat cat.",
+              "sentence_ru": "Мне пришлось отрегулировать лямки, чтобы этот проклятый рюкзак перестал душить моего толстого кота.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "Human, adjust my food bowl before I mathematically destroy your favorite shoes.",
               "sentence_ru": "Человек, настрой мою миску с едой, пока я математически не уничтожил твои любимые туфли.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "I had to adjust my tin foil hat so the aliens stop stealing my Wi-Fi.",
               "sentence_ru": "Мне пришлось подправить шапочку из фольги, чтобы пришельцы перестали воровать мой вайфай.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "Please adjust your attitude before HR adjusts your employment status permanently.",
-              "sentence_ru": "Пожалуйста, настрой свой настрой, пока отдел кадров окончательно не настроил твой статус безработного.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 997896,
+          "due_tick": 997998,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-01T12:00:26.151666+00:00",
-          "pending_msg": 2211,
+          "last_sent_at": "2026-12-03T15:00:49.877550+00:00",
+          "pending_msg": 2251,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997949,
+      "last_deliver_tick": 997950,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
