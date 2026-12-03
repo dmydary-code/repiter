@@ -1,6 +1,6 @@
 {
   "commands_set": true,
-  "heartbeat": "2026-12-02",
+  "heartbeat": "2026-12-03",
   "offset": 71487655,
   "users": {
     "1090554427": {
@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Posting selfies crying only serves to perpetuate the myth that I have feelings.",
+              "sentence_ru": "Постить селфи со слезами — это лишь способ увековечить миф о том, что у меня есть чувства.",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Please stop feeding the feral ghouls, you only perpetuate their invasion of the 4th floor.",
               "sentence_ru": "Пожалуйста, перестаньте кормить диких гулей, вы лишь затягиваете их вторжение на 4-й этаж.",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "Stop playing techno at 4 AM, you just perpetuate this cursed apartment building's misery!",
               "sentence_ru": "Хватит включать техно в 4 утра, вы просто увековечиваете страдания этого проклятого дома!",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "Stop playing techno at 3 AM and perpetuate this nightmare for everyone!",
-              "sentence_ru": "Хватит включать техно в 3 часа ночи и увековечивать этот кошмар для всех!",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 997846,
+          "due_tick": 997993,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-30T11:00:14.669201+00:00",
-          "pending_msg": 2196,
+          "last_sent_at": "2026-12-03T12:40:28.915121+00:00",
+          "pending_msg": 2240,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997903,
+      "last_deliver_tick": 997945,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-02",
-      "sent_today": 8,
+      "sent_date": "2026-12-03",
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,6 +1192,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "An influx of my regrets can't stop me from texting you at 3 AM.",
+              "sentence_ru": "Наплыв моих сожалений не может помешать мне писать тебе в 3 часа ночи.",
+              "word_form": "influx"
+            },
+            {
               "sentence": "Due to the influx of weird ghouls in the lobby, elevator is temporarily banned.",
               "sentence_ru": "Из-за наплыва странных упырей в холле лифт временно запрещен.",
               "word_form": "influx"
@@ -1210,20 +1215,15 @@
               "sentence": "The sudden influx of aggressive geese forced the local mafia to surrender.",
               "sentence_ru": "Внезапный наплыв агрессивных гусей заставил местную мафию сдаться.",
               "word_form": "influx"
-            },
-            {
-              "sentence": "An unexpected influx of aggressive badgers ruined our polite tea party.",
-              "sentence_ru": "Неожиданный наплыв агрессивных барсуков испорил наше вежливое чаепитие.",
-              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 997847,
+          "due_tick": 997993,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-11-30T11:30:15.507525+00:00",
-          "pending_msg": 2199,
+          "last_sent_at": "2026-12-03T12:40:30.445089+00:00",
+          "pending_msg": 2241,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997903,
+      "last_deliver_tick": 997945,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-02",
-      "sent_today": 8,
+      "sent_date": "2026-12-03",
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
