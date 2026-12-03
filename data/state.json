@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My cat is rolling in money after stealing my credit card to buy designer tuna.",
+              "sentence_ru": "Мой кот купается в деньгах после того, как украл мою кредитку, чтобы купить брендового тунца.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "Stop crying about cheap food, human, we are rolling in money and I demand gold-plated tuna!",
               "sentence_ru": "Хватит ныть из-за дешевой еды, человек, мы купаемся в деньгах, и я требую тунец в позолоте!",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "Our neighbor in apt 40 is rolling in money, yet still steals my Amazon packages.",
               "sentence_ru": "Наш сосед из 40-й квартиры купается в деньгах, но всё равно ворёт мои посылки с Амазона.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "My cat is rolling in money after selling his bathwater to simps.",
-              "sentence_ru": "Мой кот купается в деньгах после продажи воды из своей ванны симпатягам.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 997897,
+          "due_tick": 998000,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-01T12:30:23.458585+00:00",
-          "pending_msg": 2212,
+          "last_sent_at": "2026-12-03T16:00:24.912399+00:00",
+          "pending_msg": 2254,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997951,
+      "last_deliver_tick": 997952,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,6 +1643,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Due to constant noise from apt 42, we will ramp up our bass tests at 6 AM.",
+              "sentence_ru": "Из-за постоянного шума из 42-й квартиры мы усилим наши басовые тесты в 6 утра.",
+              "word_form": "ramp up"
+            },
+            {
               "sentence": "Grandma decided to ramp up the raccoon breeding program right inside her tiny kitchen.",
               "sentence_ru": "Бабушка решила нарастить темпы программы разведения енотов прямо посреди своей крошечной кухни.",
               "word_form": "ramp up"
@@ -1661,20 +1666,15 @@
               "sentence": "I had to ramp up my witch curses after this awful broom arrived damaged.",
               "sentence_ru": "Мне пришлось усилить ведьминские проклятия после того, как эта ужасная метла пришла поврежденной.",
               "word_form": "ramp up"
-            },
-            {
-              "sentence": "We need to ramp up coffee theft before Monday's boring budget meeting.",
-              "sentence_ru": "Нам нужно усилить кражи кофе перед скучным бюджетным совещанием в понедельник.",
-              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 997898,
+          "due_tick": 998000,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-01T13:00:14.058625+00:00",
-          "pending_msg": 2215,
+          "last_sent_at": "2026-12-03T16:00:37.450584+00:00",
+          "pending_msg": 2255,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997951,
+      "last_deliver_tick": 997952,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
