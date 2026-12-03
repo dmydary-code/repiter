@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "The new guy and the shredder really hit it off on day one.",
+              "sentence_ru": "Новичок и шредер реально сошлись в первый же день.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "Remember how we hit it off at that dumpster? Anyway, send nudes.",
               "sentence_ru": "Помнишь, как мы сразу нашли общий язык у того мусорного контейнера? Короче, скинь голые фотки.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "My cat and the stray raccoon hit it off immediately and started looting the fridge.",
               "sentence_ru": "Мой кот и бродячий енот сразу нашли общий язык и начали грабить холодильник.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "The psychic and the alien hit it off and started a satanic cult.",
-              "sentence_ru": "Экстрасенс и пришелец сразу подружились и основали сатанинский культ.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 997850,
+          "due_tick": 997997,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-30T13:01:38.927847+00:00",
-          "pending_msg": 2204,
+          "last_sent_at": "2026-12-03T14:30:18.607798+00:00",
+          "pending_msg": 2248,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997948,
+      "last_deliver_tick": 997949,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My pet raccoon ate my passport and then ran away altogether.",
+              "sentence_ru": "Мой домашний енот сожрал мой паспорт, а потом и вовсе сбежал.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "Your life plan of eating my food is altogether stupid, human.",
               "sentence_ru": "Твой жизненный план есть мою еду в целом тупой, человечишка.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "Mutant raccoons stole 400 nuclear reactors and vanished altogether into the sewer system.",
               "sentence_ru": "Еноты-мутанты украли 400 ядерных реакторов и полностью исчезли в канализационной системе.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "Mutant raccoons stole 400 nuclear warheads and vanished altogether into the sewers.",
-              "sentence_ru": "Еноты-мутанты украли 400 ядерных боеголовок и полностью испарились в канализации.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 997895,
+          "due_tick": 997997,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-01T11:55:15.753221+00:00",
-          "pending_msg": 2209,
+          "last_sent_at": "2026-12-03T14:30:20.704881+00:00",
+          "pending_msg": 2249,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997948,
+      "last_deliver_tick": 997949,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
