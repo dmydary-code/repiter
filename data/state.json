@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "He didn't mince words when he told the cat its cooking tasted like warm garbage.",
+              "sentence_ru": "Он не стал подбирать выражения, когда сказал коту, что его стряпня похожа на тёплый мусор.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "Aries, stop to mince words and tell your boss he looks like a boiled potato.",
               "sentence_ru": "Овны, хватит подбирать слова и скажите своему боссу, что он выглядит как вареная картофелина.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "Don't mince words, human, tell me why my expensive salmon smells like garbage.",
               "sentence_ru": "Не подбирай выражения, кожаный, и скажи мне, почему мой дорогой лосось воняет помойкой.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "I didn't mince words when telling my boss his haircut looks like a dead ferret.",
-              "sentence_ru": "Я не стал подбирать выражения, говоря боссу, что его стрижка похожа на мертвого хорька.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 997848,
+          "due_tick": 997995,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-11-30T12:00:14.431055+00:00",
-          "pending_msg": 2200,
+          "last_sent_at": "2026-12-03T13:30:25.636940+00:00",
+          "pending_msg": 2244,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997946,
+      "last_deliver_tick": 997947,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, Scorpio, tomorrow you will accidentally overthrow a local government while sleepwalking.",
+              "sentence_ru": "В целом, Скорпион, завтра ты случайно свергнешь местное правительство во время лунатизма.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, this vibrator woke my dead cat, five stars.",
               "sentence_ru": "В общем и целом, этот вибратор разбудил моего мертвого кота, пять звезд.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, our marketing department is just a group of people drinking cold brew and crying.",
               "sentence_ru": "В целом, наш отдел маркетинга — это просто куча людей, пьющих холодный кофе и рыдающих.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, your loud midnight karaoke sessions suck, but at least you didn't burn the hallway again.",
-              "sentence_ru": "В общем и целом, твои громкие полуночные сессии караоке отстой, но хотя бы ты снова не спалил коридор.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 997849,
+          "due_tick": 997995,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-11-30T12:30:16.563564+00:00",
-          "pending_msg": 2203,
+          "last_sent_at": "2026-12-03T13:31:06.296610+00:00",
+          "pending_msg": 2245,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997946,
+      "last_deliver_tick": 997947,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-03",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
