@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "He tried to hide his bald spot with a toupee, but wind made it a tragic compound.",
+              "sentence_ru": "Он попытался скрыть лысину париком, но ветер превратил это в трагическое соединение.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "Mutated raccoons successfully built a toxic compound out of stolen energy drinks and nuclear waste.",
               "sentence_ru": "Мутировавшие еноты успешно построили токсичный компаунд из украденных энергетиков и ядерных отходов.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "Mutated raccoons compound stolen radioactive waste to brew toxic moonshine in the basement.",
               "sentence_ru": "Мутировавшие еноты смешивают украденные радиоактивные отходы для варки токсичного самогона в подвале.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "I dropped this toxic compound in my ex's mailbox, 5 stars for effectiveness.",
-              "sentence_ru": "Я уронил это токсичное вещество в почтовый ящик бывшего, 5 звезд за эффективность.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 997902,
+          "due_tick": 998036,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-01T15:00:25.510303+00:00",
-          "pending_msg": 2222,
+          "last_sent_at": "2026-12-04T10:00:53.952715+00:00",
+          "pending_msg": 2264,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997987,
+      "last_deliver_tick": 997988,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbors, if you try to wire up the elevator to your flat again, I will cut your hands off.",
+              "sentence_ru": "Соседи, если вы снова попытаетесь подключить лифт к своей квартире, я отрублю вам руки.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "Cyborg rats wire up the city hall to a giant blender.",
               "sentence_ru": "Крысы-киборги подключают мэрию к гигантскому блендеру.",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "I had to wire up my cat so he finally stops zooming at 3 AM.",
               "sentence_ru": "Мне пришлось подключить провода к моему коту, чтобы он наконец перестал носиться в 3 часа ночи.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "Cyborg rats wire up the mayor to a giant disco ball.",
-              "sentence_ru": "Кибернетические крысы подключают мэра проводами к гигантскому диско-шару.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 997940,
+          "due_tick": 998036,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-02T10:05:24.769970+00:00",
-          "pending_msg": 2225,
+          "last_sent_at": "2026-12-04T10:01:00.907114+00:00",
+          "pending_msg": 2265,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997987,
+      "last_deliver_tick": 997988,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
