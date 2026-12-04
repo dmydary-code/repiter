@@ -1,6 +1,6 @@
 {
   "commands_set": true,
-  "heartbeat": "2026-12-03",
+  "heartbeat": "2026-12-04",
   "offset": 71487655,
   "users": {
     "1090554427": {
@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My expensive taste in betrayal is a purely acquired trait.",
+              "sentence_ru": "Мой дорогой вкус к предательству — это чисто приобретенная черта.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "I acquired this cursed antique mirror just to watch my ex panic during dinner.",
               "sentence_ru": "Я приобрел это проклятое антикварное зеркало просто чтобы смотреть, как мой бывший паникует за ужином.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "I acquired this cursed antique mirror just to watch ghosts ruin my ex's life.",
               "sentence_ru": "Я приобрел это проклятое антикварное зеркало только чтобы смотреть, как призраки портят жизнь моему бывшему.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "Your newly acquired taste for chaos will finally bring you a rich sugar daddy.",
-              "sentence_ru": "Твой новоприобретенный вкус к хаосу наконец-то принесет тебе богатого папика.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 997898,
+          "due_tick": 998032,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-01T13:00:12.833690+00:00",
-          "pending_msg": 2214,
+          "last_sent_at": "2026-12-04T08:09:47.816663+00:00",
+          "pending_msg": 2256,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997956,
+      "last_deliver_tick": 997984,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-03",
-      "sent_today": 8,
+      "sent_date": "2026-12-04",
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I didn't mean to impose myself on you at 3 AM, but my new sugar daddy kicked me out.",
+              "sentence_ru": "Я не хотел навязываться тебе в 3 часа ночи, но мой новый папик меня выгнал.",
+              "word_form": "impose"
+            },
+            {
               "sentence": "Mars will try to impose mandatory pantsless hours on your stubborn boss tomorrow.",
               "sentence_ru": "Завтра Марс попытается навязать обязательные часы без штанов твоему упрямому боссу.",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "He tried to impose his vegan diet on the family cat.",
               "sentence_ru": "Он попытался навязать свою веганскую диету семейному коту.",
               "word_form": "impose"
-            },
-            {
-              "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM, babe.",
-              "sentence_ru": "Я не хотел навязывать тебе свой новый крипто-культ в три часа ночи, детка.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 997899,
+          "due_tick": 998032,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-01T13:30:18.031383+00:00",
-          "pending_msg": 2217,
+          "last_sent_at": "2026-12-04T08:09:50.583260+00:00",
+          "pending_msg": 2257,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997956,
+      "last_deliver_tick": 997984,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-03",
-      "sent_today": 8,
+      "sent_date": "2026-12-04",
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
