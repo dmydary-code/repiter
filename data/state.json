@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your ex will devastate your fridge tomorrow, so hide the good vodka right now.",
+              "sentence_ru": "Твой бывший завтра разнесет твой холодильник в хлам, так что прячь нормальную водку прямо сейчас.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "Her sudden refusal to share her fries will completely devastate my entire existence.",
               "sentence_ru": "Ее внезапный отказ поделиться картошкой фри полностью опустошит все мое существование.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "I will devastate your new boyfriend's entire Spotify playlist just like you devastated me.",
               "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в Spotify точно так же, как ты опустошила меня.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "My cat didn't just ruin the couch, she decided to devastate my entire life.",
-              "sentence_ru": "Мой кот не просто испортил диван, он решил опустошить всю мою жизнь.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 997940,
+          "due_tick": 998037,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-02T10:05:23.544814+00:00",
-          "pending_msg": 2224,
+          "last_sent_at": "2026-12-04T10:30:03.169958+00:00",
+          "pending_msg": 2266,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997988,
+      "last_deliver_tick": 997989,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your new curtains are so drab that even I want to throw up a hairball.",
+              "sentence_ru": "Твои новые шторы такие унылые, что даже мне хочется выблевать шерстяной комок.",
+              "word_form": "drab"
+            },
+            {
               "sentence": "Your new curtains are so drab that even I want to throw up on them.",
               "sentence_ru": "Твои новые шторы такие унылые, что даже мне хочется на них проблеваться.",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "Aliens refuse to invade Earth because our local fashion is too drab.",
               "sentence_ru": "Инопланетяне отказываются захватывать Землю, потому что наша местная мода слишком унылая.",
               "word_form": "drab"
-            },
-            {
-              "sentence": "Tomorrow your ex will look as drab as your future financial prospects.",
-              "sentence_ru": "Завтра твой бывший будет выглядеть таким же унылым, как и твои будущие финансовые перспективы.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 997941,
+          "due_tick": 998037,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-02T10:30:27.464158+00:00",
-          "pending_msg": 2227,
+          "last_sent_at": "2026-12-04T10:30:04.160572+00:00",
+          "pending_msg": 2267,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997988,
+      "last_deliver_tick": 997989,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
