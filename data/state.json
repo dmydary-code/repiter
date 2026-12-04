@@ -665,6 +665,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Who the hell let the aforementioned goat eat my doormat again?",
+              "sentence_ru": "Кто, черт возьми, позволил вышеупомянутой козе снова сожрать мой коврик?",
+              "word_form": "aforementioned"
+            },
+            {
               "sentence": "The aforementioned idiot who keeps gluing pizza boxes to the elevator door will be evicted.",
               "sentence_ru": "Вышеупомянутый идиот, который продолжает клеить коробки из-под пиццы на дверь лифта, будет выселен.",
               "word_form": "aforementioned"
@@ -683,20 +688,15 @@
               "sentence": "Who the hell let the aforementioned goat eat my doormat again?",
               "sentence_ru": "Какого черта этот вышеупомянутый козел снова сожрал мой коврик у двери?",
               "word_form": "aforementioned"
-            },
-            {
-              "sentence": "The cat stared coldly at the aforementioned squirrel stuffed inside his favorite boot.",
-              "sentence_ru": "Кот холодно уставился на вышеупомянутую белку, запихнутую в его любимый ботинок.",
-              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 997941,
+          "due_tick": 998038,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-02T10:30:26.112189+00:00",
-          "pending_msg": 2226,
+          "last_sent_at": "2026-12-04T11:00:14.018225+00:00",
+          "pending_msg": 2268,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997989,
+      "last_deliver_tick": 997990,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex's new business seems to flourish, which pisses me off so much.",
+              "sentence_ru": "Новый бизнес моего бывшего, кажется, процветает, что меня невероятно бесит.",
+              "word_form": "to flourish"
+            },
+            {
               "sentence": "Our sales manager managed to flourish even while stealing office snacks every single day.",
               "sentence_ru": "Наш менеджер по продажам умудрялся процветать, даже воруя офисные снеки каждый божий день.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "My stolen gnomes began to flourish after I started watering them with red bull.",
               "sentence_ru": "Мои краденые гномы начали процветать после того, как я стал поливать их энергетиком.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "I flourish on the chaos of your ruined carpets.",
-              "sentence_ru": "Я процветаю на хаосе твоих испорченных ковров.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 997942,
+          "due_tick": 998038,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-02T11:00:11.034924+00:00",
-          "pending_msg": 2229,
+          "last_sent_at": "2026-12-04T11:00:23.396624+00:00",
+          "pending_msg": 2269,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997989,
+      "last_deliver_tick": 997990,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
