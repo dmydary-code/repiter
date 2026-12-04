@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even in his tiny apartment, our humble neighbor keeps screaming at ghosts every Tuesday.",
+              "sentence_ru": "Даже в своей крошечной квартире наш скромный сосед продолжает орать на призраков каждый вторник.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "A humble goblin accidentally overthrew the corrupt parliament using only a rusty spoon.",
               "sentence_ru": "Скромный гоблин случайно свергнул коррумпированный парламент, используя только ржавую ложку.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Even my cat looks at me like I am too humble to pet her.",
               "sentence_ru": "Даже моя кошка смотрит на меня так, будто я слишком скромный, чтобы её погладить.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Even my cat looks at me like I'm too humble to date her.",
-              "sentence_ru": "Даже моя кошка смотрит на меня так, будто я слишком скромный, чтобы с ней встречаться.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 997900,
+          "due_tick": 998034,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-01T14:00:12.185354+00:00",
-          "pending_msg": 2218,
+          "last_sent_at": "2026-12-04T09:00:24.636903+00:00",
+          "pending_msg": 2260,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997985,
+      "last_deliver_tick": 997986,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "If you don't pay for your heating, you will freeze to death in the dark backstreets.",
+              "sentence_ru": "Если вы не заплатите за отопление, вы насмерть замерзнете в темных переулках.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "I steal fish from the rich and hide in dark backstreets.",
               "sentence_ru": "Я ворую рыбу у богачей и прячусь в темных трущобах.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "HR leaves through the backstreets so nobody asks about the missing office snacks.",
               "sentence_ru": "Эйчар уходит через задворки, чтобы никто не спрашивал про пропавшие офисные снеки.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "My ex-wife's new boyfriend lives in shady backstreets and eats damp drywall.",
-              "sentence_ru": "Новый парень моей бывшей жены живет в темных переулках и ест сырой гипсокартон.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 997901,
+          "due_tick": 998034,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-01T14:30:06.262081+00:00",
-          "pending_msg": 2221,
+          "last_sent_at": "2026-12-04T09:00:28.302227+00:00",
+          "pending_msg": 2261,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997985,
+      "last_deliver_tick": 997986,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
