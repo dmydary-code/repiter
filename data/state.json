@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That cheeky raccoon stole my last donut and winked at me.",
+              "sentence_ru": "Этот наглый енот украл мой последний пончик и подмигнул мне.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "A cheeky raccoon stole my toupee and wore it to a job interview.",
               "sentence_ru": "Наглый енот украл мой парик и надел его на собеседование.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "That cheeky neighbor parked his trash can right in front of my garage again!",
               "sentence_ru": "Этот наглый сосед опять поставил свой мусорный бак прямо перед моим гаражом!",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "That cheeky cat stole my last chicken nugget and winked at me.",
-              "sentence_ru": "Этот наглый кот украл мой последний куриный наггетс и подмигнул мне.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 997901,
+          "due_tick": 998035,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-01T14:30:05.158411+00:00",
-          "pending_msg": 2220,
+          "last_sent_at": "2026-12-04T09:30:15.424692+00:00",
+          "pending_msg": 2262,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 997986,
+      "last_deliver_tick": 997987,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that your screaming cat at 3 AM is pure evil.",
+              "sentence_ru": "Трудно отрицать, что ваш орущий в 3 часа ночи кот — это чистое зло.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that my dog shits specifically on your doormat.",
               "sentence_ru": "Трудно отрицать, что моя собака гадит исключительно на твой коврик.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that your ex will text you right after midnight.",
               "sentence_ru": "Трудно отрицать, что твой бывший напишет тебе сразу после полуночи.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that I puked in your expensive shoes.",
-              "sentence_ru": "Было бы трудно отрицать, что я блеванул в твои дорогие туфли.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 997902,
+          "due_tick": 998035,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-01T15:00:26.712369+00:00",
-          "pending_msg": 2223,
+          "last_sent_at": "2026-12-04T09:30:23.683035+00:00",
+          "pending_msg": 2263,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 997986,
+      "last_deliver_tick": 997987,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-04",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
