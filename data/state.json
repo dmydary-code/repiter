@@ -747,6 +747,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I was profoundly disgusted when my vibrator stopped working right in the middle.",
+              "sentence_ru": "Я был глубоко отвращен, когда мой вибратор перестал работать прямо посреди процесса.",
+              "word_form": "profoundly"
+            },
+            {
               "sentence": "I was profoundly offended when these ugly shoes fell apart after one puddle.",
               "sentence_ru": "Я был глубоко оскорблен, когда эти уродливые туфли развалились после одной лужи.",
               "word_form": "profoundly"
@@ -765,20 +770,15 @@
               "sentence": "We are profoundly disgusted by whoever keeps flushing concrete down the toilet in apt 44.",
               "sentence_ru": "Мы глубоко омерзели тем, кто продолжает смывать бетон в унитаз в 44-й квартире.",
               "word_form": "profoundly"
-            },
-            {
-              "sentence": "You are profoundly stupid if you think I will eat this cheap grocery store brand.",
-              "sentence_ru": "Ты глубоко тупа, если думаешь, что я буду есть этот дешевый супермаркетный бренд.",
-              "word_form": "profoundly"
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 997994,
+          "due_tick": 998084,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-03T13:00:03.000178+00:00",
-          "pending_msg": 2242,
+          "last_sent_at": "2026-12-05T10:00:04.276197+00:00",
+          "pending_msg": 2284,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998035,
+      "last_deliver_tick": 998036,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, your new boyfriend looks like a thumb that survived a blender.",
+              "sentence_ru": "В целом, твой новый парень выглядит как большой палец, переживший блендер.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, Scorpio, tomorrow you will accidentally overthrow a local government while sleepwalking.",
               "sentence_ru": "В целом, Скорпион, завтра ты случайно свергнешь местное правительство во время лунатизма.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, Scorpio, tomorrow you will accidentally ruin an ex's wedding and feel zero guilt.",
               "sentence_ru": "В общем и целом, Скорпион, завтра ты случайно сорвешь свадьбу бывшего и не почувствуешь ни капли вины.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, our marketing department is just a group of people drinking cold brew and crying.",
-              "sentence_ru": "В целом, наш отдел маркетинга — это просто куча людей, пьющих холодный кофе и рыдающих.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 997995,
+          "due_tick": 998084,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-03T13:31:06.296610+00:00",
-          "pending_msg": 2245,
+          "last_sent_at": "2026-12-05T10:00:05.612034+00:00",
+          "pending_msg": 2285,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998035,
+      "last_deliver_tick": 998036,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
