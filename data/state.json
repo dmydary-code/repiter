@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbor from 42 meowed plaintively into the chat because my cat stole his delivery sushi.",
+              "sentence_ru": "Сосед из 42-й жалко мяукал в чат, потому что мой кот спер его заказной суши.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "Chad stared at the last donut and plaintively asked if anyone was going to die for it.",
               "sentence_ru": "Чад уставился на последний пончик и жалобно спросил, собирается ли кто-то за него умирать.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "Why are you looking at my new rich boyfriend so plaintively while eating trash?",
               "sentence_ru": "Почему ты так жалобно смотришь на моего нового богатого парня, пока ешь мусор?",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "A stray cat will meow plaintively outside your window, demanding your credit card PIN.",
-              "sentence_ru": "Бродячий кот будет жалобно мяукать под вашим окном, требуя пин-код от кредитки.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 997945,
+          "due_tick": 998080,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-02T12:30:09.939870+00:00",
-          "pending_msg": 2234,
+          "last_sent_at": "2026-12-05T08:00:20.280126+00:00",
+          "pending_msg": 2276,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998031,
+      "last_deliver_tick": 998032,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop the gossip, human, and fill my bowl before I ruin your Gucci shoes.",
+              "sentence_ru": "Хватит сплетен, человек, и наполни мою миску, пока я не испортил твои туфли Gucci.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Stop spreading toxic gossip in the house chat and go clean your cat's litter box!",
               "sentence_ru": "Хватит распространять токсичные сплетни в домовом чате и иди почисти кошачий лоток!",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "This vacuum cleaner sucks up dirt worse than my neighbors gossip about my new leather pants.",
               "sentence_ru": "Этот пылесос всасывает грязь хуже, чем мои соседи сплетничают о моих новых кожаных штанах.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "Mars in Gemini makes your toxic gossip hit harder than cheap tequila tomorrow.",
-              "sentence_ru": "Марс в Близнецах сделает твои токсичные сплетни мощнее дешевой текилы завтра.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 997946,
+          "due_tick": 998080,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-02T13:00:20.594261+00:00",
-          "pending_msg": 2237,
+          "last_sent_at": "2026-12-05T08:00:21.364245+00:00",
+          "pending_msg": 2277,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998031,
+      "last_deliver_tick": 998032,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
