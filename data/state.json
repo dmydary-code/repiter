@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My toxic ex tried to undermine my confidence by photoshopping double chins into my selfies.",
+              "sentence_ru": "Мой токсичный бывший пытался подорвать мою уверенность, прифотошопив мне двойные подбородки на селфи.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "My ex tried to undermine my new relationship by sending my mom naked photos of my cat.",
               "sentence_ru": "Мой бывший попытался подорвать мои новые отношения, прислав маме голые фотки моего кота.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "My ex tried to undermine my confidence, so I married a billionaire instead.",
               "sentence_ru": "Бывший пытался подорвать мою уверенность, поэтому я вышла замуж за миллиардера.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "Karen tried to undermine my authority by stapling my coffee mug to the ceiling.",
-              "sentence_ru": "Карен попыталась подорвать мой авторитет, пристеплерв мою кружку с кофе к потолку.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 997943,
+          "due_tick": 998078,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-02T11:30:17.612867+00:00",
-          "pending_msg": 2230,
+          "last_sent_at": "2026-12-05T07:00:12.576353+00:00",
+          "pending_msg": 2272,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998005,
+      "last_deliver_tick": 998030,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me that mutant pigeons are already voting in the mayoral elections.",
+              "sentence_ru": "Мне кажется, что мутировавшие голуби уже голосуют на выборах мэра.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me that your cat is plotting a bloody revolution against the toaster.",
               "sentence_ru": "Мне кажется, что твой кот замышляет кровавую революцию против тостера.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me that Greg is stealing printer toner again to fuel his illegal toaster business.",
               "sentence_ru": "Мне кажется, что Грег снова ворует тонер для принтера, чтобы развивать свой нелегальный тостерный бизнес.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me that your ex will crash into a tree tomorrow.",
-              "sentence_ru": "Мне кажется, что твой бывший завтра врежется в дерево.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 997944,
+          "due_tick": 998078,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-02T12:00:03.156863+00:00",
-          "pending_msg": 2233,
+          "last_sent_at": "2026-12-05T07:00:15.140831+00:00",
+          "pending_msg": 2273,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998005,
+      "last_deliver_tick": 998030,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
