@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop trying to perpetuate this terrible Friday meeting tradition just to avoid doing real work.",
+              "sentence_ru": "Хватит пытаться увековечить эту ужасную традицию пятничных совещаний только чтобы не работать.",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Posting selfies crying only serves to perpetuate the myth that I have feelings.",
               "sentence_ru": "Постить селфи со слезами — это лишь способ увековечить миф о том, что у меня есть чувства.",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "This terrible cream seems to perpetuate my eternal suffering and wrinkles.",
               "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и морщины.",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "Stop playing techno at 4 AM, you just perpetuate this cursed apartment building's misery!",
-              "sentence_ru": "Хватит включать техно в 4 утра, вы просто увековечиваете страдания этого проклятого дома!",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 997993,
+          "due_tick": 998083,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-03T12:40:28.915121+00:00",
-          "pending_msg": 2240,
+          "last_sent_at": "2026-12-05T09:30:15.430899+00:00",
+          "pending_msg": 2282,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998034,
+      "last_deliver_tick": 998035,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1233,6 +1233,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mutated pigeons overthrow the local government now and then just to feel alive.",
+              "sentence_ru": "Мутировавшие голуби время от времени свергают местное правительство просто чтобы почувствовать себя живыми.",
+              "word_form": "now and then"
+            },
+            {
               "sentence": "Aries, the stars say your ex will haunt you now and then, so stock up on garlic.",
               "sentence_ru": "Овны, звезды говорят, что ваш бывший будет преследовать вас время от времени, так что запаситесь чесноком.",
               "word_form": "now and then"
@@ -1251,20 +1256,15 @@
               "sentence": "Aries, the stars say you will accidentally set your ex's shrubbery on fire now and then.",
               "sentence_ru": "Овен, звезды говорят, что время от времени ты будешь случайно поджигать кусты твоего бывшего.",
               "word_form": "now and then"
-            },
-            {
-              "sentence": "My ex drops by now and then just to check if my plant is still dead.",
-              "sentence_ru": "Мой бывший заглядывает время от времени, просто проверить, не ожил ли мой цветок.",
-              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 997994,
+          "due_tick": 998083,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-03T13:00:12.891685+00:00",
-          "pending_msg": 2243,
+          "last_sent_at": "2026-12-05T09:30:17.872640+00:00",
+          "pending_msg": 2283,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998034,
+      "last_deliver_tick": 998035,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
