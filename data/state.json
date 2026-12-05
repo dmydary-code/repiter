@@ -419,6 +419,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Whenever you cry, my new girlfriend laughs so hard she snorts.",
+              "sentence_ru": "Всякий раз когда ты плачешь, моя новая девушка так сильно смеется, что хрюкает.",
+              "word_form": "Whenever"
+            },
+            {
               "sentence": "Whenever I hear that damned song, my sanity simply packs its bags and leaves.",
               "sentence_ru": "Всякий раз, когда я слышу эту проклятую песню, мой рассудок просто собирает вещи и уходит.",
               "word_form": "Whenever"
@@ -437,20 +442,15 @@
               "sentence": "My cat aggressively judges my life choices whenever I eat cheese naked on the kitchen floor.",
               "sentence_ru": "Мой кот агрессивно оценивает мои жизненные выборы всякий раз, когда я голым ем сыр на кухонном полу.",
               "word_form": "whenever"
-            },
-            {
-              "sentence": "I post my cringe selfies whenever I need validation from strangers.",
-              "sentence_ru": "Я выкладываю свои кринжовые селфи всякий раз, когда мне нужно одобрение незнакомцев.",
-              "word_form": "whenever"
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 997946,
+          "due_tick": 998081,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-02T13:00:19.520080+00:00",
-          "pending_msg": 2236,
+          "last_sent_at": "2026-12-05T08:30:17.835846+00:00",
+          "pending_msg": 2278,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998032,
+      "last_deliver_tick": 998033,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Please do not emerge from your basements until the weird mutant pigeon stops squawking outside.",
+              "sentence_ru": "Пожалуйста, не вылезайте из своих подвалов, пока странный мутировавший голубь не перестанет орать на улице.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "Tomorrow you will emerge from a dumpster smelling like pure financial success and cheap gin.",
               "sentence_ru": "Завтра ты вылезешь из мусорного контейнера с ароматом чистейшего финансового успеха и дешевого джина.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "A mutant cockroach started to emerge from the microwave after I rated this seller one star.",
               "sentence_ru": "Мутант-таракан начал вылезать из микроволновки после того, как я поставил этому продавцу одну звезду.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "My ex-boyfriend tends to emerge from the toaster whenever I make sad grilled cheese.",
-              "sentence_ru": "Мой бывший парень имеет свойство появляться из тостера, когда я делаю грустный горячий бутерброд.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 997947,
+          "due_tick": 998081,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-02T13:30:27.680449+00:00",
-          "pending_msg": 2239,
+          "last_sent_at": "2026-12-05T08:30:19.190368+00:00",
+          "pending_msg": 2279,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998032,
+      "last_deliver_tick": 998033,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
