@@ -460,6 +460,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I set my heart on stealing the Mona Lisa, even if it kills me.",
+              "sentence_ru": "Я страстно возжелал украсть Мону Лизу, даже если это меня убьет.",
+              "word_form": "set my heart on"
+            },
+            {
               "sentence": "A chaotic goblin has set heart on stealing the moon for a shiny button.",
               "sentence_ru": "Безумный гоблин страстно пожелал украсть луну ради блестящей пуговицы.",
               "word_form": "has set heart on"
@@ -478,20 +483,15 @@
               "sentence": "You set your heart on that dead pigeon, but I flushed it down the toilet.",
               "sentence_ru": "Ты страстно желала того дохлого голубя, но я смыл его в унитаз.",
               "word_form": "set your heart on"
-            },
-            {
-              "sentence": "He set his heart on stealing the queen's wig to impress a stray cat.",
-              "sentence_ru": "Он страстно захотел украсть парик королевы, чтобы впечатлить бродячего кота.",
-              "word_form": "set his heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 997947,
+          "due_tick": 998082,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-02T13:30:26.370209+00:00",
-          "pending_msg": 2238,
+          "last_sent_at": "2026-12-05T09:00:25.019790+00:00",
+          "pending_msg": 2280,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998033,
+      "last_deliver_tick": 998034,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,6 +1192,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This sudden influx of interns means I now have to share my stolen stapler.",
+              "sentence_ru": "Этот внезапный наплыв стажеров означает, что мне теперь придется делиться моим украденным степлером.",
+              "word_form": "influx"
+            },
+            {
               "sentence": "An influx of my regrets can't stop me from texting you at 3 AM.",
               "sentence_ru": "Наплыв моих сожалений не может помешать мне писать тебе в 3 часа ночи.",
               "word_form": "influx"
@@ -1210,20 +1215,15 @@
               "sentence": "Because of this insane influx of weirdos, the elevator smells like wet dog again.",
               "sentence_ru": "Из-за этого безумного наплыва каких-то фриков в лифте снова воняет мокрой собакой.",
               "word_form": "influx"
-            },
-            {
-              "sentence": "The sudden influx of aggressive geese forced the local mafia to surrender.",
-              "sentence_ru": "Внезапный наплыв агрессивных гусей заставил местную мафию сдаться.",
-              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 997993,
+          "due_tick": 998082,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-03T12:40:30.445089+00:00",
-          "pending_msg": 2241,
+          "last_sent_at": "2026-12-05T09:00:25.927345+00:00",
+          "pending_msg": 2281,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998033,
+      "last_deliver_tick": 998034,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-05",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
