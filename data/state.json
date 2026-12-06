@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I acquired a new sugar daddy, so lose my number forever.",
+              "sentence_ru": "Я приобрел нового папика, так что потеряй мой номер навсегда.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "My expensive taste in betrayal is a purely acquired trait.",
               "sentence_ru": "Мой дорогой вкус к предательству — это чисто приобретенная черта.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "Attention! All acquired alcohol from apartment 42 will be confiscated for scientific research by drunk cats.",
               "sentence_ru": "Внимание! Весь приобретенный алкоголь из квартиры 42 будет конфискован для научных исследований пьяными котами.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "I acquired this cursed antique mirror just to watch ghosts ruin my ex's life.",
-              "sentence_ru": "Я приобрел это проклятое антикварное зеркало только чтобы смотреть, как призраки портят жизнь моему бывшему.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998032,
+          "due_tick": 998131,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-04T08:09:47.816663+00:00",
-          "pending_msg": 2256,
+          "last_sent_at": "2026-12-06T09:30:12.459757+00:00",
+          "pending_msg": 2298,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998082,
+      "last_deliver_tick": 998083,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1356,6 +1356,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that my ex deserves to step on Lego barefoot every single day.",
+              "sentence_ru": "Я придерживаюсь мнения, что мой бывший заслуживает наступать на Лего босиком каждый день.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that my cat is plotting a bloody coup.",
               "sentence_ru": "Я придерживаюсь мнения, что мой кот замышляет кровавый переворот.",
               "word_form": "I hold the view that"
@@ -1374,20 +1379,15 @@
               "sentence": "I hold the view that your expensive shoes are my personal toilet.",
               "sentence_ru": "Я придерживаюсь мнения, что твои дорогие туфли — это мой личный туалет.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that my ex is a psychopath, yet I still miss him.",
-              "sentence_ru": "Я придерживаюсь мнения, что мой бывший — психопат, но я всё равно скучаю по нему.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 998033,
+          "due_tick": 998131,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-04T08:30:15.023396+00:00",
-          "pending_msg": 2259,
+          "last_sent_at": "2026-12-06T09:30:13.978899+00:00",
+          "pending_msg": 2299,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998082,
+      "last_deliver_tick": 998083,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
