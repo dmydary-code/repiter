@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even in his humble sweatpants, our HOA president still acts like a local dictator.",
+              "sentence_ru": "Даже в своих скромных трениках наш председатель ТСЖ всё равно ведет себя как местный диктатор.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "Even in his tiny apartment, our humble neighbor keeps screaming at ghosts every Tuesday.",
               "sentence_ru": "Даже в своей крошечной квартире наш скромный сосед продолжает орать на призраков каждый вторник.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Even the most arrogant Leo must stay humble when bankruptcy knocks tomorrow.",
               "sentence_ru": "Даже самый заносчивый Лев должен оставаться скромным, когда завтра постучится банкротство.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Even my cat looks at me like I am too humble to pet her.",
-              "sentence_ru": "Даже моя кошка смотрит на меня так, будто я слишком скромный, чтобы её погладить.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 998034,
+          "due_tick": 998137,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-04T09:00:24.636903+00:00",
-          "pending_msg": 2260,
+          "last_sent_at": "2026-12-06T12:53:04.099404+00:00",
+          "pending_msg": 2302,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998084,
+      "last_deliver_tick": 998089,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that Greg's protein shakes are slowly destroying the office microwave.",
+              "sentence_ru": "Трудно отрицать, что протеиновые коктейли Грега медленно уничтожают офисную микроволновку.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that your screaming cat at 3 AM is pure evil.",
               "sentence_ru": "Трудно отрицать, что ваш орущий в 3 часа ночи кот — это чистое зло.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that my ex looks like a total goblin now.",
               "sentence_ru": "Трудно отрицать, что моя бывшая теперь выглядит как абсолютный гоблин.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that your ex will text you right after midnight.",
-              "sentence_ru": "Трудно отрицать, что твой бывший напишет тебе сразу после полуночи.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 998035,
+          "due_tick": 998137,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-04T09:30:23.683035+00:00",
-          "pending_msg": 2263,
+          "last_sent_at": "2026-12-06T12:53:05.227044+00:00",
+          "pending_msg": 2303,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998084,
+      "last_deliver_tick": 998089,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
