@@ -91,6 +91,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My neighbor's corpse is slightly blocking the elevator, could someone move it?",
+              "sentence_ru": "Труп моего соседа слегка загораживает лифт, не мог бы кто-нибудь его убрать?",
+              "word_form": "slightly"
+            },
+            {
               "sentence": "My sanity is slightly melting while I watch you text your ex again.",
               "sentence_ru": "Мой рассудок слегка плавится, пока я смотрю, как ты снова пишешь своему бывшему.",
               "word_form": "slightly"
@@ -109,20 +114,15 @@
               "sentence": "The inflatable dinosaur was slightly larger than expected, now it eats my cat.",
               "sentence_ru": "Надувной динозавр оказался слегка больше ожидаемого, теперь он ест моего кота.",
               "word_form": "slightly"
-            },
-            {
-              "sentence": "My sanity is slightly bleeding out, but hey, at least my hair looks fabulous.",
-              "sentence_ru": "Мой рассудок слегка истекает кровью, но эй, по крайней мере, мои волосы выглядят потрясающе.",
-              "word_form": "slightly"
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 997996,
+          "due_tick": 998126,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-03T14:00:24.844232+00:00",
-          "pending_msg": 2246,
+          "last_sent_at": "2026-12-06T07:00:08.917752+00:00",
+          "pending_msg": 2288,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998053,
+      "last_deliver_tick": 998078,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your weird cats scratched 47 doors, which costs 5000 dollars altogether!",
+              "sentence_ru": "Ваши странные коты исцарапали 47 дверей, а это в сумме 5000 долларов!",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "My pet raccoon ate my passport and then ran away altogether.",
               "sentence_ru": "Мой домашний енот сожрал мой паспорт, а потом и вовсе сбежал.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "We lost our dignity, our pants, and our minds altogether at the corporate party.",
               "sentence_ru": "Мы потеряли достоинство, штаны и рассудок разом на корпоративе.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "Mutant raccoons stole 400 nuclear reactors and vanished altogether into the sewer system.",
-              "sentence_ru": "Еноты-мутанты украли 400 ядерных реакторов и полностью исчезли в канализационной системе.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 997997,
+          "due_tick": 998126,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-03T14:30:20.704881+00:00",
-          "pending_msg": 2249,
+          "last_sent_at": "2026-12-06T07:00:10.144868+00:00",
+          "pending_msg": 2289,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998053,
+      "last_deliver_tick": 998078,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
