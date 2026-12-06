@@ -296,6 +296,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My inner demons encorage me to eat raw meat off the kitchen floor.",
+              "sentence_ru": "Мои внутренние демоны поощряют меня сожрать сырое мясо с кухонного пола.",
+              "word_form": "encorage"
+            },
+            {
               "sentence": "My inner demons always encorage me to eat pizza at 3 AM.",
               "sentence_ru": "Мои внутренние демоны всегда поощряют меня жрать пиццу в 3 часа ночи.",
               "word_form": "encorage"
@@ -314,20 +319,15 @@
               "sentence": "My inner demons encorage me to eat the entire cake at 3 AM.",
               "sentence_ru": "Мои внутренние демоны поощряют меня сожрать весь торт в 3 часа ночи.",
               "word_form": "encorage"
-            },
-            {
-              "sentence": "My inner demon will always encorage me to eat pizza at 3 AM.",
-              "sentence_ru": "Мой внутренний демон всегда будет подбадривать меня жрать пиццу в 3 часа ночи.",
-              "word_form": "encorage"
             }
           ],
           "created_at": "2026-08-23T22:10:36.912540+00:00",
-          "due_tick": 998033,
+          "due_tick": 998132,
           "id": "c01e781570",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-04T08:30:11.127556+00:00",
-          "pending_msg": 2258,
+          "last_sent_at": "2026-12-06T10:00:26.525365+00:00",
+          "pending_msg": 2300,
           "reps": 0,
           "step": 0,
           "word": "encorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998083,
+      "last_deliver_tick": 998084,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Escaping my ex in the backstreets because paying child support is for cowards.",
+              "sentence_ru": "Убегаю от бывшей по трущобам, потому что платить алименты — для трусов.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "If you don't pay for your heating, you will freeze to death in the dark backstreets.",
               "sentence_ru": "Если вы не заплатите за отопление, вы насмерть замерзнете в темных переулках.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "HR uses the backstreets to hunt for new talent because normal people avoid us.",
               "sentence_ru": "Отдел кадров шарахается по трущобам в поисках новых талантов, потому что нормальные люди нас избегают.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "HR leaves through the backstreets so nobody asks about the missing office snacks.",
-              "sentence_ru": "Эйчар уходит через задворки, чтобы никто не спрашивал про пропавшие офисные снеки.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998034,
+          "due_tick": 998132,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-04T09:00:28.302227+00:00",
-          "pending_msg": 2261,
+          "last_sent_at": "2026-12-06T10:00:30.406148+00:00",
+          "pending_msg": 2301,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998083,
+      "last_deliver_tick": 998084,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
