@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I'm rolling in money now, yet you still block my calls at 3 AM.",
+              "sentence_ru": "Я теперь купаюсь в деньгах, а ты всё равно блокируешь мои звонки в три часа ночи.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "My cat is rolling in money after stealing my credit card to buy designer tuna.",
               "sentence_ru": "Мой кот купается в деньгах после того, как украл мою кредитку, чтобы купить брендового тунца.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "I'm rolling in money now, but you still sleep alone in your mom's basement.",
               "sentence_ru": "Я теперь купаюсь в деньгах, а ты всё ещё спишь одна в мамином подвале.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "Our neighbor in apt 40 is rolling in money, yet still steals my Amazon packages.",
-              "sentence_ru": "Наш сосед из 40-й квартиры купается в деньгах, но всё равно ворёт мои посылки с Амазона.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 998000,
+          "due_tick": 998130,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-03T16:00:24.912399+00:00",
-          "pending_msg": 2254,
+          "last_sent_at": "2026-12-06T09:00:01.484902+00:00",
+          "pending_msg": 2296,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998081,
+      "last_deliver_tick": 998082,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My cat tries to impose his sleep schedule on me at 3 AM.",
+              "sentence_ru": "Мой кот пытается навязать мне свой режим сна в 3 часа ночи.",
+              "word_form": "impose"
+            },
+            {
               "sentence": "I didn't mean to impose myself on you at 3 AM, but my new sugar daddy kicked me out.",
               "sentence_ru": "Я не хотел навязываться тебе в 3 часа ночи, но мой новый папик меня выгнал.",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
               "sentence_ru": "Я не хотел навязывать тебе свой новый крипто-культ в 3 часа ночи.",
               "word_form": "impose"
-            },
-            {
-              "sentence": "He tried to impose his vegan diet on the family cat.",
-              "sentence_ru": "Он попытался навязать свою веганскую диету семейному коту.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998032,
+          "due_tick": 998130,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-04T08:09:50.583260+00:00",
-          "pending_msg": 2257,
+          "last_sent_at": "2026-12-06T09:00:02.686013+00:00",
+          "pending_msg": 2297,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998081,
+      "last_deliver_tick": 998082,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
