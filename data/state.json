@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Remember how we hit it off at that dumpster? Anyway, send nudes.",
+              "sentence_ru": "Помнишь, как мы сразу нашли общий язык у того мусорного контейнера? Короче, скинь голые фотки.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "The new guy and the shredder really hit it off on day one.",
               "sentence_ru": "Новичок и шредер реально сошлись в первый же день.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "My stolen gnome and the neighbor's cat hit it off instantly while robbing the fridge.",
               "sentence_ru": "Мой украденный гном и соседский кот сразу подружились, пока грабили холодильник.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "My cat and the stray raccoon hit it off immediately and started looting the fridge.",
-              "sentence_ru": "Мой кот и бродячий енот сразу нашли общий язык и начали грабить холодильник.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 997997,
+          "due_tick": 998127,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-03T14:30:18.607798+00:00",
-          "pending_msg": 2248,
+          "last_sent_at": "2026-12-06T07:30:19.729129+00:00",
+          "pending_msg": 2290,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998078,
+      "last_deliver_tick": 998079,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Had to adjust the straps so my cat stopped screaming during our walks.",
+              "sentence_ru": "Пришлось отрегулировать ремешки, чтобы мой кот перестал орать во время прогулок.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "I had to adjust the straps so this cursed backpack stopped strangling my fat cat.",
               "sentence_ru": "Мне пришлось отрегулировать лямки, чтобы этот проклятый рюкзак перестал душить моего толстого кота.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "Please adjust your damned subwoofer, my ceiling chandelier is already dancing a polka.",
               "sentence_ru": "Пожалуйста, настройте свой гребаный сабвуфер, моя люстра на потолке уже танцует полику.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "I had to adjust my tin foil hat so the aliens stop stealing my Wi-Fi.",
-              "sentence_ru": "Мне пришлось подправить шапочку из фольги, чтобы пришельцы перестали воровать мой вайфай.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 997998,
+          "due_tick": 998127,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-03T15:00:49.877550+00:00",
-          "pending_msg": 2251,
+          "last_sent_at": "2026-12-06T07:30:21.043589+00:00",
+          "pending_msg": 2291,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998078,
+      "last_deliver_tick": 998079,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-06",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
