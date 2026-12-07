@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That feral raccoon gang will devastate our lobby if nobody calls animal control!",
+              "sentence_ru": "Эта дикая бандия енотов разнесет наше лобби, если никто не вызовет отлов!",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "Your ex will devastate your fridge tomorrow, so hide the good vodka right now.",
               "sentence_ru": "Твой бывший завтра разнесет твой холодильник в хлам, так что прячь нормальную водку прямо сейчас.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "My angry cat will devastate the entire living room if I buy cheap kibble.",
               "sentence_ru": "Мой злой кот полностью разнесет всю гостиную, если я куплю дешевый сухой корм.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "I will devastate your new boyfriend's entire Spotify playlist just like you devastated me.",
-              "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в Spotify точно так же, как ты опустошила меня.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 998037,
+          "due_tick": 998176,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-04T10:30:03.169958+00:00",
-          "pending_msg": 2266,
+          "last_sent_at": "2026-12-07T08:00:15.381082+00:00",
+          "pending_msg": 2308,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998127,
+      "last_deliver_tick": 998128,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My stolen gnomes flourish in the dark basement, fueled by pure chaos and pizza.",
+              "sentence_ru": "Мои украденные гномы процветают в темном подвале, подпитываемые чистым хаосом и пиццей.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "My ex's new business seems to flourish, which pisses me off so much.",
               "sentence_ru": "Новый бизнес моего бывшего, кажется, процветает, что меня невероятно бесит.",
               "word_form": "to flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "My stolen gnomes began to flourish after I started feeding them pure vodka.",
               "sentence_ru": "Мои украденные гномы начали процветать после того, как я стал кормить их чистой водкой.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "My stolen gnomes began to flourish after I started watering them with red bull.",
-              "sentence_ru": "Мои краденые гномы начали процветать после того, как я стал поливать их энергетиком.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998038,
+          "due_tick": 998176,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-04T11:00:23.396624+00:00",
-          "pending_msg": 2269,
+          "last_sent_at": "2026-12-07T08:00:16.568267+00:00",
+          "pending_msg": 2309,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998127,
+      "last_deliver_tick": 998128,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
