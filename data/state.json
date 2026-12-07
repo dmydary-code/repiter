@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your ex will text you plaintively at 3 AM asking for their stolen dignity back.",
+              "sentence_ru": "Твой бывший напишет тебе жалобно в 3 часа ночи с просьбой вернуть украденное достоинство.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "Neighbor from 42 meowed plaintively into the chat because my cat stole his delivery sushi.",
               "sentence_ru": "Сосед из 42-й жалко мяукал в чат, потому что мой кот спер его заказной суши.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "The raccoon barked plaintively at the microwave because the hot pocket was still frozen.",
               "sentence_ru": "Енот жалобно лаял на микроволновку, потому что хот-покет всё ещё был заморожен.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Why are you looking at my new rich boyfriend so plaintively while eating trash?",
-              "sentence_ru": "Почему ты так жалобно смотришь на моего нового богатого парня, пока ешь мусор?",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998080,
+          "due_tick": 998188,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-05T08:00:20.280126+00:00",
-          "pending_msg": 2276,
+          "last_sent_at": "2026-12-07T14:00:23.163050+00:00",
+          "pending_msg": 2318,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998139,
+      "last_deliver_tick": 998140,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Did Chad just emerge from the supply closet wearing only bubble wrap?",
+              "sentence_ru": "Чад только что вылез из подсобки, завернутый только в пупырчатую пленку?",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "Please do not emerge from your basements until the weird mutant pigeon stops squawking outside.",
               "sentence_ru": "Пожалуйста, не вылезайте из своих подвалов, пока странный мутировавший голубь не перестанет орать на улице.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "If debt collectors emerge from the basement again, throw holy water at them.",
               "sentence_ru": "Если коллекторы снова появятся из подвала, киньте в них святой водой.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "A mutant cockroach started to emerge from the microwave after I rated this seller one star.",
-              "sentence_ru": "Мутант-таракан начал вылезать из микроволновки после того, как я поставил этому продавцу одну звезду.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 998081,
+          "due_tick": 998188,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-05T08:30:19.190368+00:00",
-          "pending_msg": 2279,
+          "last_sent_at": "2026-12-07T14:00:27.097847+00:00",
+          "pending_msg": 2319,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998139,
+      "last_deliver_tick": 998140,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
