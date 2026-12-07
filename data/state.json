@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My terrible life choices somehow compound into this glorious, burning dumpster fire of despair.",
+              "sentence_ru": "Мои ужасные жизненные выборы почему-то соединяются в этот славный, пылающий мусорный контейнер отчаяния.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "He tried to hide his bald spot with a toupee, but wind made it a tragic compound.",
               "sentence_ru": "Он попытался скрыть лысину париком, но ветер превратил это в трагическое соединение.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "My ex built a secret compound for cats, and now he is the mayor of meow.",
               "sentence_ru": "Бывший построил секретный компаунд для котов, и теперь он мэр мяу.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "Mutated raccoons compound stolen radioactive waste to brew toxic moonshine in the basement.",
-              "sentence_ru": "Мутировавшие еноты смешивают украденные радиоактивные отходы для варки токсичного самогона в подвале.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 998036,
+          "due_tick": 998175,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-04T10:00:53.952715+00:00",
-          "pending_msg": 2264,
+          "last_sent_at": "2026-12-07T07:30:12.563116+00:00",
+          "pending_msg": 2306,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998126,
+      "last_deliver_tick": 998127,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop wearing this drab jacket, Zina, you look like a depressed wet pigeon!",
+              "sentence_ru": "Хватит носить эту унылую куртку, Зина, ты выглядишь как депрессивный мокрый голубь!",
+              "word_form": "drab"
+            },
+            {
               "sentence": "Your new curtains are so drab that even I want to throw up a hairball.",
               "sentence_ru": "Твои новые шторы такие унылые, что даже мне хочется выблевать шерстяной комок.",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "This drab dress made my ex look like a sad wet pigeon.",
               "sentence_ru": "Это унылое платье заставляло мою бывшую выглядеть как грустный мокрый голубь.",
               "word_form": "drab"
-            },
-            {
-              "sentence": "Aliens refuse to invade Earth because our local fashion is too drab.",
-              "sentence_ru": "Инопланетяне отказываются захватывать Землю, потому что наша местная мода слишком унылая.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 998037,
+          "due_tick": 998175,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-04T10:30:04.160572+00:00",
-          "pending_msg": 2267,
+          "last_sent_at": "2026-12-07T07:30:13.617131+00:00",
+          "pending_msg": 2307,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998126,
+      "last_deliver_tick": 998127,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
