@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Try to look less pathetic while crying over your ex's old hoodie.",
+              "sentence_ru": "Постарайся выглядеть менее жалко, рыдая над старым худи твоего бывшего.",
+              "word_form": "Try"
+            },
+            {
               "sentence": "Try not to cry when I fire you, HR is watching.",
               "sentence_ru": "Постарайся не плакать, когда я тебя увожу, кадровичка палит.",
               "word_form": "Try"
@@ -355,20 +360,15 @@
               "sentence": "Try to look surprised when my ex texts me at 3 AM again.",
               "sentence_ru": "Постарайся сделать вид, что удивлен, когда мой бывший снова пишет мне в 3 часа ночи.",
               "word_form": "Try"
-            },
-            {
-              "sentence": "Local cats try to overthrow the mayor using confiscated laser pointers.",
-              "sentence_ru": "Местные коты пытаются свергнуть мэра с помощью конфискованных лазерных указок.",
-              "word_form": "try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 998079,
+          "due_tick": 998187,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-05T07:30:13.858822+00:00",
-          "pending_msg": 2274,
+          "last_sent_at": "2026-12-07T13:30:09.052216+00:00",
+          "pending_msg": 2316,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998138,
+      "last_deliver_tick": 998139,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop discussing my divorce on the stairs, your gossip is boring and pathetic.",
+              "sentence_ru": "Хватит обсуждать мой развод на лестнице, ваши сплетни скучны и жалки.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Stop the gossip, human, and fill my bowl before I ruin your Gucci shoes.",
               "sentence_ru": "Хватит сплетен, человек, и наполни мою миску, пока я не испортил твои туфли Gucci.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "My talking toaster spreads juicy gossip about the microwave's torrid affair with the blender.",
               "sentence_ru": "Мой говорящий тостер распускает сочные сплетни о бурной интрижке микроволновки с блендером.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "This vacuum cleaner sucks up dirt worse than my neighbors gossip about my new leather pants.",
-              "sentence_ru": "Этот пылесос всасывает грязь хуже, чем мои соседи сплетничают о моих новых кожаных штанах.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 998080,
+          "due_tick": 998187,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-05T08:00:21.364245+00:00",
-          "pending_msg": 2277,
+          "last_sent_at": "2026-12-07T13:30:13.089020+00:00",
+          "pending_msg": 2317,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998138,
+      "last_deliver_tick": 998139,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
