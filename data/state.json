@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex trying to slide into my DMs again will definitely discorage me from using dating apps forever.",
+              "sentence_ru": "Мой бывший, снова пытающийся залезть ко мне в личку, окончательно отобьет у меня желание пользоваться сайтами знакомств.",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "I wanted to text you that my new therapist tried to discorage me from calling you at 3 AM.",
               "sentence_ru": "Я хотел написать тебе, что мой новый психотерапевт пытался отговорить меня звонить тебе в 3 часа ночи.",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "My talking toaster tried to discourage me from eating burned bagels again.",
               "sentence_ru": "Мой говорящий тостер пытался отговорить меня снова жрать подгоревшие бублики.",
               "word_form": "discourage"
-            },
-            {
-              "sentence": "Local necromancers discorage teenagers from raising cheap zombies without a license.",
-              "sentence_ru": "Местные некроманты отговаривают подростков поднимать дешевых зомби без лицензии.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 998039,
+          "due_tick": 998185,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-04T11:30:21.778367+00:00",
-          "pending_msg": 2270,
+          "last_sent_at": "2026-12-07T12:30:35.616597+00:00",
+          "pending_msg": 2312,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998136,
+      "last_deliver_tick": 998137,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me you are opening the wet food too slowly, human.",
+              "sentence_ru": "Мне кажется, ты слишком медленно открываешь влажный корм, кожаный.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me that mutant pigeons are already voting in the mayoral elections.",
               "sentence_ru": "Мне кажется, что мутировавшие голуби уже голосуют на выборах мэра.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me my sanity left this room hours ago.",
               "sentence_ru": "Мне кажется, мой рассудок покинул эту комнату еще несколько часов назад.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me that Greg is stealing printer toner again to fuel his illegal toaster business.",
-              "sentence_ru": "Мне кажется, что Грег снова ворует тонер для принтера, чтобы развивать свой нелегальный тостерный бизнес.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998078,
+          "due_tick": 998185,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-05T07:00:15.140831+00:00",
-          "pending_msg": 2273,
+          "last_sent_at": "2026-12-07T12:30:39.639563+00:00",
+          "pending_msg": 2313,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998136,
+      "last_deliver_tick": 998137,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
