@@ -665,6 +665,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That aforementioned raccoon just stole my last crypto-wallet and flipped me off.",
+              "sentence_ru": "Тот самый вышеупомянутый енот только что украл мой последний криптокошелек и показал мне средний палец.",
+              "word_form": "aforementioned"
+            },
+            {
               "sentence": "Who the hell let the aforementioned goat eat my doormat again?",
               "sentence_ru": "Кто, черт возьми, позволил вышеупомянутой козе снова сожрать мой коврик?",
               "word_form": "aforementioned"
@@ -683,20 +688,15 @@
               "sentence": "The aforementioned degenerate who keeps pissing in the elevator will be fed to feral dogs.",
               "sentence_ru": "Вышеупомянутый дегенерат, который продолжает ссать в лифте, будет скормлен диким собакам.",
               "word_form": "aforementioned"
-            },
-            {
-              "sentence": "Who the hell let the aforementioned goat eat my doormat again?",
-              "sentence_ru": "Какого черта этот вышеупомянутый козел снова сожрал мой коврик у двери?",
-              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 998038,
+          "due_tick": 998184,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-04T11:00:14.018225+00:00",
-          "pending_msg": 2268,
+          "last_sent_at": "2026-12-07T12:07:45.202868+00:00",
+          "pending_msg": 2310,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998128,
+      "last_deliver_tick": 998136,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I watched the bulldozer demolish my ex-boyfriend's apartment while I ate popcorn.",
+              "sentence_ru": "Я смотрел, как бульдозер сносит квартиру моего бывшего, пока я ел попкорн.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "An angry drunk dinosaur decided to demolish the central bank just for fun.",
               "sentence_ru": "Разъяренный пьяный динозавр решил снести центральный банк просто ради веселья.",
               "word_form": "demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "Attention! We will demolish this cursed entrance if nobody stops playing techno at 4 AM.",
               "sentence_ru": "Внимание! Мы снесем этот проклятый подъезд, если никто не перестанет слушать техно в 4 утра.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "My angry ex-mother-in-law arrived with a bulldozer to demolish my treehouse.",
-              "sentence_ru": "Моя разъяренная бывшая теща приехала на бульдозере, чтобы снести мой домик на дереве.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 998039,
+          "due_tick": 998184,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-12-04T11:30:31.224181+00:00",
-          "pending_msg": 2271,
+          "last_sent_at": "2026-12-07T12:07:46.493891+00:00",
+          "pending_msg": 2311,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998128,
+      "last_deliver_tick": 998136,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-07",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
