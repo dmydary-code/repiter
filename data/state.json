@@ -419,6 +419,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Whenever my ex breathes, my soul shrivels into a bitter, vengeful raisin.",
+              "sentence_ru": "Всякий раз, когда моя бывшая дышит, моя душа сморщивается в горький, мстительный изюм.",
+              "word_form": "Whenever"
+            },
+            {
               "sentence": "Whenever you cry, my new girlfriend laughs so hard she snorts.",
               "sentence_ru": "Всякий раз когда ты плачешь, моя новая девушка так сильно смеется, что хрюкает.",
               "word_form": "Whenever"
@@ -437,20 +442,15 @@
               "sentence": "Karen brings up her crypto portfolio whenever the printer jams again.",
               "sentence_ru": "Карен заводит разговор про свой криптопортфель всякий раз, когда принтер снова зажевывает бумагу.",
               "word_form": "whenever"
-            },
-            {
-              "sentence": "My cat aggressively judges my life choices whenever I eat cheese naked on the kitchen floor.",
-              "sentence_ru": "Мой кот агрессивно оценивает мои жизненные выборы всякий раз, когда я голым ем сыр на кухонном полу.",
-              "word_form": "whenever"
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 998081,
+          "due_tick": 998222,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-05T08:30:17.835846+00:00",
-          "pending_msg": 2278,
+          "last_sent_at": "2026-12-08T07:00:24.649194+00:00",
+          "pending_msg": 2320,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998147,
+      "last_deliver_tick": 998174,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,6 +1192,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This influx of stray cats in our kitchen is getting out of hand, human.",
+              "sentence_ru": "Этот наплыв бродячих котов на нашей кухне выходит из-под контроля, двуногая.",
+              "word_form": "influx"
+            },
+            {
               "sentence": "This sudden influx of interns means I now have to share my stolen stapler.",
               "sentence_ru": "Этот внезапный наплыв стажеров означает, что мне теперь придется делиться моим украденным степлером.",
               "word_form": "influx"
@@ -1210,20 +1215,15 @@
               "sentence": "Our tiny hipster café wasn't ready for the sudden influx of feral raccoons.",
               "sentence_ru": "Наша крошечная хипстерская кофейня была не готова к внезапному наплыву диких енотов.",
               "word_form": "influx"
-            },
-            {
-              "sentence": "Because of this insane influx of weirdos, the elevator smells like wet dog again.",
-              "sentence_ru": "Из-за этого безумного наплыва каких-то фриков в лифте снова воняет мокрой собакой.",
-              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 998082,
+          "due_tick": 998222,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-05T09:00:25.927345+00:00",
-          "pending_msg": 2281,
+          "last_sent_at": "2026-12-08T07:00:32.764851+00:00",
+          "pending_msg": 2321,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998147,
+      "last_deliver_tick": 998174,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
