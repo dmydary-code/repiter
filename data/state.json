@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even a garbage bag looks luxury with a solid celebrity endorsement.",
+              "sentence_ru": "Даже мусорный пакет выглядит роскошно при солидной поддержке знаменитости.",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "That sketchy crypto scam failed despite a massive celebrity endorsement from a washed-up rapper.",
               "sentence_ru": "Эта сомнительная криптоафера провалилась несмотря на масштабную рекламу от списанного рэпера.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "That creepy celebrity endorsement for rat poison by apartment 42 is ruining our hallway vibes.",
               "sentence_ru": "Эта жуткая реклама крысиного яда со звездой от 42-й квартиры портит атмосферу в нашем коридоре.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "Your new boyfriend looks like he survives on celebrity endorsement and pure desperation.",
-              "sentence_ru": "Твой новый бойфренд выглядит так, будто выживает за счет рекламы у звезд и чи отчаяния.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 998128,
+          "due_tick": 998239,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-06T08:00:04.994119+00:00",
-          "pending_msg": 2292,
+          "last_sent_at": "2026-12-08T15:30:38.611422+00:00",
+          "pending_msg": 2334,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998190,
+      "last_deliver_tick": 998191,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,6 +1643,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mutant raccoons ramp up caffeine production to overthrow the local mayor.",
+              "sentence_ru": "Мутантские еноты наращивают производство кофеина, чтобы свергнуть местного мэра.",
+              "word_form": "ramp up"
+            },
+            {
               "sentence": "I had to ramp up my caffeine intake after reading these unhinged reviews.",
               "sentence_ru": "Мне пришлось увеличить дозу кофеина после прочтения этих невменяемых отзывов.",
               "word_form": "ramp up"
@@ -1661,20 +1666,15 @@
               "sentence": "I need to ramp up my crazy ex texts because you still haven't blocked me.",
               "sentence_ru": "Мне нужно нарастить объем моих безумных смсок бывшему, потому что ты до сих пор меня не заблокировал.",
               "word_form": "ramp up"
-            },
-            {
-              "sentence": "Human, ramp up the food delivery or I will consume your soul tonight.",
-              "sentence_ru": "Человек, наращивай поставки еды, иначе я сожру твою душу сегодня ночью.",
-              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 998129,
+          "due_tick": 998239,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-06T08:30:17.453845+00:00",
-          "pending_msg": 2295,
+          "last_sent_at": "2026-12-08T15:30:40.046547+00:00",
+          "pending_msg": 2335,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998190,
+      "last_deliver_tick": 998191,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
