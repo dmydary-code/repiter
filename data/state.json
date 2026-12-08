@@ -747,6 +747,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I stared at my ex on Tinder and felt profoundly dead inside.",
+              "sentence_ru": "Я пялился на бывшую в Тиндере и чувствовал себя глубоко мертвым внутри.",
+              "word_form": "profoundly"
+            },
+            {
               "sentence": "I was profoundly disgusted when my vibrator stopped working right in the middle.",
               "sentence_ru": "Я был глубоко отвращен, когда мой вибратор перестал работать прямо посреди процесса.",
               "word_form": "profoundly"
@@ -765,20 +770,15 @@
               "sentence": "We are profoundly disgusted by whoever keeps flushing concrete down the toilet in apt 44.",
               "sentence_ru": "Мы глубоко отвращены тем, кто продолжает смывать бетон в унитаз в 44-й квартире.",
               "word_form": "profoundly"
-            },
-            {
-              "sentence": "We are profoundly disgusted by whoever keeps flushing concrete down the toilet in apt 44.",
-              "sentence_ru": "Мы глубоко омерзели тем, кто продолжает смывать бетон в унитаз в 44-й квартире.",
-              "word_form": "profoundly"
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 998084,
+          "due_tick": 998235,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-05T10:00:04.276197+00:00",
-          "pending_msg": 2284,
+          "last_sent_at": "2026-12-08T13:30:04.723540+00:00",
+          "pending_msg": 2326,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998186,
+      "last_deliver_tick": 998187,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1438,6 +1438,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I'm inclined to think that the giant cyber-pigeon ate the mayor.",
+              "sentence_ru": "Я склоняюсь к тому, что гигантский кибер-голубь сожрал мэра.",
+              "word_form": "I'm inclined to think that"
+            },
+            {
               "sentence": "I'm inclined to think that your new boyfriend's face looks like a squashed potato.",
               "sentence_ru": "Я склонен думать, что лицо твоего нового парня похоже на мятый картофель.",
               "word_form": "I'm inclined to think that"
@@ -1456,20 +1461,15 @@
               "sentence": "I'm inclined to think that Greg stole my vegan yogurt from the office fridge again.",
               "sentence_ru": "Я склонен думать, что Грег снова спер мой веганский йогурт из офисного холодильника.",
               "word_form": "I'm inclined to think that"
-            },
-            {
-              "sentence": "I'm inclined to think that my ex is stalking me through my cat's Instagram.",
-              "sentence_ru": "Я склонен думать, что мой бывший следит за мной через Инстаграм моего кота.",
-              "word_form": "I'm inclined to think that"
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 998085,
+          "due_tick": 998235,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-05T10:30:23.440350+00:00",
-          "pending_msg": 2287,
+          "last_sent_at": "2026-12-08T13:30:11.513545+00:00",
+          "pending_msg": 2327,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998186,
+      "last_deliver_tick": 998187,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
