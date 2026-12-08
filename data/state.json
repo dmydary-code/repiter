@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I had to perpetuate my drunken mistake by texting you at 3 AM again.",
+              "sentence_ru": "Я был обязан увековечить свою пьяную ошибку, написав тебе в три часа ночи снова.",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Stop trying to perpetuate this terrible Friday meeting tradition just to avoid doing real work.",
               "sentence_ru": "Хватит пытаться увековечить эту ужасную традицию пятничных совещаний только чтобы не работать.",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "This terrible cream seems to perpetuate my eternal suffering and disgusting wrinkles!",
               "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и отвратительные морщины!",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "This terrible cream seems to perpetuate my eternal suffering and wrinkles.",
-              "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и морщины.",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 998083,
+          "due_tick": 998234,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-05T09:30:15.430899+00:00",
-          "pending_msg": 2282,
+          "last_sent_at": "2026-12-08T13:23:34.723161+00:00",
+          "pending_msg": 2324,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998175,
+      "last_deliver_tick": 998186,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, your trash bags in the hallway smell like rotting corpses, stop it.",
+              "sentence_ru": "В общем и целом, ваши мусорные пакеты в коридоре воняют как гниющие трупы, прекратите это.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, your new boyfriend looks like a thumb that survived a blender.",
               "sentence_ru": "В целом, твой новый парень выглядит как большой палец, переживший блендер.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, our new boss is just a walking disaster in a cheap suit.",
               "sentence_ru": "В общем и целом, наш новый босс — просто ходячая катастрофа в дешевом костюме.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, Scorpio, tomorrow you will accidentally ruin an ex's wedding and feel zero guilt.",
-              "sentence_ru": "В общем и целом, Скорпион, завтра ты случайно сорвешь свадьбу бывшего и не почувствуешь ни капли вины.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 998084,
+          "due_tick": 998234,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-05T10:00:05.612034+00:00",
-          "pending_msg": 2285,
+          "last_sent_at": "2026-12-08T13:23:38.484425+00:00",
+          "pending_msg": 2325,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998175,
+      "last_deliver_tick": 998186,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
