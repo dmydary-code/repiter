@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I won't mince words: this dildo vibrated so weakly my cat fell asleep on it.",
+              "sentence_ru": "Я не буду подбирать выражения: этот фаллоимитатор вибрировал так слабо, что мой кот на нем уснул.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "He didn't mince words when telling his cat that the stolen sausage tasted like betrayal.",
               "sentence_ru": "Он не церемонился в выражениях, объясняя своему коту, что украденная колбаса на вкус как предательство.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "I didn't mince words when telling my ex his new haircut looks like a dead ferret.",
               "sentence_ru": "Я не церемонился в выражениях, когда говорил своему бывшему, что его новая стрижка похожа на мертвого хорька.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "Scorpio won't mince words when telling your boss he looks like a drunk raccoon.",
-              "sentence_ru": "Скорпион не станет подбирать выражения, заявляя вашему боссу, что он похож на пьяного енота.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998085,
+          "due_tick": 998236,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-05T10:30:20.662936+00:00",
-          "pending_msg": 2286,
+          "last_sent_at": "2026-12-08T14:00:21.596730+00:00",
+          "pending_msg": 2328,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998187,
+      "last_deliver_tick": 998188,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow your ex and their new partner will altogether vanish into a parallel dimension.",
+              "sentence_ru": "Завтра твой бывший и их новый партнер совсем испарятся в параллельное измерение.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "Your weird cats scratched 47 doors, which costs 5000 dollars altogether!",
               "sentence_ru": "Ваши странные коты исцарапали 47 дверей, а это в сумме 5000 долларов!",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "I lost my mind altogether when you blocked me at 3 AM.",
               "sentence_ru": "Я вообще потерял рассудок, когда ты заблокировала меня в три часа ночи.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "We lost our dignity, our pants, and our minds altogether at the corporate party.",
-              "sentence_ru": "Мы потеряли достоинство, штаны и рассудок разом на корпоративе.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 998126,
+          "due_tick": 998236,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-06T07:00:10.144868+00:00",
-          "pending_msg": 2289,
+          "last_sent_at": "2026-12-08T14:00:44.500418+00:00",
+          "pending_msg": 2329,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998187,
+      "last_deliver_tick": 998188,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-08",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
