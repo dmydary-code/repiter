@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "He tried to hide his bald spot with a disgusting compound of mayonnaise and cat hair.",
+              "sentence_ru": "Он попытался скрыть свою лысину отвратительной смесью из майонеза и кошачьей шерсти.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "My terrible life choices somehow compound into this glorious, burning dumpster fire of despair.",
               "sentence_ru": "Мои ужасные жизненные выборы почему-то соединяются в этот славный, пылающий мусорный контейнер отчаяния.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "Your terrible breath only compounds the disaster of this Monday morning meeting.",
               "sentence_ru": "Твой ужасный запах изо рта только усугубляет катастрофу этого утреннего совещания в понедельник.",
               "word_form": "compounds"
-            },
-            {
-              "sentence": "My ex built a secret compound for cats, and now he is the mayor of meow.",
-              "sentence_ru": "Бывший построил секретный компаунд для котов, и теперь он мэр мяу.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 998175,
+          "due_tick": 998285,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-07T07:30:12.563116+00:00",
-          "pending_msg": 2306,
+          "last_sent_at": "2026-12-09T14:30:54.433525+00:00",
+          "pending_msg": 2348,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998236,
+      "last_deliver_tick": 998237,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "While our ceiling is collapsing, drug dealers in apartment 48 continue to flourish and blast techno.",
+              "sentence_ru": "Пока наш потолок рушится, барыги из 48-й квартиры продолжают процветать и громыхать техно.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "My stolen gnomes flourish in the dark basement, fueled by pure chaos and pizza.",
               "sentence_ru": "Мои украденные гномы процветают в темном подвале, подпитываемые чистым хаосом и пиццей.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "Stolen radioactive hamsters help local mafia bosses flourish in downtown Miami.",
               "sentence_ru": "Украденные радиоактивные хомяки помогают боссам местной мафии процветать в центре Майами.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "My stolen gnomes began to flourish after I started feeding them pure vodka.",
-              "sentence_ru": "Мои украденные гномы начали процветать после того, как я стал кормить их чистой водкой.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998176,
+          "due_tick": 998285,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-07T08:00:16.568267+00:00",
-          "pending_msg": 2309,
+          "last_sent_at": "2026-12-09T14:30:56.429827+00:00",
+          "pending_msg": 2349,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998236,
+      "last_deliver_tick": 998237,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
