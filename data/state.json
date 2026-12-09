@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That taste for expensive champagne is just an acquired flex to impress my ex.",
+              "sentence_ru": "Эта тяга к дорогому шампанскому — просто показуха, чтобы впечатлить бывшую.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "I acquired a new sugar daddy, so lose my number forever.",
               "sentence_ru": "Я приобрел нового папика, так что потеряй мой номер навсегда.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "I acquired this cursed antique mirror just to piss off my mother-in-law.",
               "sentence_ru": "Я приобрел это проклятое антикварное зеркало только для того, чтобы взбесить тещу.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "Attention! All acquired alcohol from apartment 42 will be confiscated for scientific research by drunk cats.",
-              "sentence_ru": "Внимание! Весь приобретенный алкоголь из квартиры 42 будет конфискован для научных исследований пьяными котами.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998131,
+          "due_tick": 998281,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-06T09:30:12.459757+00:00",
-          "pending_msg": 2298,
+          "last_sent_at": "2026-12-09T12:30:20.355561+00:00",
+          "pending_msg": 2340,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998232,
+      "last_deliver_tick": 998233,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Cats of the backstreets demand respect and tribute in fish bones or prepare to bleed.",
+              "sentence_ru": "Коты трущоб требуют уважения и дань рыбными костями или готовьтесь истечь кровью.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "Escaping my ex in the backstreets because paying child support is for cowards.",
               "sentence_ru": "Убегаю от бывшей по трущобам, потому что платить алименты — для трусов.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "I am hiding from your new psycho boyfriend in the darkest backstreets right now.",
               "sentence_ru": "Я сейчас прячусь от твоего нового психованного бойфренда в самых темных переулках.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "HR uses the backstreets to hunt for new talent because normal people avoid us.",
-              "sentence_ru": "Отдел кадров шарахается по трущобам в поисках новых талантов, потому что нормальные люди нас избегают.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998132,
+          "due_tick": 998281,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-06T10:00:30.406148+00:00",
-          "pending_msg": 2301,
+          "last_sent_at": "2026-12-09T12:30:21.892472+00:00",
+          "pending_msg": 2341,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998232,
+      "last_deliver_tick": 998233,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
