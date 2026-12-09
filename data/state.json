@@ -583,6 +583,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My lazy husband never lifts a finger in the house, while I drown in chaos.",
+              "sentence_ru": "Мой ленивый муж никогда не ударяет палец о палец дома, пока я тону в хаосе.",
+              "word_form": "lifts a finger in the house"
+            },
+            {
               "sentence": "If lazy Bob lifts a finger in the house, the apocalypse is officially scheduled for tomorrow.",
               "sentence_ru": "Если ленивый Боб ударит палец о палец по дому, апокалипсис официально назначен на завтра.",
               "word_form": "lifts a finger in the house"
@@ -601,20 +606,15 @@
               "sentence": "My lazy roommate never lifts a finger in the house, except to summon pizza.",
               "sentence_ru": "Мой ленивый соседик палец о палец не ударяет в доме, разве что чтобы заказать пиццу.",
               "word_form": "lifts a finger in the house"
-            },
-            {
-              "sentence": "Cancer never lifts a finger in the house, so expect your lazy cat to finally pay rent tomorrow.",
-              "sentence_ru": "Рак никогда не ударяет палец о палец по дому, так что жди, пока твой ленивый кот завтра наконец заплатит за аренду.",
-              "word_form": "lifts a finger in the house"
             }
           ],
           "created_at": "2026-08-30T18:34:08.277035+00:00",
-          "due_tick": 998129,
+          "due_tick": 998279,
           "id": "4063be8339",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-06T08:30:16.143223+00:00",
-          "pending_msg": 2294,
+          "last_sent_at": "2026-12-09T11:42:36.799724+00:00",
+          "pending_msg": 2336,
           "reps": 0,
           "step": 0,
           "word": "lifts a finger in the house",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998197,
+      "last_deliver_tick": 998231,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This weird psychic tried to impose his cursed crystals on me during the delivery!",
+              "sentence_ru": "Этот странный экстрасенс попытался навязать мне свои проклятые кристаллы прямо во время доставки!",
+              "word_form": "impose"
+            },
+            {
               "sentence": "My cat tries to impose his sleep schedule on me at 3 AM.",
               "sentence_ru": "Мой кот пытается навязать мне свой режим сна в 3 часа ночи.",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "Why must they always impose their pathetic toxic positivity on my glorious misery?",
               "sentence_ru": "Почему они вечно должны навязывать свой жалкий токсичный позитив моему великолепному страданию?",
               "word_form": "impose"
-            },
-            {
-              "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
-              "sentence_ru": "Я не хотел навязывать тебе свой новый крипто-культ в 3 часа ночи.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998130,
+          "due_tick": 998279,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-06T09:00:02.686013+00:00",
-          "pending_msg": 2297,
+          "last_sent_at": "2026-12-09T11:42:38.901869+00:00",
+          "pending_msg": 2337,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998197,
+      "last_deliver_tick": 998231,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
