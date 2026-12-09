@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A cheeky raccoon stole the mayor's toupee and live-streamed the escape.",
+              "sentence_ru": "Наглый енот украл парик мэра и запустил побег в прямой эфир.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "A cheeky pigeon stole the Pope’s hat and live-streamed the escape.",
               "sentence_ru": "Наглый голубь украл папскую шляпу и вёл стрим побега.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "A cheeky Aries will steal the boss's coffee and blame the office ghost tomorrow.",
               "sentence_ru": "Завтра наглый Овен стыбзит кофе у босса и свалит всё на офисного призрака.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "A cheeky pigeon stole the Pope’s hat during the apocalypse.",
-              "sentence_ru": "Наглый голубь украл шляпу Папы Римского во время апокалипсиса.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 998174,
+          "due_tick": 998284,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-07T07:00:10.963042+00:00",
-          "pending_msg": 2304,
+          "last_sent_at": "2026-12-09T14:00:12.235098+00:00",
+          "pending_msg": 2346,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998235,
+      "last_deliver_tick": 998236,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My soul is just as drab and lifeless as these cheap office walls.",
+              "sentence_ru": "Моя душа такая же унылая и безжизненная, как эти дешевые офисные стены.",
+              "word_form": "drab"
+            },
+            {
               "sentence": "Stop wearing this drab jacket, Zina, you look like a depressed wet pigeon!",
               "sentence_ru": "Хватит носить эту унылую куртку, Зина, ты выглядишь как депрессивный мокрый голубь!",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "My ex-boyfriend's soul looks as drab as his mom's boiled cabbage.",
               "sentence_ru": "Душа моего бывшего выглядит такой же унылой, как вареная капуста его мамы.",
               "word_form": "drab"
-            },
-            {
-              "sentence": "This drab dress made my ex look like a sad wet pigeon.",
-              "sentence_ru": "Это унылое платье заставляло мою бывшую выглядеть как грустный мокрый голубь.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 998175,
+          "due_tick": 998284,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-07T07:30:13.617131+00:00",
-          "pending_msg": 2307,
+          "last_sent_at": "2026-12-09T14:00:25.650518+00:00",
+          "pending_msg": 2347,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998235,
+      "last_deliver_tick": 998236,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
