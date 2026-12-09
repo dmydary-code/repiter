@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your 3-year-old nephew can totally devastate a living room in under five minutes.",
+              "sentence_ru": "Ваш трехлетний племянник может полностью разгромить гостиную меньше чем за пять минут.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "That feral raccoon gang will devastate our lobby if nobody calls animal control!",
               "sentence_ru": "Эта дикая бандия енотов разнесет наше лобби, если никто не вызовет отлов!",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "My ex tried to devastate my life, but I just ordered a pizza instead.",
               "sentence_ru": "Моя бывшая попыталась разрушить мою жизнь, но я просто заказал пиццу.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "My angry cat will devastate the entire living room if I buy cheap kibble.",
-              "sentence_ru": "Мой злой кот полностью разнесет всю гостиную, если я куплю дешевый сухой корм.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 998176,
+          "due_tick": 998286,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-07T08:00:15.381082+00:00",
-          "pending_msg": 2308,
+          "last_sent_at": "2026-12-09T15:00:16.225245+00:00",
+          "pending_msg": 2350,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998237,
+      "last_deliver_tick": 998238,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Attention, alcoholics! City hall will demolish apartment 42 because your parties cause tectonic shifts.",
+              "sentence_ru": "Внимание, алкаши! Мэрия снесет квартиру 42, потому что ваши тусовки вызывают тектонические сдвиги.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "I watched the bulldozer demolish my ex-boyfriend's apartment while I ate popcorn.",
               "sentence_ru": "Я смотрел, как бульдозер сносит квартиру моего бывшего, пока я ел попкорн.",
               "word_form": "demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "I will demolish this stupid velvet couch if you do not feed me right now.",
               "sentence_ru": "Я снесу этот тупой бархатный диван, если ты не покормишь меня прямо сейчас.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "Attention! We will demolish this cursed entrance if nobody stops playing techno at 4 AM.",
-              "sentence_ru": "Внимание! Мы снесем этот проклятый подъезд, если никто не перестанет слушать техно в 4 утра.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 998184,
+          "due_tick": 998286,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-12-07T12:07:46.493891+00:00",
-          "pending_msg": 2311,
+          "last_sent_at": "2026-12-09T15:00:23.442708+00:00",
+          "pending_msg": 2351,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998237,
+      "last_deliver_tick": 998238,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-09",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
