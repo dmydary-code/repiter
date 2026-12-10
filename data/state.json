@@ -873,8 +873,8 @@
       "last_deliver_tick": 998293,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-10",
-      "sent_today": 7,
+      "sent_date": "2026-12-11",
+      "sent_today": 0,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1728,8 +1728,8 @@
       "last_deliver_tick": 998293,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-10",
-      "sent_today": 7,
+      "sent_date": "2026-12-11",
+      "sent_today": 0,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
