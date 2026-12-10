@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbor from 42 flat barked plaintively in our chat because my bass shook his precious tea.",
+              "sentence_ru": "Сосед из 42 квартиры жалобно завыл в нашем чате из-за того, что мой бас тряс его драгоценный чай.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "Your ex will text you plaintively at 3 AM asking for their stolen dignity back.",
               "sentence_ru": "Твой бывший напишет тебе жалобно в 3 часа ночи с просьбой вернуть украденное достоинство.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "Chad stared at the last donut in the breakroom, weeping plaintively until someone hid it.",
               "sentence_ru": "Чэд уставился на последний пончик в комнате отдыха, жалобно рыдая, пока кто-то его не спрятал.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "The raccoon barked plaintively at the microwave because the hot pocket was still frozen.",
-              "sentence_ru": "Енот жалобно лаял на микроволновку, потому что хот-покет всё ещё был заморожен.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998188,
+          "due_tick": 998339,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-07T14:00:23.163050+00:00",
-          "pending_msg": 2318,
+          "last_sent_at": "2026-12-10T17:30:24.075160+00:00",
+          "pending_msg": 2360,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998290,
+      "last_deliver_tick": 998291,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-10",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,6 +1192,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This sudden influx of annoying interns means I have to hide my good booze in the ceiling.",
+              "sentence_ru": "Этот внезапный наплыв бесячих стажеров означает, что мне придется прятать хорошее бухло в потолке.",
+              "word_form": "influx"
+            },
+            {
               "sentence": "This influx of stray cats in our kitchen is getting out of hand, human.",
               "sentence_ru": "Этот наплыв бродячих котов на нашей кухне выходит из-под контроля, двуногая.",
               "word_form": "influx"
@@ -1210,20 +1215,15 @@
               "sentence": "Due to the influx of weird ghouls in the lobby, elevator is temporarily banned.",
               "sentence_ru": "Из-за наплыва странных упырей в холле лифт временно запрещен.",
               "word_form": "influx"
-            },
-            {
-              "sentence": "Our tiny hipster café wasn't ready for the sudden influx of feral raccoons.",
-              "sentence_ru": "Наша крошечная хипстерская кофейня была не готова к внезапному наплыву диких енотов.",
-              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 998222,
+          "due_tick": 998339,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-08T07:00:32.764851+00:00",
-          "pending_msg": 2321,
+          "last_sent_at": "2026-12-10T17:30:25.307805+00:00",
+          "pending_msg": 2361,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998290,
+      "last_deliver_tick": 998291,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-10",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
