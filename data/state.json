@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Saturn will undermine your career plans, just like your cat ruins your new couch.",
+              "sentence_ru": "Сатурн подорвет твои карьерные планы, точно так же как твой кот уничтожает твой новый диван.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Saturn will undermine your career plans by making your boss slip on a banana.",
               "sentence_ru": "Сатурн подорвет твои карьерные планы, заставив твоего босса поскользнуться на банане.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "Who keeps trying to undermine the elevator floor with a rusty spoon?",
               "sentence_ru": "Кто постоянно пытается подкопать пол в лифте ржавой ложкой?",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "Her constant whispering seems to undermine my last shreds of sanity.",
-              "sentence_ru": "Её постоянное шёпотное капание на мозги подрывает мои последние крохи рассудка.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 998186,
+          "due_tick": 998320,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-07T13:00:33.941007+00:00",
-          "pending_msg": 2314,
+          "last_sent_at": "2026-12-10T08:00:01.755051+00:00",
+          "pending_msg": 2356,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998271,
+      "last_deliver_tick": 998272,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-10",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop this cheap gossip, human, and fill my bowl before I ruin your shoes.",
+              "sentence_ru": "Хватит этих дешевых сплетен, кожаная, и наполни мою миску, пока я не испортил твои туфли.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Stop discussing my divorce on the stairs, your gossip is boring and pathetic.",
               "sentence_ru": "Хватит обсуждать мой развод на лестнице, ваши сплетни скучны и жалки.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Mars in Gemini makes your toxic gossip hit the group chat with deadly precision tomorrow.",
               "sentence_ru": "Марс в Близнецах сделает так, что завтра твои токсичные сплетни прилетять в чат с убойной точностью.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "My talking toaster spreads juicy gossip about the microwave's torrid affair with the blender.",
-              "sentence_ru": "Мой говорящий тостер распускает сочные сплетни о бурной интрижке микроволновки с блендером.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 998187,
+          "due_tick": 998320,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-07T13:30:13.089020+00:00",
-          "pending_msg": 2317,
+          "last_sent_at": "2026-12-10T08:00:02.960370+00:00",
+          "pending_msg": 2357,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998271,
+      "last_deliver_tick": 998272,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-10",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
