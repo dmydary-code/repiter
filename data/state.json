@@ -665,6 +665,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I still blame the aforementioned ex for ruining my taste in men forever.",
+              "sentence_ru": "Я до сих пор виню вышеупомянутого бывшего за то, что он навсегда испортил мой вкус на мужчин.",
+              "word_form": "aforementioned"
+            },
+            {
               "sentence": "That aforementioned raccoon just stole my last crypto-wallet and flipped me off.",
               "sentence_ru": "Тот самый вышеупомянутый енот только что украл мой последний криптокошелек и показал мне средний палец.",
               "word_form": "aforementioned"
@@ -683,20 +688,15 @@
               "sentence": "The aforementioned raccoon stole my pants and is now running my crypto portfolio.",
               "sentence_ru": "Вышеупомянутый енот украл мои штаны и теперь управляет моим криптопортфелем.",
               "word_form": "aforementioned"
-            },
-            {
-              "sentence": "The aforementioned degenerate who keeps pissing in the elevator will be fed to feral dogs.",
-              "sentence_ru": "Вышеупомянутый дегенерат, который продолжает ссать в лифте, будет скормлен диким собакам.",
-              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 998184,
+          "due_tick": 998318,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-07T12:07:45.202868+00:00",
-          "pending_msg": 2310,
+          "last_sent_at": "2026-12-10T07:00:17.661757+00:00",
+          "pending_msg": 2352,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998242,
+      "last_deliver_tick": 998270,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-10",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me my sanity left this room hours ago.",
+              "sentence_ru": "Мне кажется, мой рассудок покинул эту комнату несколько часов назад.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me you are opening the wet food too slowly, human.",
               "sentence_ru": "Мне кажется, ты слишком медленно открываешь влажный корм, кожаный.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me that mutant pigeons have successfully seized control of the Pentagon.",
               "sentence_ru": "Мне кажется, что мутировавшие голуби успешно захватили контроль над Пентагоном.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me my sanity left this room hours ago.",
-              "sentence_ru": "Мне кажется, мой рассудок покинул эту комнату еще несколько часов назад.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998185,
+          "due_tick": 998318,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-07T12:30:39.639563+00:00",
-          "pending_msg": 2313,
+          "last_sent_at": "2026-12-10T07:00:18.806670+00:00",
+          "pending_msg": 2353,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998242,
+      "last_deliver_tick": 998270,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-10",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
