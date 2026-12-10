@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I know I said we're over, but please don't discorage my midnight texts with your new boring life.",
+              "sentence_ru": "Я знаю, что мы расстались, но пожалуйста, не отбивай охогу отвечать на мои ночные смс своей новой скучной жизнью.",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "My ex trying to slide into my DMs again will definitely discorage me from using dating apps forever.",
               "sentence_ru": "Мой бывший, снова пытающийся залезть ко мне в личку, окончательно отобьет у меня желание пользоваться сайтами знакомств.",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "Please do not discorage our weird neighbors from sacrificing their plastic flamingos to Satan.",
               "sentence_ru": "Пожалуйста, не отговаривайте наших странных соседей приносить в жертву Сатане их пластиковых фламинго.",
               "word_form": "discorage"
-            },
-            {
-              "sentence": "My talking toaster tried to discourage me from eating burned bagels again.",
-              "sentence_ru": "Мой говорящий тостер пытался отговорить меня снова жрать подгоревшие бублики.",
-              "word_form": "discourage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 998185,
+          "due_tick": 998319,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-07T12:30:35.616597+00:00",
-          "pending_msg": 2312,
+          "last_sent_at": "2026-12-10T07:30:22.246066+00:00",
+          "pending_msg": 2354,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998270,
+      "last_deliver_tick": 998271,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-10",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1110,6 +1110,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Attention! All loud neighbors will undergo mandatory exorcism in the basement tonight.",
+              "sentence_ru": "Внимание! Все шумные соседи сегодня ночью подвергнутся обязательному изгнанию демонов в подвале.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "I had to undergo emergency therapy after seeing your new boyfriend's face.",
               "sentence_ru": "Мне пришлось пройти экстренную терапию после того, как я увидела лицо твоего нового парня.",
               "word_form": "undergo"
@@ -1128,20 +1133,15 @@
               "sentence": "My pet raccoon had to undergo an emergency nose job after sniffing a cactus.",
               "sentence_ru": "Моему домашнему еноту пришлось перенести экстренную пластику носа после того, как он понюхал кактус.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "My pet raccoon had to undergo a secret surgery to remove stolen diamonds.",
-              "sentence_ru": "Моему домашнему еноту пришлось перенести секретную операцию по удалению краденых бриллиантов.",
-              "word_form": "to undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 998186,
+          "due_tick": 998319,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-07T13:00:44.586248+00:00",
-          "pending_msg": 2315,
+          "last_sent_at": "2026-12-10T07:30:23.768933+00:00",
+          "pending_msg": 2355,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998270,
+      "last_deliver_tick": 998271,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-10",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
