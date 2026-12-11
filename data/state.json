@@ -583,6 +583,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Nobody lifts a finger in the house, so I am drowning in dirty dishes!",
+              "sentence_ru": "Никто в доме палец о палец не ударит, так что я тону в грязной посуде!",
+              "word_form": "lifts a finger in the house"
+            },
+            {
               "sentence": "My lazy husband never lifts a finger in the house, while I drown in chaos.",
               "sentence_ru": "Мой ленивый муж никогда не ударяет палец о палец дома, пока я тону в хаосе.",
               "word_form": "lifts a finger in the house"
@@ -601,20 +606,15 @@
               "sentence": "A lazy ghost never lifts a finger in the house, leaving all the poltergeist chores to his stressed wife.",
               "sentence_ru": "Ленивый призрак никогда не ударяет палец о палец по дому, оставляя всю полтергейст-рутину своей задерганной жене.",
               "word_form": "lifts a finger in the house"
-            },
-            {
-              "sentence": "My lazy roommate never lifts a finger in the house, except to summon pizza.",
-              "sentence_ru": "Мой ленивый соседик палец о палец не ударяет в доме, разве что чтобы заказать пиццу.",
-              "word_form": "lifts a finger in the house"
             }
           ],
           "created_at": "2026-08-30T18:34:08.277035+00:00",
-          "due_tick": 998279,
+          "due_tick": 998375,
           "id": "4063be8339",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-09T11:42:36.799724+00:00",
-          "pending_msg": 2336,
+          "last_sent_at": "2026-12-11T11:30:09.799434+00:00",
+          "pending_msg": 2378,
           "reps": 0,
           "step": 0,
           "word": "lifts a finger in the house",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998326,
+      "last_deliver_tick": 998327,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1356,6 +1356,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that whoever keeps stealing doormats will burn in apartment hell.",
+              "sentence_ru": "Я придерживаюсь мнения, что тот, кто продолжает воровать коврики, сгорит в адском подъезде.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that eating pizza in bed is a basic human right.",
               "sentence_ru": "Я придерживаюсь мнения, что есть пиццу в постели — это базовое право человека.",
               "word_form": "I hold the view that"
@@ -1374,20 +1379,15 @@
               "sentence": "I hold the view that pineapple on pizza is a crime punishable by exile to Siberia.",
               "sentence_ru": "Я придерживаюсь мнения, что ананасы на пицце — это преступление, караемое ссылкой в Сибирь.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that my talking raccoon should pay half of the rent.",
-              "sentence_ru": "Я придерживаюсь мнения, что мой говорящий енот должен платить половину квартплаты.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 998280,
+          "due_tick": 998375,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-09T12:00:08.069374+00:00",
-          "pending_msg": 2339,
+          "last_sent_at": "2026-12-11T11:30:10.987073+00:00",
+          "pending_msg": 2379,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998326,
+      "last_deliver_tick": 998327,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
