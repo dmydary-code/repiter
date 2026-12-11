@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That tragic celebrity endorsement made me eat dog food just to feel rich.",
+              "sentence_ru": "Такая убогая реклама со звездой заставила меня жрать собачий корм, просто чтобы почувствовать себя богатым.",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "Even a garbage bag looks luxury with a solid celebrity endorsement.",
               "sentence_ru": "Даже мусорный пакет выглядит роскошно при солидной поддержке знаменитости.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "That garbage celebrity endorsement for crypto made my neighbor lose all his rent money.",
               "sentence_ru": "Эта дебильная реклама криптовалюты со звездой заставила моего соседа проиграть все деньги на аренду.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "That creepy celebrity endorsement for rat poison by apartment 42 is ruining our hallway vibes.",
-              "sentence_ru": "Эта жуткая реклама крысиного яда со звездой от 42-й квартиры портит атмосферу в нашем коридоре.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 998239,
+          "due_tick": 998374,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-08T15:30:38.611422+00:00",
-          "pending_msg": 2334,
+          "last_sent_at": "2026-12-11T11:00:11.339665+00:00",
+          "pending_msg": 2376,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998325,
+      "last_deliver_tick": 998326,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
+              "sentence_ru": "Я не хотел навязывать тебе свой новый криптокульт в 3 часа ночи.",
+              "word_form": "impose"
+            },
+            {
               "sentence": "This weird psychic tried to impose his cursed crystals on me during the delivery!",
               "sentence_ru": "Этот странный экстрасенс попытался навязать мне свои проклятые кристаллы прямо во время доставки!",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "Mars will try to impose mandatory pantsless hours on your stubborn boss tomorrow.",
               "sentence_ru": "Завтра Марс попытается навязать обязательные часы без штанов твоему упрямому боссу.",
               "word_form": "impose"
-            },
-            {
-              "sentence": "Why must they always impose their pathetic toxic positivity on my glorious misery?",
-              "sentence_ru": "Почему они вечно должны навязывать свой жалкий токсичный позитив моему великолепному страданию?",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998279,
+          "due_tick": 998374,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-09T11:42:38.901869+00:00",
-          "pending_msg": 2337,
+          "last_sent_at": "2026-12-11T11:00:12.395671+00:00",
+          "pending_msg": 2377,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998325,
+      "last_deliver_tick": 998326,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
