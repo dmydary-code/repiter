@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My cat and the serial killer hiding in my closet totally hit it off.",
+              "sentence_ru": "Мой кот и серийный убийца, прячущийся в моем шкафу, сразу нашли общий язык.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "My cat and the demonic entity from my closet really hit it off.",
               "sentence_ru": "Мой кот и демоническая сущность из шкафа сразу нашли общий язык.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "Remember how we hit it off at that dumpster? Anyway, send nudes.",
               "sentence_ru": "Помнишь, как мы сразу нашли общий язык у того мусорного контейнера? Короче, скинь голые фотки.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "Our new alcoholic neighbor and the stray pitbull hit it off instantly and now terrorize the yard.",
-              "sentence_ru": "Наш новый сосед-алкаш и бродячий питбуль сразу нашли общий язык и теперь терроризируют двор.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 998238,
+          "due_tick": 998373,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-08T15:00:34.585133+00:00",
-          "pending_msg": 2332,
+          "last_sent_at": "2026-12-11T10:30:13.667521+00:00",
+          "pending_msg": 2374,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998324,
+      "last_deliver_tick": 998325,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,6 +1643,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I had to ramp up my ex's therapy payments after she threatened to leak my search history.",
+              "sentence_ru": "Мне пришлось увеличить выплаты на терапию бывшей после того, как она пригрозила слить мою историю поиска.",
+              "word_form": "ramp up"
+            },
+            {
               "sentence": "Mutant raccoons ramp up caffeine production to overthrow the local mayor.",
               "sentence_ru": "Мутантские еноты наращивают производство кофеина, чтобы свергнуть местного мэра.",
               "word_form": "ramp up"
@@ -1661,20 +1666,15 @@
               "sentence": "Grandma decided to ramp up the raccoon breeding program right inside her tiny kitchen.",
               "sentence_ru": "Бабушка решила нарастить темпы программы разведения енотов прямо посреди своей крошечной кухни.",
               "word_form": "ramp up"
-            },
-            {
-              "sentence": "I need to ramp up my crazy ex texts because you still haven't blocked me.",
-              "sentence_ru": "Мне нужно нарастить объем моих безумных смсок бывшему, потому что ты до сих пор меня не заблокировал.",
-              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 998239,
+          "due_tick": 998373,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-08T15:30:40.046547+00:00",
-          "pending_msg": 2335,
+          "last_sent_at": "2026-12-11T10:30:14.742573+00:00",
+          "pending_msg": 2375,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998324,
+      "last_deliver_tick": 998325,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
