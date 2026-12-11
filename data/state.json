@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "While I choke on cheap instant noodles, my ex-boss is rolling in money.",
+              "sentence_ru": "Пока я дарюсь дешевым дошираком, мой бывший босс купается в деньгах.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "The local stray cat is now rolling in money after biting a tech billionaire live on TV.",
               "sentence_ru": "Местный бродячий кот теперь купается в деньгах после того, как укусил техномиллиардера в прямом эфире.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "Stop crying about cheap food, human, we are rolling in money and I demand gold-plated tuna!",
               "sentence_ru": "Хватит ныть из-за дешевой еды, человек, мы купаемся в деньгах, и я требую тунец в позолоте!",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "Our CEO is rolling in money, yet we still use toilet paper that is basically sandpaper.",
-              "sentence_ru": "Наш гендиректор купается в деньгах, а мы всё еще пользуемся туалетной бумагой, которая по сути является наждачкой.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 998280,
+          "due_tick": 998376,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-09T12:00:06.422829+00:00",
-          "pending_msg": 2338,
+          "last_sent_at": "2026-12-11T12:00:08.103202+00:00",
+          "pending_msg": 2380,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998327,
+      "last_deliver_tick": 998328,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop dumping your weird stolen furniture in our backstreets, degenerate neighbors!",
+              "sentence_ru": "Хватит сваливать свою странную краденую мебель в наших переулках, дегенеративные соседи!",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "Cats of the backstreets demand respect and tribute in fish bones or prepare to bleed.",
               "sentence_ru": "Коты трущоб требуют уважения и дань рыбными костями или готовьтесь истечь кровью.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "I steal fish from the rich and hide in dark backstreets.",
               "sentence_ru": "Я ворую рыбу у богачей и прячусь в темных трущобах.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "I am hiding from your new psycho boyfriend in the darkest backstreets right now.",
-              "sentence_ru": "Я сейчас прячусь от твоего нового психованного бойфренда в самых темных переулках.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998281,
+          "due_tick": 998376,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-09T12:30:21.892472+00:00",
-          "pending_msg": 2341,
+          "last_sent_at": "2026-12-11T12:00:09.114815+00:00",
+          "pending_msg": 2381,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998327,
+      "last_deliver_tick": 998328,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
