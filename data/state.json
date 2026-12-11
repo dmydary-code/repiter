@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Aries, stop to mince words when telling your boss where to shove his KPIs.",
+              "sentence_ru": "Овны, прекратите церемониться в выражениях, когда указываете боссу, куда засунуть его KPI.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "I won't mince words: this dildo vibrated so weakly my cat fell asleep on it.",
               "sentence_ru": "Я не буду подбирать выражения: этот фаллоимитатор вибрировал так слабо, что мой кот на нем уснул.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "Aries, stop to mince words and tell your boss he looks like a boiled potato.",
               "sentence_ru": "Овны, хватит подбирать слова и скажите своему боссу, что он выглядит как вареная картофелина.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "I didn't mince words when telling my ex his new haircut looks like a dead ferret.",
-              "sentence_ru": "Я не церемонился в выражениях, когда говорил своему бывшему, что его новая стрижка похожа на мертвого хорька.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998236,
+          "due_tick": 998371,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-08T14:00:21.596730+00:00",
-          "pending_msg": 2328,
+          "last_sent_at": "2026-12-11T09:30:05.412116+00:00",
+          "pending_msg": 2370,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998322,
+      "last_deliver_tick": 998323,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I had to adjust my tinfoil hat so the CIA couldn't read my grocery list.",
+              "sentence_ru": "Мне пришлось поправить шапочку из фольги, чтобы ЦРУ не могло прочитать мой список продуктов.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "Had to adjust the straps so my cat stopped screaming during our walks.",
               "sentence_ru": "Пришлось отрегулировать ремешки, чтобы мой кот перестал орать во время прогулок.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "I had to adjust my tinfoil hat so the alien Wi-Fi stopped stealing my thoughts.",
               "sentence_ru": "Мне пришлось поправить шапочку из фольги, чтобы инопланетный вайфай перестал воровать мои мысли.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "Please adjust your damned subwoofer, my ceiling chandelier is already dancing a polka.",
-              "sentence_ru": "Пожалуйста, настройте свой гребаный сабвуфер, моя люстра на потолке уже танцует полику.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 998237,
+          "due_tick": 998371,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-08T14:30:48.201743+00:00",
-          "pending_msg": 2331,
+          "last_sent_at": "2026-12-11T09:30:06.469061+00:00",
+          "pending_msg": 2371,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998322,
+      "last_deliver_tick": 998323,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-11",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
