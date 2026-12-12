@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That cheeky neighbor parked his trash can right in front of my shiny BMW again.",
+              "sentence_ru": "Этот наглый соседа кусок дерьма снова поставил мусорный бак прямо перед моим блестящим бэхой.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "A cheeky raccoon stole the mayor's toupee and live-streamed the escape.",
               "sentence_ru": "Наглый енот украл парик мэра и запустил побег в прямой эфир.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "A cheeky raccoon stole my toupee and wore it to a job interview.",
               "sentence_ru": "Наглый енот украл мой парик и надел его на собеседование.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "A cheeky Aries will steal the boss's coffee and blame the office ghost tomorrow.",
-              "sentence_ru": "Завтра наглый Овен стыбзит кофе у босса и свалит всё на офисного призрака.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 998284,
+          "due_tick": 998433,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-09T14:00:12.235098+00:00",
-          "pending_msg": 2346,
+          "last_sent_at": "2026-12-12T16:30:25.408565+00:00",
+          "pending_msg": 2388,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998384,
+      "last_deliver_tick": 998385,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Karen managed to flourish in this toxic wasteland we call an office.",
+              "sentence_ru": "Карен умудрилась преуспеть в этой токсичной помойке, которую мы зовем офисом.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "While our ceiling is collapsing, drug dealers in apartment 48 continue to flourish and blast techno.",
               "sentence_ru": "Пока наш потолок рушится, барыги из 48-й квартиры продолжают процветать и громыхать техно.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "Our sales manager managed to flourish even while stealing office snacks every single day.",
               "sentence_ru": "Наш менеджер по продажам умудрялся процветать, даже воруя офисные снеки каждый божий день.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "Stolen radioactive hamsters help local mafia bosses flourish in downtown Miami.",
-              "sentence_ru": "Украденные радиоактивные хомяки помогают боссам местной мафии процветать в центре Майами.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998285,
+          "due_tick": 998433,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-09T14:30:56.429827+00:00",
-          "pending_msg": 2349,
+          "last_sent_at": "2026-12-12T16:30:26.449309+00:00",
+          "pending_msg": 2389,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998384,
+      "last_deliver_tick": 998385,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
