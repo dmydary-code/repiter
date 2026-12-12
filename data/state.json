@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I will devastate your new boyfriend's entire Spotify playlist while you are asleep.",
+              "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в спотифае, пока ты спишь.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "Your 3-year-old nephew can totally devastate a living room in under five minutes.",
               "sentence_ru": "Ваш трехлетний племянник может полностью разгромить гостиную меньше чем за пять минут.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "Her sudden refusal to share her fries will completely devastate my entire existence.",
               "sentence_ru": "Ее внезапный отказ поделиться картошкой фри полностью опустошит все мое существование.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "My ex tried to devastate my life, but I just ordered a pizza instead.",
-              "sentence_ru": "Моя бывшая попыталась разрушить мою жизнь, но я просто заказал пиццу.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 998286,
+          "due_tick": 998435,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-09T15:00:16.225245+00:00",
-          "pending_msg": 2350,
+          "last_sent_at": "2026-12-12T17:30:12.399240+00:00",
+          "pending_msg": 2392,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998386,
+      "last_deliver_tick": 998387,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me your ex will finally date a cactus tomorrow.",
+              "sentence_ru": "Мне кажется, твой бывший завтра наконец-то начнет встречаться с кактусом.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me my sanity left this room hours ago.",
               "sentence_ru": "Мне кажется, мой рассудок покинул эту комнату несколько часов назад.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me that your cat is plotting a bloody revolution against the toaster.",
               "sentence_ru": "Мне кажется, что твой кот замышляет кровавую революцию против тостера.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me that mutant pigeons have successfully seized control of the Pentagon.",
-              "sentence_ru": "Мне кажется, что мутировавшие голуби успешно захватили контроль над Пентагоном.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998318,
+          "due_tick": 998435,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-10T07:00:18.806670+00:00",
-          "pending_msg": 2353,
+          "last_sent_at": "2026-12-12T17:30:13.582368+00:00",
+          "pending_msg": 2393,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998386,
+      "last_deliver_tick": 998387,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
