@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I wanted to text you not to discorage me from loving your crazy ex.",
+              "sentence_ru": "Я хотел написать тебе, чтобы ты не отговаривал меня любить твою сумасшедшую бывшую.",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "I know I said we're over, but please don't discorage my midnight texts with your new boring life.",
               "sentence_ru": "Я знаю, что мы расстались, но пожалуйста, не отбивай охогу отвечать на мои ночные смс своей новой скучной жизнью.",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "My talking toaster tried to discorage me from eating its burnt toast.",
               "sentence_ru": "Мой говорящий тостер пытался отговорить меня есть его подгоревший хлеб.",
               "word_form": "discorage"
-            },
-            {
-              "sentence": "Please do not discorage our weird neighbors from sacrificing their plastic flamingos to Satan.",
-              "sentence_ru": "Пожалуйста, не отговаривайте наших странных соседей приносить в жертву Сатане их пластиковых фламинго.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 998319,
+          "due_tick": 998437,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-10T07:30:22.246066+00:00",
-          "pending_msg": 2354,
+          "last_sent_at": "2026-12-12T18:30:02.450389+00:00",
+          "pending_msg": 2396,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998388,
+      "last_deliver_tick": 998389,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My talking toaster spreads juicy gossip about the microwave's torrid affair with the blender.",
+              "sentence_ru": "Мой говорящий тостер распускает сочные сплетни о бурной интрижке микроволновки с блендером.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Stop this cheap gossip, human, and fill my bowl before I ruin your shoes.",
               "sentence_ru": "Хватит этих дешевых сплетен, кожаная, и наполни мою миску, пока я не испортил твои туфли.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Stop spreading toxic gossip in the house chat and go clean your cat's litter box!",
               "sentence_ru": "Хватит распространять токсичные сплетни в домовом чате и иди почисти кошачий лоток!",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "Mars in Gemini makes your toxic gossip hit the group chat with deadly precision tomorrow.",
-              "sentence_ru": "Марс в Близнецах сделает так, что завтра твои токсичные сплетни прилетять в чат с убойной точностью.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 998320,
+          "due_tick": 998437,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-10T08:00:02.960370+00:00",
-          "pending_msg": 2357,
+          "last_sent_at": "2026-12-12T18:30:05.822950+00:00",
+          "pending_msg": 2397,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998388,
+      "last_deliver_tick": 998389,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
