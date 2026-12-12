@@ -296,6 +296,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My therapist tried to encorage my weird habit of yelling at pigeons.",
+              "sentence_ru": "Мой психотерапевт попытался поощрять мою странную привычку орать на голубей.",
+              "word_form": "encorage"
+            },
+            {
               "sentence": "I still encorage your terrible life choices because I miss the chaos.",
               "sentence_ru": "Я всё ещё одобряю твой ужасный жизненный выбор, потому что скучаю по хаосу.",
               "word_form": "encorage"
@@ -314,20 +319,15 @@
               "sentence": "Stop trying to encorage lazy interns with pizza; whip them harder!",
               "sentence_ru": "Хватит пытаться ободрять ленивых стажеров пиццей, лупи их сильнее!",
               "word_form": "encorage"
-            },
-            {
-              "sentence": "My ex tried to encorage me to cry, so I just bought a chainsaw instead.",
-              "sentence_ru": "Мой бывший пытался подбодрить меня, чтобы я поплакала, так что я просто купила бензопилу.",
-              "word_form": "encorage"
             }
           ],
           "created_at": "2026-08-23T22:10:36.912540+00:00",
-          "due_tick": 998282,
+          "due_tick": 998415,
           "id": "c01e781570",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-09T13:00:07.808147+00:00",
-          "pending_msg": 2342,
+          "last_sent_at": "2026-12-12T07:30:15.930821+00:00",
+          "pending_msg": 2384,
           "reps": 0,
           "step": 0,
           "word": "encorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998366,
+      "last_deliver_tick": 998367,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I tried to wire up my smart fridge, and now it orders whiskey instead of milk.",
+              "sentence_ru": "Я попытался подключить провода к своему умному холодильнику, и теперь он заказывает виски вместо молока.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "Who decided to wire up the intercom so it shocks me every time I call 42?",
               "sentence_ru": "Кто додумался так подключить домофон, что он бьёт меня током каждый раз, когда я звоню в 42-ю?",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "Cyborg rats wire up the city hall to a giant blender.",
               "sentence_ru": "Крысы-киборги подключают мэрию к гигантскому блендеру.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "I managed to wire up my new trap for your new boyfriend at 3 AM.",
-              "sentence_ru": "Я умудрился подключить провода к моей новой ловушке для твоего нового бойфренда в 3 часа ночи.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 998283,
+          "due_tick": 998415,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-09T13:30:24.936244+00:00",
-          "pending_msg": 2345,
+          "last_sent_at": "2026-12-12T07:30:19.582412+00:00",
+          "pending_msg": 2385,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998366,
+      "last_deliver_tick": 998367,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
