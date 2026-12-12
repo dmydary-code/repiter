@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A local hipster acquired a rare goblin soul on eBay to boost his street cred.",
+              "sentence_ru": "Местный хипстер приобрел редкую душу гоблина на eBay, чтобы поднять свой авторитет.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "That taste for expensive champagne is just an acquired flex to impress my ex.",
               "sentence_ru": "Эта тяга к дорогому шампанскому — просто показуха, чтобы впечатлить бывшую.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "I acquired this cursed antique mirror just to watch my ex panic during dinner.",
               "sentence_ru": "Я приобрел это проклятое антикварное зеркало просто чтобы смотреть, как мой бывший паникует за ужином.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "I acquired this cursed antique mirror just to piss off my mother-in-law.",
-              "sentence_ru": "Я приобрел это проклятое антикварное зеркало только для того, чтобы взбесить тещу.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998281,
+          "due_tick": 998414,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-09T12:30:20.355561+00:00",
-          "pending_msg": 2340,
+          "last_sent_at": "2026-12-12T07:00:14.445407+00:00",
+          "pending_msg": 2382,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998332,
+      "last_deliver_tick": 998366,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that this catnip made my cat possessed.",
+              "sentence_ru": "Трудно отрицать, что эта кошачья мята превратила моего кота в одержимого демона.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that my new life without you is pure sex.",
               "sentence_ru": "Сложно отрицать, что моя новая жизнь без тебя — это чистый секс.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that my dog shits specifically on your doormat.",
               "sentence_ru": "Трудно отрицать, что моя собака гадит исключительно на твой коврик.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that I ate my therapist's cat.",
-              "sentence_ru": "Трудно отрицать, что я сожрал кота своего психотерапевта.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 998282,
+          "due_tick": 998414,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-09T13:00:09.338773+00:00",
-          "pending_msg": 2343,
+          "last_sent_at": "2026-12-12T07:00:15.424574+00:00",
+          "pending_msg": 2383,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998332,
+      "last_deliver_tick": 998366,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
