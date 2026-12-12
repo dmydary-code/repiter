@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Do not throw your rotting fish into the compound yard, or the stench will summon Satan.",
+              "sentence_ru": "Не бросайте гниющую рыбу во двор жилого комплекса, иначе вонь вызовет Сатану.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "He tried to hide his bald spot with a disgusting compound of mayonnaise and cat hair.",
               "sentence_ru": "Он попытался скрыть свою лысину отвратительной смесью из майонеза и кошачьей шерсти.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "Mutated raccoons successfully built a toxic compound out of stolen energy drinks and nuclear waste.",
               "sentence_ru": "Мутировавшие еноты успешно построили токсичный компаунд из украденных энергетиков и ядерных отходов.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "Your terrible breath only compounds the disaster of this Monday morning meeting.",
-              "sentence_ru": "Твой ужасный запах изо рта только усугубляет катастрофу этого утреннего совещания в понедельник.",
-              "word_form": "compounds"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 998285,
+          "due_tick": 998434,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-09T14:30:54.433525+00:00",
-          "pending_msg": 2348,
+          "last_sent_at": "2026-12-12T17:00:05.821993+00:00",
+          "pending_msg": 2390,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998385,
+      "last_deliver_tick": 998386,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My fat cat tried to demolish the fridge after I forgot his midnight salmon.",
+              "sentence_ru": "Мой жирный кот попытался разнести холодильник после того, как я забыл про его полуночный лосось.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "Attention, alcoholics! City hall will demolish apartment 42 because your parties cause tectonic shifts.",
               "sentence_ru": "Внимание, алкаши! Мэрия снесет квартиру 42, потому что ваши тусовки вызывают тектонические сдвиги.",
               "word_form": "demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "Me and the boys on our way to demolish my ex's new smart house.",
               "sentence_ru": "Я и пацаны едем сносить новый умный дом моего бывшего.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "I will demolish this stupid velvet couch if you do not feed me right now.",
-              "sentence_ru": "Я снесу этот тупой бархатный диван, если ты не покормишь меня прямо сейчас.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 998286,
+          "due_tick": 998434,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-12-09T15:00:23.442708+00:00",
-          "pending_msg": 2351,
+          "last_sent_at": "2026-12-12T17:00:07.814437+00:00",
+          "pending_msg": 2391,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998385,
+      "last_deliver_tick": 998386,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-12",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
