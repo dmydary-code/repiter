@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbor Oleg keeps trying to undermine the foundation of our porch to steal our Wi-Fi router.",
+              "sentence_ru": "Сосед Олег продолжает подрывать фундамент нашего крыльца, чтобы украсть наш вайфай-роутер.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Saturn will undermine your career plans, just like your cat ruins your new couch.",
               "sentence_ru": "Сатурн подорвет твои карьерные планы, точно так же как твой кот уничтожает твой новый диван.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "My ex tried to undermine my new relationship by sending my mom naked photos of my cat.",
               "sentence_ru": "Мой бывший попытался подорвать мои новые отношения, прислав маме голые фотки моего кота.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "Who keeps trying to undermine the elevator floor with a rusty spoon?",
-              "sentence_ru": "Кто постоянно пытается подкопать пол в лифте ржавой ложкой?",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 998320,
+          "due_tick": 998462,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-10T08:00:01.755051+00:00",
-          "pending_msg": 2356,
+          "last_sent_at": "2026-12-13T07:00:23.924893+00:00",
+          "pending_msg": 2398,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998389,
+      "last_deliver_tick": 998414,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Did Michael just emerge from a giant cardboard box during the budget meeting?",
+              "sentence_ru": "Майкл только что вылез из гигантской картонной коробки во время совещания по бюджету?",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "I had to emerge from the dumpster before my ex saw me eating trash.",
               "sentence_ru": "Мне пришлось вылезти из мусорного контейнера до того, как бывший увидит, как я ем отходы.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "Tomorrow you will emerge from a dumpster smelling like pure financial success and cheap gin.",
               "sentence_ru": "Завтра ты вылезешь из мусорного контейнера с ароматом чистейшего финансового успеха и дешевого джина.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "You should emerge from the kitchen before I eat your leather shoes, human.",
-              "sentence_ru": "Тебе стоит вылезти из кухни, пока я не сожрал твои кожаные туфли, человек.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 998338,
+          "due_tick": 998462,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-10T17:15:59.538323+00:00",
-          "pending_msg": 2359,
+          "last_sent_at": "2026-12-13T07:00:25.063560+00:00",
+          "pending_msg": 2399,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998389,
+      "last_deliver_tick": 998414,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
