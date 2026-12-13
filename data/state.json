@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I won't mince words at 3 AM: your new boyfriend's face looks like a squashed potato.",
+              "sentence_ru": "Я не буду церемониться в выражениях в 3 ночи: лицо твоего нового парня похоже на ммятую картошку.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "Aries, stop to mince words when telling your boss where to shove his KPIs.",
               "sentence_ru": "Овны, прекратите церемониться в выражениях, когда указываете боссу, куда засунуть его KPI.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "He didn't mince words when he told the cat its cooking tasted like warm garbage.",
               "sentence_ru": "Он не стал подбирать выражения, когда сказал коту, что его стряпня похожа на тёплый мусор.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "Aries, stop to mince words and tell your boss he looks like a boiled potato.",
-              "sentence_ru": "Овны, хватит подбирать слова и скажите своему боссу, что он выглядит как вареная картофелина.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998371,
+          "due_tick": 998469,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-11T09:30:05.412116+00:00",
-          "pending_msg": 2370,
+          "last_sent_at": "2026-12-13T10:30:24.479044+00:00",
+          "pending_msg": 2412,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998420,
+      "last_deliver_tick": 998421,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1602,6 +1602,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My brain tends to seize up whenever the HOA president starts talking about new fees.",
+              "sentence_ru": "Мой мозг обычно заклинивает, когда председатель ТСЖ начинает говорить о новых сборах.",
+              "word_form": "seize up"
+            },
+            {
               "sentence": "If you don't feed me right now, my brain will seize up and I'll die.",
               "sentence_ru": "Если ты не покормишь меня прямо сейчас, мой мозг заклинит и я умру.",
               "word_form": "seize up"
@@ -1620,20 +1625,15 @@
               "sentence": "My brain tends to seize up completely whenever I see your midnight texts.",
               "sentence_ru": "Мой мозг обычно полностью заклинивает всякий раз, когда я вижу твои полуночные смски.",
               "word_form": "seize up"
-            },
-            {
-              "sentence": "Your ex's cheap car will seize up on the highway while you're driving past with your hot new millionaire partner.",
-              "sentence_ru": "Дешёвая тачка твоего бывшего заглохнет на шоссе, пока ты будешь проезжать мимо со своим горячим новым партнёром-миллионером.",
-              "word_form": "seize up"
             }
           ],
           "created_at": "2026-08-29T12:05:26.408952+00:00",
-          "due_tick": 998372,
+          "due_tick": 998469,
           "id": "b7d191b063",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-11T10:00:13.785879+00:00",
-          "pending_msg": 2373,
+          "last_sent_at": "2026-12-13T10:30:26.009150+00:00",
+          "pending_msg": 2413,
           "reps": 0,
           "step": 0,
           "word": "to seize up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998420,
+      "last_deliver_tick": 998421,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
