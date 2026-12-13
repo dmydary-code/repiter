@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This terrible cream seems to perpetuate my eternal suffering and disgusting wrinkles!",
+              "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и отвратительные морщины!",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Please do not feed the stray baboons, it only helps perpetuate their chaotic cult.",
               "sentence_ru": "Пожалуйста, не кормите бродячих бабуинов, это лишь помогает увековечить их хаотичный культ.",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "Posting selfies crying only serves to perpetuate the myth that I have feelings.",
               "sentence_ru": "Постить селфи со слезами — это лишь способ увековечить миф о том, что у меня есть чувства.",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "Please stop feeding the feral ghouls, you only perpetuate their invasion of the 4th floor.",
-              "sentence_ru": "Пожалуйста, перестаньте кормить диких гулей, вы лишь затягиваете их вторжение на 4-й этаж.",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 998369,
+          "due_tick": 998467,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-11T08:33:52.717454+00:00",
-          "pending_msg": 2366,
+          "last_sent_at": "2026-12-13T09:30:22.520640+00:00",
+          "pending_msg": 2408,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998418,
+      "last_deliver_tick": 998419,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This weird sex-swing cost fifty bucks and my dignity altogether.",
+              "sentence_ru": "Эта странная секс-качель стоила пятьдесят баксов и моей гордости в придачу.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "My sanity didn't fade away gradually; it collapsed altogether the moment she spoke.",
               "sentence_ru": "Мой рассудок не угасал постепенно; он рухнул полностью в тот момент, когда она заговорила.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "My pet raccoon ate my passport and then ran away altogether.",
               "sentence_ru": "Мой домашний енот сожрал мой паспорт, а потом и вовсе сбежал.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "Your life plan of eating my food is altogether stupid, human.",
-              "sentence_ru": "Твой жизненный план есть мою еду в целом тупой, человечишка.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 998370,
+          "due_tick": 998467,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-11T09:00:08.459978+00:00",
-          "pending_msg": 2369,
+          "last_sent_at": "2026-12-13T09:30:26.261941+00:00",
+          "pending_msg": 2409,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998418,
+      "last_deliver_tick": 998419,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
