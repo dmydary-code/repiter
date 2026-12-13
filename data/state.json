@@ -460,6 +460,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbor Oleg set heart on stealing my Wi-Fi router, but he will burn in hell.",
+              "sentence_ru": "Сосед Олег страстно возжелал украсть мой Wi-Fi роутер, но он сгорит в аду.",
+              "word_form": "set heart on"
+            },
+            {
               "sentence": "I set my heart on stealing the Mona Lisa, but ended up buying a cheap postcard.",
               "sentence_ru": "Я страстно желал украсть Мону Лизу, но в итоге купил дешёвую открытку.",
               "word_form": "set my heart on"
@@ -478,20 +483,15 @@
               "sentence": "A chaotic goblin has set heart on stealing the moon for a shiny button.",
               "sentence_ru": "Безумный гоблин страстно пожелал украсть луну ради блестящей пуговицы.",
               "word_form": "has set heart on"
-            },
-            {
-              "sentence": "I set my heart on stealing the Mona Lisa, even if guards bite my legs off.",
-              "sentence_ru": "Я страстно возжелал украсть Мону Лизу, даже если охранники отгрызут мне ноги.",
-              "word_form": "set my heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 998341,
+          "due_tick": 998466,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-10T18:30:27.688665+00:00",
-          "pending_msg": 2364,
+          "last_sent_at": "2026-12-13T09:00:22.829701+00:00",
+          "pending_msg": 2406,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998417,
+      "last_deliver_tick": 998418,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1438,6 +1438,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I'm inclined to think that my cat is plotting to murder me for being late with food.",
+              "sentence_ru": "Я склоняюсь к мысли, что мой кот планирует убить меня за опоздание с едой.",
+              "word_form": "I'm inclined to think that"
+            },
+            {
               "sentence": "I'm inclined to think that tomorrow your ex will text you from a dumpster.",
               "sentence_ru": "Я склоняюсь к тому, что завтра твой бывший напишет тебе из мусорного бака.",
               "word_form": "I'm inclined to think that"
@@ -1456,20 +1461,15 @@
               "sentence": "I'm inclined to think that Greg stole my vegan yogurt again.",
               "sentence_ru": "Мне кажется, что Грег снова спер мой веганский йогурт.",
               "word_form": "I'm inclined to think that"
-            },
-            {
-              "sentence": "I'm inclined to think that the psycho from apt 48 is stealing our doormats again.",
-              "sentence_ru": "Я склонен думать, что этот психопат из 48-й квартиры снова ворует наши коврики.",
-              "word_form": "I'm inclined to think that"
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 998369,
+          "due_tick": 998466,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-11T08:33:57.152745+00:00",
-          "pending_msg": 2367,
+          "last_sent_at": "2026-12-13T09:00:23.866057+00:00",
+          "pending_msg": 2407,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998417,
+      "last_deliver_tick": 998418,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
