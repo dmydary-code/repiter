@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I stared at my last leftover pizza slice, weeping plaintively into the cold melted cheese.",
+              "sentence_ru": "Я тупо пялился на свой последний кусок пиццы, жалобно рыдая прямо в остывший плавленый сыр.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "Neighbor from 42 flat barked plaintively in our chat because my bass shook his precious tea.",
               "sentence_ru": "Сосед из 42 квартиры жалобно завыл в нашем чате из-за того, что мой бас тряс его драгоценный чай.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "Chad stared at the last donut and plaintively asked if anyone was going to die for it.",
               "sentence_ru": "Чад уставился на последний пончик и жалобно спросил, собирается ли кто-то за него умирать.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Chad stared at the last donut in the breakroom, weeping plaintively until someone hid it.",
-              "sentence_ru": "Чэд уставился на последний пончик в комнате отдыха, жалобно рыдая, пока кто-то его не спрятал.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998339,
+          "due_tick": 998464,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-10T17:30:24.075160+00:00",
-          "pending_msg": 2360,
+          "last_sent_at": "2026-12-13T08:00:23.407398+00:00",
+          "pending_msg": 2402,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998415,
+      "last_deliver_tick": 998416,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1233,6 +1233,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex texts me now and then just to ruin my peaceful vibe.",
+              "sentence_ru": "Мой бывший пишет мне время от времени только чтобы испортить мой вайб.",
+              "word_form": "now and then"
+            },
+            {
               "sentence": "My pet raccoon steals my underwear now and then to build a nest in the toaster.",
               "sentence_ru": "Мой домашний енот время от времени ворует мое нижнее белье, чтобы построить гнездо в тостере.",
               "word_form": "now and then"
@@ -1251,20 +1256,15 @@
               "sentence": "Aries, the stars say your ex will haunt you now and then, so stock up on garlic.",
               "sentence_ru": "Овны, звезды говорят, что ваш бывший будет преследовать вас время от времени, так что запаситесь чесноком.",
               "word_form": "now and then"
-            },
-            {
-              "sentence": "Aries, the stars advise you to check your ex's trash now and then, just to feel alive.",
-              "sentence_ru": "Овны, звезды советуют вам время от времени заглядывать в мусорку вашего бывшего, просто чтобы почувствовать себя живым.",
-              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 998340,
+          "due_tick": 998464,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-10T18:00:27.390999+00:00",
-          "pending_msg": 2363,
+          "last_sent_at": "2026-12-13T08:00:24.605194+00:00",
+          "pending_msg": 2403,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998415,
+      "last_deliver_tick": 998416,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-13",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
