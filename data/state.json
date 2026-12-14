@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Attention! All acquired alcohol from apartment 42 will be confiscated for illegal scientific experiments.",
+              "sentence_ru": "Внимание! Весь приобретенный алкоголь из квартиры 42 будет конфискован для незаконных научных экспериментов.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "A local hipster acquired a rare goblin soul on eBay to boost his street cred.",
               "sentence_ru": "Местный хипстер приобрел редкую душу гоблина на eBay, чтобы поднять свой авторитет.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "My expensive taste in betrayal is a purely acquired trait.",
               "sentence_ru": "Мой дорогой вкус к предательству — это чисто приобретенная черта.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "I acquired this cursed antique mirror just to watch my ex panic during dinner.",
-              "sentence_ru": "Я приобрел это проклятое антикварное зеркало просто чтобы смотреть, как мой бывший паникует за ужином.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998414,
+          "due_tick": 998521,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-12T07:00:14.445407+00:00",
-          "pending_msg": 2382,
+          "last_sent_at": "2026-12-14T12:30:18.318757+00:00",
+          "pending_msg": 2424,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998472,
+      "last_deliver_tick": 998473,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbors, if you wire up your illegal cannabis lab to the hallway socket again, I will shove these cables down your throat.",
+              "sentence_ru": "Соседи, если вы снова подключите свою нелегальную нарколабораторию к розетке в коридоре, я засуну вам эти кабели в глотку.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "I tried to wire up my smart fridge, and now it orders whiskey instead of milk.",
               "sentence_ru": "Я попытался подключить провода к своему умному холодильнику, и теперь он заказывает виски вместо молока.",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "Neighbors, if you try to wire up the elevator to your flat again, I will cut your hands off.",
               "sentence_ru": "Соседи, если вы снова попытаетесь подключить лифт к своей квартире, я отрублю вам руки.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "Cyborg rats wire up the city hall to a giant blender.",
-              "sentence_ru": "Крысы-киборги подключают мэрию к гигантскому блендеру.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 998415,
+          "due_tick": 998521,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-12T07:30:19.582412+00:00",
-          "pending_msg": 2385,
+          "last_sent_at": "2026-12-14T12:30:24.903195+00:00",
+          "pending_msg": 2425,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998472,
+      "last_deliver_tick": 998473,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
