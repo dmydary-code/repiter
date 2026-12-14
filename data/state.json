@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even my cat's mediocre litter box needs a celebrity endorsement to sell.",
+              "sentence_ru": "Даже посредственный лоток моего кота нуждается в поддержке знаменитости, чтобы продаваться.",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "That tragic celebrity endorsement made me eat dog food just to feel rich.",
               "sentence_ru": "Такая убогая реклама со звездой заставила меня жрать собачий корм, просто чтобы почувствовать себя богатым.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "Stop throwing garbage, or local celebrity endorsement won't save your stolen face from shame.",
               "sentence_ru": "Хватит бросать мусор, или местная поддержка знаменитостью не спасет ваше украденное лицо от позора.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "That garbage celebrity endorsement for crypto made my neighbor lose all his rent money.",
-              "sentence_ru": "Эта дебильная реклама криптовалюты со звездой заставила моего соседа проиграть все деньги на аренду.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 998374,
+          "due_tick": 998518,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-11T11:00:11.339665+00:00",
-          "pending_msg": 2376,
+          "last_sent_at": "2026-12-14T11:00:19.626175+00:00",
+          "pending_msg": 2418,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998469,
+      "last_deliver_tick": 998470,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1356,6 +1356,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that your new boyfriend looks like a depressed potato.",
+              "sentence_ru": "Я считаю, что твой новый парень выглядит как депрессивная картофелина.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that whoever keeps stealing doormats will burn in apartment hell.",
               "sentence_ru": "Я придерживаюсь мнения, что тот, кто продолжает воровать коврики, сгорит в адском подъезде.",
               "word_form": "I hold the view that"
@@ -1374,20 +1379,15 @@
               "sentence": "I hold the view that my cat is plotting a bloody coup.",
               "sentence_ru": "Я придерживаюсь мнения, что мой кот замышляет кровавый переворот.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that pineapple on pizza is a crime punishable by exile to Siberia.",
-              "sentence_ru": "Я придерживаюсь мнения, что ананасы на пицце — это преступление, караемое ссылкой в Сибирь.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 998375,
+          "due_tick": 998518,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-11T11:30:10.987073+00:00",
-          "pending_msg": 2379,
+          "last_sent_at": "2026-12-14T11:00:21.095758+00:00",
+          "pending_msg": 2419,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998469,
+      "last_deliver_tick": 998470,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
