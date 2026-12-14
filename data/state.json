@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even the local stray cat is too humble to sleep near apt. 42.",
+              "sentence_ru": "Даже местный бродячий кот слишком скромen, чтобы спать возле квартиры 42.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "Humble local goblin overthrows corrupt corporate CEO using only rusty spoon and pure rage.",
               "sentence_ru": "Скромный местный гоблин свергает коррупционированного гендиректора корпорации, используя лишь ржавую ложку и чистую ярость.",
               "word_form": "Humble"
@@ -27,20 +32,15 @@
               "sentence": "Even in his tiny apartment, our humble neighbor keeps screaming at ghosts every Tuesday.",
               "sentence_ru": "Даже в своей крошечной квартире наш скромный сосед продолжает орать на призраков каждый вторник.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "A humble goblin accidentally overthrew the corrupt parliament using only a rusty spoon.",
-              "sentence_ru": "Скромный гоблин случайно свергнул коррумпированный парламент, используя только ржавую ложку.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 998432,
+          "due_tick": 998523,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-12T16:29:26.637909+00:00",
-          "pending_msg": 2386,
+          "last_sent_at": "2026-12-14T13:30:08.473722+00:00",
+          "pending_msg": 2428,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998474,
+      "last_deliver_tick": 998475,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "The feral cats continue to flourish in the garbage chute despite management's constant crying.",
+              "sentence_ru": "Дикие коты продолжают процветать в мусоропроводе, несмотря на постоянный плач администрации.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "Karen managed to flourish in this toxic wasteland we call an office.",
               "sentence_ru": "Карен умудрилась преуспеть в этой токсичной помойке, которую мы зовем офисом.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "My ex's new business seems to flourish, which pisses me off so much.",
               "sentence_ru": "Новый бизнес моего бывшего, кажется, процветает, что меня невероятно бесит.",
               "word_form": "to flourish"
-            },
-            {
-              "sentence": "Our sales manager managed to flourish even while stealing office snacks every single day.",
-              "sentence_ru": "Наш менеджер по продажам умудрялся процветать, даже воруя офисные снеки каждый божий день.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998433,
+          "due_tick": 998523,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-12T16:30:26.449309+00:00",
-          "pending_msg": 2389,
+          "last_sent_at": "2026-12-14T13:30:10.778782+00:00",
+          "pending_msg": 2429,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998474,
+      "last_deliver_tick": 998475,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
