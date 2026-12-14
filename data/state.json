@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My pet raccoon is rolling in money after robbing three local banks.",
+              "sentence_ru": "Мой домашний енот купается в деньгах после ограбления трёх местных банков.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "While I choke on cheap instant noodles, my ex-boss is rolling in money.",
               "sentence_ru": "Пока я дарюсь дешевым дошираком, мой бывший босс купается в деньгах.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "My cat is rolling in money after stealing my credit card to buy designer tuna.",
               "sentence_ru": "Мой кот купается в деньгах после того, как украл мою кредитку, чтобы купить брендового тунца.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "Stop crying about cheap food, human, we are rolling in money and I demand gold-plated tuna!",
-              "sentence_ru": "Хватит ныть из-за дешевой еды, человек, мы купаемся в деньгах, и я требую тунец в позолоте!",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 998376,
+          "due_tick": 998520,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-11T12:00:08.103202+00:00",
-          "pending_msg": 2380,
+          "last_sent_at": "2026-12-14T12:00:07.014481+00:00",
+          "pending_msg": 2422,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998471,
+      "last_deliver_tick": 998472,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that Satan makes the best iced coffee.",
+              "sentence_ru": "Трудно отрицать, что Сатана варит лучший кофе со льдом.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that this catnip made my cat possessed.",
               "sentence_ru": "Трудно отрицать, что эта кошачья мята превратила моего кота в одержимого демона.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that your screaming cat at 3 AM is pure evil.",
               "sentence_ru": "Трудно отрицать, что ваш орущий в 3 часа ночи кот — это чистое зло.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that my dog shits specifically on your doormat.",
-              "sentence_ru": "Трудно отрицать, что моя собака гадит исключительно на твой коврик.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 998414,
+          "due_tick": 998520,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-12T07:00:15.424574+00:00",
-          "pending_msg": 2383,
+          "last_sent_at": "2026-12-14T12:00:08.232655+00:00",
+          "pending_msg": 2423,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998471,
+      "last_deliver_tick": 998472,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
