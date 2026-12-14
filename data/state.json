@@ -583,6 +583,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My lazy roommate never lifts a finger in the house, even when Mount Trashmore collapses.",
+              "sentence_ru": "Мой ленивый соседяра никогда не ударит палец о палец по дому, даже когда гора Мусорморт рушится.",
+              "word_form": "lifts a finger in the house"
+            },
+            {
               "sentence": "Nobody lifts a finger in the house, so I am drowning in dirty dishes!",
               "sentence_ru": "Никто в доме палец о палец не ударит, так что я тону в грязной посуде!",
               "word_form": "lifts a finger in the house"
@@ -601,20 +606,15 @@
               "sentence": "My lazy roommate never lifts a finger in the house, even when zombies attack.",
               "sentence_ru": "Мой ленивый соседик по комнате никогда не ударит палец о палец по дому, даже когда нападают зомби.",
               "word_form": "lifts a finger in the house"
-            },
-            {
-              "sentence": "A lazy ghost never lifts a finger in the house, leaving all the poltergeist chores to his stressed wife.",
-              "sentence_ru": "Ленивый призрак никогда не ударяет палец о палец по дому, оставляя всю полтергейст-рутину своей задерганной жене.",
-              "word_form": "lifts a finger in the house"
             }
           ],
           "created_at": "2026-08-30T18:34:08.277035+00:00",
-          "due_tick": 998375,
+          "due_tick": 998519,
           "id": "4063be8339",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-11T11:30:09.799434+00:00",
-          "pending_msg": 2378,
+          "last_sent_at": "2026-12-14T11:30:15.243629+00:00",
+          "pending_msg": 2420,
           "reps": 0,
           "step": 0,
           "word": "lifts a finger in the house",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998470,
+      "last_deliver_tick": 998471,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I ran through the bloody backstreets while my demons finally caught up with me.",
+              "sentence_ru": "Я бежал через кровавые переулки, пока мои демоны наконец не настигли меня.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "Stop dumping your weird stolen furniture in our backstreets, degenerate neighbors!",
               "sentence_ru": "Хватит сваливать свою странную краденую мебель в наших переулках, дегенеративные соседи!",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "If you don't pay for your heating, you will freeze to death in the dark backstreets.",
               "sentence_ru": "Если вы не заплатите за отопление, вы насмерть замерзнете в темных переулках.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "I steal fish from the rich and hide in dark backstreets.",
-              "sentence_ru": "Я ворую рыбу у богачей и прячусь в темных трущобах.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998376,
+          "due_tick": 998519,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-11T12:00:09.114815+00:00",
-          "pending_msg": 2381,
+          "last_sent_at": "2026-12-14T11:30:16.542960+00:00",
+          "pending_msg": 2421,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998470,
+      "last_deliver_tick": 998471,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
