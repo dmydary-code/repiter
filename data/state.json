@@ -91,6 +91,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I am slightly outside your window and I need your Wi-Fi password.",
+              "sentence_ru": "Я слегка за твоим окном, и мне нужен пароль от твоего вайфая.",
+              "word_form": "slightly"
+            },
+            {
               "sentence": "My sanity is slightly bleeding out, yet I still smile at the wall.",
               "sentence_ru": "Мой рассудок слегка истекает кровью, но я всё ещё улыбаюсь стене.",
               "word_form": "slightly"
@@ -109,20 +114,15 @@
               "sentence": "Feeling slightly psychotic after staring at my ex's new partner's vacation stories for three hours.",
               "sentence_ru": "Чувствую себя слегка психованной после трех часов разглядывания сторис с отпуска нового партнера моего бывшего.",
               "word_form": "slightly"
-            },
-            {
-              "sentence": "My ex looked slightly less pathetic crying in a dumpster.",
-              "sentence_ru": "Мой бывший выглядел слегка менее жалко, рыдая в мусорном контейнере.",
-              "word_form": "slightly"
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 998372,
+          "due_tick": 998516,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-11T10:00:12.142142+00:00",
-          "pending_msg": 2372,
+          "last_sent_at": "2026-12-14T10:00:48.032407+00:00",
+          "pending_msg": 2414,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998424,
+      "last_deliver_tick": 998468,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,6 +1643,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "If you keep peeing in the elevator, we will ramp up camera surveillance.",
+              "sentence_ru": "Если вы продолжите мочиться в лифте, мы усилим видеонаблюдение.",
+              "word_form": "ramp up"
+            },
+            {
               "sentence": "I had to ramp up my ex's therapy payments after she threatened to leak my search history.",
               "sentence_ru": "Мне пришлось увеличить выплаты на терапию бывшей после того, как она пригрозила слить мою историю поиска.",
               "word_form": "ramp up"
@@ -1661,20 +1666,15 @@
               "sentence": "Due to constant noise from apt 42, we will ramp up our bass tests at 6 AM.",
               "sentence_ru": "Из-за постоянного шума из 42-й квартиры мы усилим наши басовые тесты в 6 утра.",
               "word_form": "ramp up"
-            },
-            {
-              "sentence": "Grandma decided to ramp up the raccoon breeding program right inside her tiny kitchen.",
-              "sentence_ru": "Бабушка решила нарастить темпы программы разведения енотов прямо посреди своей крошечной кухни.",
-              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 998373,
+          "due_tick": 998516,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-11T10:30:14.742573+00:00",
-          "pending_msg": 2375,
+          "last_sent_at": "2026-12-14T10:00:49.490744+00:00",
+          "pending_msg": 2415,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998424,
+      "last_deliver_tick": 998468,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
