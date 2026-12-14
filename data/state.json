@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I told the new dog we’d hit it off, then I peed in his water bowl.",
+              "sentence_ru": "Я сказал новой собаке, что мы быстро сойдемся, а потом насс*л в его миску с водой.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "My cat and the serial killer hiding in my closet totally hit it off.",
               "sentence_ru": "Мой кот и серийный убийца, прячущийся в моем шкафу, сразу нашли общий язык.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "The new guy and the shredder really hit it off on day one.",
               "sentence_ru": "Новичок и шредер реально сошлись в первый же день.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "Remember how we hit it off at that dumpster? Anyway, send nudes.",
-              "sentence_ru": "Помнишь, как мы сразу нашли общий язык у того мусорного контейнера? Короче, скинь голые фотки.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 998373,
+          "due_tick": 998517,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-11T10:30:13.667521+00:00",
-          "pending_msg": 2374,
+          "last_sent_at": "2026-12-14T10:30:27.397922+00:00",
+          "pending_msg": 2416,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998468,
+      "last_deliver_tick": 998469,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Do not impose your weird yoga cult on neighbors in the shared hallway.",
+              "sentence_ru": "Не навязывайте свой странный йога-культ соседям в общем коридоре.",
+              "word_form": "impose"
+            },
+            {
               "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
               "sentence_ru": "Я не хотел навязывать тебе свой новый криптокульт в 3 часа ночи.",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "I didn't mean to impose myself on you at 3 AM, but my new sugar daddy kicked me out.",
               "sentence_ru": "Я не хотел навязываться тебе в 3 часа ночи, но мой новый папик меня выгнал.",
               "word_form": "impose"
-            },
-            {
-              "sentence": "Mars will try to impose mandatory pantsless hours on your stubborn boss tomorrow.",
-              "sentence_ru": "Завтра Марс попытается навязать обязательные часы без штанов твоему упрямому боссу.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998374,
+          "due_tick": 998517,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-11T11:00:12.395671+00:00",
-          "pending_msg": 2377,
+          "last_sent_at": "2026-12-14T10:30:28.656277+00:00",
+          "pending_msg": 2417,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998468,
+      "last_deliver_tick": 998469,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-14",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
