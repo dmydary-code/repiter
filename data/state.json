@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My talking toaster tried to discorage me from eating its burnt toast.",
+              "sentence_ru": "Мой говорящий тостер пытался отговорить меня от поедания его подгорелого хлеба.",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "I wanted to text you not to discorage me from loving your crazy ex.",
               "sentence_ru": "Я хотел написать тебе, чтобы ты не отговаривал меня любить твою сумасшедшую бывшую.",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "I wanted to text you that my new therapist tried to discorage me from calling you at 3 AM.",
               "sentence_ru": "Я хотел написать тебе, что мой новый психотерапевт пытался отговорить меня звонить тебе в 3 часа ночи.",
               "word_form": "discorage"
-            },
-            {
-              "sentence": "My talking toaster tried to discorage me from eating its burnt toast.",
-              "sentence_ru": "Мой говорящий тостер пытался отговорить меня есть его подгоревший хлеб.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 998437,
+          "due_tick": 998563,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-12T18:30:02.450389+00:00",
-          "pending_msg": 2396,
+          "last_sent_at": "2026-12-15T09:30:24.138036+00:00",
+          "pending_msg": 2438,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998514,
+      "last_deliver_tick": 998515,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I wait in the dark until my ugly secrets finally emerge from the shadows.",
+              "sentence_ru": "Я жду в темноте, пока мои уродливые секреты наконец не выплывут из теней.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "Did Michael just emerge from a giant cardboard box during the budget meeting?",
               "sentence_ru": "Майкл только что вылез из гигантской картонной коробки во время совещания по бюджету?",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "Please do not emerge from your basements until the weird mutant pigeon stops squawking outside.",
               "sentence_ru": "Пожалуйста, не вылезайте из своих подвалов, пока странный мутировавший голубь не перестанет орать на улице.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "Tomorrow you will emerge from a dumpster smelling like pure financial success and cheap gin.",
-              "sentence_ru": "Завтра ты вылезешь из мусорного контейнера с ароматом чистейшего финансового успеха и дешевого джина.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 998462,
+          "due_tick": 998563,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-13T07:00:25.063560+00:00",
-          "pending_msg": 2399,
+          "last_sent_at": "2026-12-15T09:30:26.585380+00:00",
+          "pending_msg": 2439,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998514,
+      "last_deliver_tick": 998515,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
