@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Cats undermine my mental health by waking me up at 4 AM to stare at walls.",
+              "sentence_ru": "Коты подрывают мое ментальное здоровье, будя меня в 4 утра, чтобы пялиться на стены.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Neighbor Oleg keeps trying to undermine the foundation of our porch to steal our Wi-Fi router.",
               "sentence_ru": "Сосед Олег продолжает подрывать фундамент нашего крыльца, чтобы украсть наш вайфай-роутер.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "My toxic ex tried to undermine my confidence by photoshopping double chins into my selfies.",
               "sentence_ru": "Мой токсичный бывший пытался подорвать мою уверенность, прифотошопив мне двойные подбородки на селфи.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "My ex tried to undermine my new relationship by sending my mom naked photos of my cat.",
-              "sentence_ru": "Мой бывший попытался подорвать мои новые отношения, прислав маме голые фотки моего кота.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 998462,
+          "due_tick": 998564,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-13T07:00:23.924893+00:00",
-          "pending_msg": 2398,
+          "last_sent_at": "2026-12-15T10:00:19.543244+00:00",
+          "pending_msg": 2440,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998515,
+      "last_deliver_tick": 998516,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,6 +1192,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This sudden influx of annoying interns means I am officially hiding in the server room.",
+              "sentence_ru": "Этот внезапный наплыв бесячих стажеров означает, что я официально прячусь в серверной.",
+              "word_form": "influx"
+            },
+            {
               "sentence": "Due to the influx of weird ghouls in our lobby, please lock the front door.",
               "sentence_ru": "Из-за наплыва странных упырей в нашем подъезде запирайте входную дверь.",
               "word_form": "influx"
@@ -1210,20 +1215,15 @@
               "sentence": "This sudden influx of interns means I now have to share my stolen stapler.",
               "sentence_ru": "Этот внезапный наплыв стажеров означает, что мне теперь придется делиться моим украденным степлером.",
               "word_form": "influx"
-            },
-            {
-              "sentence": "An influx of my regrets can't stop me from texting you at 3 AM.",
-              "sentence_ru": "Наплыв моих сожалений не может помешать мне писать тебе в 3 часа ночи.",
-              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 998463,
+          "due_tick": 998564,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-13T07:30:24.974861+00:00",
-          "pending_msg": 2401,
+          "last_sent_at": "2026-12-15T10:00:21.945048+00:00",
+          "pending_msg": 2441,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998515,
+      "last_deliver_tick": 998516,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
