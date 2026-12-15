@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My terrible life choices just compound into a monument of pure stupidity.",
+              "sentence_ru": "Мои ужасные жизненные выборы просто соединяются в памятник чистой глупости.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "Do not throw your rotting fish into the compound yard, or the stench will summon Satan.",
               "sentence_ru": "Не бросайте гниющую рыбу во двор жилого комплекса, иначе вонь вызовет Сатану.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "He tried to hide his bald spot with a toupee, but wind made it a tragic compound.",
               "sentence_ru": "Он попытался скрыть лысину париком, но ветер превратил это в трагическое соединение.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "Mutated raccoons successfully built a toxic compound out of stolen energy drinks and nuclear waste.",
-              "sentence_ru": "Мутировавшие еноты успешно построили токсичный компаунд из украденных энергетиков и ядерных отходов.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 998434,
+          "due_tick": 998560,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-12T17:00:05.821993+00:00",
-          "pending_msg": 2390,
+          "last_sent_at": "2026-12-15T08:00:05.912743+00:00",
+          "pending_msg": 2432,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998511,
+      "last_deliver_tick": 998512,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me that my ex is crying into a bucket of KFC right now.",
+              "sentence_ru": "Мне кажется, что моя бывшая сейчас рыдает в ведро с KFC.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me your ex will finally date a cactus tomorrow.",
               "sentence_ru": "Мне кажется, твой бывший завтра наконец-то начнет встречаться с кактусом.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me that mutant pigeons are already voting in the mayoral elections.",
               "sentence_ru": "Мне кажется, что мутировавшие голуби уже голосуют на выборах мэра.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me that your cat is plotting a bloody revolution against the toaster.",
-              "sentence_ru": "Мне кажется, что твой кот замышляет кровавую революцию против тостера.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998435,
+          "due_tick": 998560,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-12T17:30:13.582368+00:00",
-          "pending_msg": 2393,
+          "last_sent_at": "2026-12-15T08:00:13.299162+00:00",
+          "pending_msg": 2433,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998511,
+      "last_deliver_tick": 998512,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
