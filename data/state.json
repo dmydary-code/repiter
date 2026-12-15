@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbors, please try to flush your weird green sewage before sending it into my toilet!",
+              "sentence_ru": "Соседи, пожалуйста, постарайтесь смывать свою странную зеленую жижу, прежде чем отправлять ее в мой унитаз!",
+              "word_form": "try"
+            },
+            {
               "sentence": "Aries, try not to accidentally sell your ex to Gypsies tomorrow.",
               "sentence_ru": "Овен, постарайся завтра случайно не продать своего бывшего цыганам.",
               "word_form": "try"
@@ -355,20 +360,15 @@
               "sentence": "Try not to cry when I fire you, HR is watching.",
               "sentence_ru": "Постарайся не плакать, когда я тебя увожу, кадровичка палит.",
               "word_form": "Try"
-            },
-            {
-              "sentence": "Local cats try to overthrow the mayor using heavily armed pigeons.",
-              "sentence_ru": "Местные коты пытаются свергнуть мэра с помощью вооруженных до зубов голубей.",
-              "word_form": "try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 998463,
+          "due_tick": 998565,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-13T07:30:23.837059+00:00",
-          "pending_msg": 2400,
+          "last_sent_at": "2026-12-15T10:30:13.426243+00:00",
+          "pending_msg": 2442,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998516,
+      "last_deliver_tick": 998517,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1233,6 +1233,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Now and then someone steals the doormat, so wipe your dirty feet at home.",
+              "sentence_ru": "Время от времени кто-то ворует коврик, так что вытирайте свои грязные ноги дома.",
+              "word_form": "Now and then"
+            },
+            {
               "sentence": "My ex texts me now and then just to ruin my peaceful vibe.",
               "sentence_ru": "Мой бывший пишет мне время от времени только чтобы испортить мой вайб.",
               "word_form": "now and then"
@@ -1251,20 +1256,15 @@
               "sentence": "Mutated pigeons overthrow the local government now and then just to feel alive.",
               "sentence_ru": "Мутировавшие голуби время от времени свергают местное правительство просто чтобы почувствовать себя живыми.",
               "word_form": "now and then"
-            },
-            {
-              "sentence": "Aries, the stars say your ex will haunt you now and then, so stock up on garlic.",
-              "sentence_ru": "Овны, звезды говорят, что ваш бывший будет преследовать вас время от времени, так что запаситесь чесноком.",
-              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 998464,
+          "due_tick": 998565,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-13T08:00:24.605194+00:00",
-          "pending_msg": 2403,
+          "last_sent_at": "2026-12-15T10:30:14.925520+00:00",
+          "pending_msg": 2443,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998516,
+      "last_deliver_tick": 998517,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
