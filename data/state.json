@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex's new post about his happy life didn't just hurt me, it totally devastated my entire soul.",
+              "sentence_ru": "Новый пост моего бывшего о счастливой жизни не просто задел меня, он полностью опустошил мою душу.",
+              "word_form": "devastated"
+            },
+            {
               "sentence": "I will devastate your new boyfriend's entire Spotify playlist while you are asleep.",
               "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в спотифае, пока ты спишь.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "Your ex will devastate your fridge tomorrow, so hide the good vodka right now.",
               "sentence_ru": "Твой бывший завтра разнесет твой холодильник в хлам, так что прячь нормальную водку прямо сейчас.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "Her sudden refusal to share her fries will completely devastate my entire existence.",
-              "sentence_ru": "Ее внезапный отказ поделиться картошкой фри полностью опустошит все мое существование.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 998435,
+          "due_tick": 998561,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-12T17:30:12.399240+00:00",
-          "pending_msg": 2392,
+          "last_sent_at": "2026-12-15T08:30:02.176508+00:00",
+          "pending_msg": 2434,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998512,
+      "last_deliver_tick": 998513,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1110,6 +1110,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex had to undergo plastic surgery just to look like my new cat.",
+              "sentence_ru": "Моей бывшей пришлось перенести пластическую операцию, чтобы просто выглядеть как моя новая кошка.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "Local politician had to undergo mandatory exorcism after sneezing backwards during the debate.",
               "sentence_ru": "Местному политику пришлось пройти обязательное изгнание бесов после того, как он чихнул задом наперед во время дебатов.",
               "word_form": "undergo"
@@ -1128,20 +1133,15 @@
               "sentence": "Local politician had to undergo mandatory exorcism after eating contaminated fast food.",
               "sentence_ru": "Местный политик был вынужден пройти обязательное изгнание бесов после съеденного фастфуда.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "Our lazy elevator had to undergo surgery again because you all keep transporting elephants in it.",
-              "sentence_ru": "Нашему ленивому лифту снова пришлось перенести операцию, потому что вы все продолжаете возить в нем слонов.",
-              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 998436,
+          "due_tick": 998561,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-12T18:00:20.617456+00:00",
-          "pending_msg": 2395,
+          "last_sent_at": "2026-12-15T08:30:04.009880+00:00",
+          "pending_msg": 2435,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998512,
+      "last_deliver_tick": 998513,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
