@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Staring plaintively at the empty pizza box because my ex ate the last slice.",
+              "sentence_ru": "Жалобно пялюсь на пустую коробку из-под пиццы, потому что мой бывший сожрал последний кусок.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "I stared at my last leftover pizza slice, weeping plaintively into the cold melted cheese.",
               "sentence_ru": "Я тупо пялился на свой последний кусок пиццы, жалобно рыдая прямо в остывший плавленый сыр.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "Neighbor from 42 meowed plaintively into the chat because my cat stole his delivery sushi.",
               "sentence_ru": "Сосед из 42-й жалко мяукал в чат, потому что мой кот спер его заказной суши.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Chad stared at the last donut and plaintively asked if anyone was going to die for it.",
-              "sentence_ru": "Чад уставился на последний пончик и жалобно спросил, собирается ли кто-то за него умирать.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998464,
+          "due_tick": 998566,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-13T08:00:23.407398+00:00",
-          "pending_msg": 2402,
+          "last_sent_at": "2026-12-15T11:00:04.556274+00:00",
+          "pending_msg": 2444,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998517,
+      "last_deliver_tick": 998518,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, Scorpio, tomorrow you will accidentally ruin an ex's wedding and feel great about it.",
+              "sentence_ru": "В целом, Скорпион, завтра ты случайно сорвешь свадьбу бывшего и будешь чувствовать себя великолепно.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, Scorpio, your boss will still be an idiot tomorrow.",
               "sentence_ru": "В целом, Скорпион, твой начальник завтра останется полным идиотом.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, your new boyfriend looks like a thumb that survived a blender.",
               "sentence_ru": "В целом, твой новый парень выглядит как большой палец, переживший блендер.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, Scorpio, tomorrow you will accidentally overthrow a local government while sleepwalking.",
-              "sentence_ru": "В целом, Скорпион, завтра ты случайно свергнешь местное правительство во время лунатизма.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 998465,
+          "due_tick": 998566,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-13T08:30:24.025325+00:00",
-          "pending_msg": 2405,
+          "last_sent_at": "2026-12-15T11:00:13.320622+00:00",
+          "pending_msg": 2445,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998517,
+      "last_deliver_tick": 998518,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
