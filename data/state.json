@@ -691,12 +691,12 @@
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 998436,
+          "due_tick": 998562,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-12T18:00:19.082675+00:00",
-          "pending_msg": 2394,
+          "last_sent_at": "2026-12-15T09:00:33.838876+00:00",
+          "pending_msg": 2436,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998513,
+      "last_deliver_tick": 998514,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Alien queen drops hot gossip about the Pope while eating radioactive moss.",
+              "sentence_ru": "Королева инопланетян сливает горячие сплетни о Папе Римском, поедая радиоактивный мох.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "My talking toaster spreads juicy gossip about the microwave's torrid affair with the blender.",
               "sentence_ru": "Мой говорящий тостер распускает сочные сплетни о бурной интрижке микроволновки с блендером.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Stop the gossip, human, and fill my bowl before I ruin your Gucci shoes.",
               "sentence_ru": "Хватит сплетен, человек, и наполни мою миску, пока я не испортил твои туфли Gucci.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "Stop spreading toxic gossip in the house chat and go clean your cat's litter box!",
-              "sentence_ru": "Хватит распространять токсичные сплетни в домовом чате и иди почисти кошачий лоток!",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 998437,
+          "due_tick": 998562,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-12T18:30:05.822950+00:00",
-          "pending_msg": 2397,
+          "last_sent_at": "2026-12-15T09:00:35.632216+00:00",
+          "pending_msg": 2437,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998513,
+      "last_deliver_tick": 998514,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-15",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
