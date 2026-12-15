@@ -1,6 +1,6 @@
 {
   "commands_set": true,
-  "heartbeat": "2026-12-14",
+  "heartbeat": "2026-12-15",
   "offset": 71487655,
   "users": {
     "1090554427": {
@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That cheeky cat who keeps stealing sausages from flat 14 is wanted for armed robbery.",
+              "sentence_ru": "Тот наглый кот, который постоянно ворует сосиски из 14-й квартиры, разыскивается за вооруженный грабеж.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "That cheeky neighbor parked his trash can right in front of my shiny BMW again.",
               "sentence_ru": "Этот наглый соседа кусок дерьма снова поставил мусорный бак прямо перед моим блестящим бэхой.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "That cheeky raccoon stole my last donut and winked at me.",
               "sentence_ru": "Этот наглый енот украл мой последний пончик и подмигнул мне.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "A cheeky raccoon stole my toupee and wore it to a job interview.",
-              "sentence_ru": "Наглый енот украл мой парик и надел его на собеседование.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 998433,
+          "due_tick": 998559,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-12T16:30:25.408565+00:00",
-          "pending_msg": 2388,
+          "last_sent_at": "2026-12-15T07:44:43.963174+00:00",
+          "pending_msg": 2430,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998479,
+      "last_deliver_tick": 998511,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-14",
-      "sent_today": 8,
+      "sent_date": "2026-12-15",
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I will demolish this expensive sofa if you do not buy me salmon right now.",
+              "sentence_ru": "Я снесу этот дорогой диван, если ты не купишь мне лосося прямо сейчас.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "My fat cat tried to demolish the fridge after I forgot his midnight salmon.",
               "sentence_ru": "Мой жирный кот попытался разнести холодильник после того, как я забыл про его полуночный лосось.",
               "word_form": "demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "An angry drunk dinosaur decided to demolish the central bank just for fun.",
               "sentence_ru": "Разъяренный пьяный динозавр решил снести центральный банк просто ради веселья.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "Me and the boys on our way to demolish my ex's new smart house.",
-              "sentence_ru": "Я и пацаны едем сносить новый умный дом моего бывшего.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 998434,
+          "due_tick": 998559,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-12-12T17:00:07.814437+00:00",
-          "pending_msg": 2391,
+          "last_sent_at": "2026-12-15T07:44:45.406603+00:00",
+          "pending_msg": 2431,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998479,
+      "last_deliver_tick": 998511,
       "max_per_day": 8,
       "paused": false,
-      "sent_date": "2026-12-14",
-      "sent_today": 8,
+      "sent_date": "2026-12-15",
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
