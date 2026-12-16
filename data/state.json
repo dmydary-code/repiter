@@ -460,6 +460,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "You set your heart on that dead pigeon, but I flushed it down the toilet.",
+              "sentence_ru": "Ты так страстно желала того дохлого голубя, но я смыл его в унитаз.",
+              "word_form": "set your heart on"
+            },
+            {
               "sentence": "Neighbor Oleg set heart on stealing my Wi-Fi router, but he will burn in hell.",
               "sentence_ru": "Сосед Олег страстно возжелал украсть мой Wi-Fi роутер, но он сгорит в аду.",
               "word_form": "set heart on"
@@ -478,20 +483,15 @@
               "sentence": "I set my heart on stealing the Mona Lisa, even if it kills me.",
               "sentence_ru": "Я страстно возжелал украсть Мону Лизу, даже если это меня убьет.",
               "word_form": "set my heart on"
-            },
-            {
-              "sentence": "A chaotic goblin has set heart on stealing the moon for a shiny button.",
-              "sentence_ru": "Безумный гоблин страстно пожелал украсть луну ради блестящей пуговицы.",
-              "word_form": "has set heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 998466,
+          "due_tick": 998607,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-13T09:00:22.829701+00:00",
-          "pending_msg": 2406,
+          "last_sent_at": "2026-12-16T07:30:02.473915+00:00",
+          "pending_msg": 2448,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998558,
+      "last_deliver_tick": 998559,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-16",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I deleted your nudes, your cat, and your memory altogether at 3 AM.",
+              "sentence_ru": "Я удалил твои голые фото, твоего кота и саму память о тебе в три часа ночи.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "This weird sex-swing cost fifty bucks and my dignity altogether.",
               "sentence_ru": "Эта странная секс-качель стоила пятьдесят баксов и моей гордости в придачу.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "Your weird cats scratched 47 doors, which costs 5000 dollars altogether!",
               "sentence_ru": "Ваши странные коты исцарапали 47 дверей, а это в сумме 5000 долларов!",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "My pet raccoon ate my passport and then ran away altogether.",
-              "sentence_ru": "Мой домашний енот сожрал мой паспорт, а потом и вовсе сбежал.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 998467,
+          "due_tick": 998607,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-13T09:30:26.261941+00:00",
-          "pending_msg": 2409,
+          "last_sent_at": "2026-12-16T07:30:07.739959+00:00",
+          "pending_msg": 2449,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998558,
+      "last_deliver_tick": 998559,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-16",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
