@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Cats knock things off tables just to perpetuate pure chaos.",
+              "sentence_ru": "Коты сбрасывают вещи со столов просто ради увековечения чистого хаоса.",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "This terrible cream seems to perpetuate my eternal suffering and disgusting wrinkles!",
               "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и отвратительные морщины!",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "Stop trying to perpetuate this terrible Friday meeting tradition just to avoid doing real work.",
               "sentence_ru": "Хватит пытаться увековечить эту ужасную традицию пятничных совещаний только чтобы не работать.",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "Posting selfies crying only serves to perpetuate the myth that I have feelings.",
-              "sentence_ru": "Постить селфи со слезами — это лишь способ увековечить миф о том, что у меня есть чувства.",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 998467,
+          "due_tick": 998608,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-13T09:30:22.520640+00:00",
-          "pending_msg": 2408,
+          "last_sent_at": "2026-12-16T08:00:28.263998+00:00",
+          "pending_msg": 2450,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998559,
+      "last_deliver_tick": 998560,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-16",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Human, adjust my heating bowl or I will puke into your favorite shoes.",
+              "sentence_ru": "Человек, настрой мою греющую миску, или я натошню в твои любимые туфли.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "I had to adjust the rear-view mirror so I couldn't see my ex crying behind me.",
               "sentence_ru": "Мне пришлось настроить зеркало заднего вида, чтобы не видеть плачущую сзади бывшую.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "I had to adjust the straps so this cursed backpack stopped strangling my fat cat.",
               "sentence_ru": "Мне пришлось отрегулировать лямки, чтобы этот проклятый рюкзак перестал душить моего толстого кота.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "Human, adjust my food bowl before I mathematically destroy your favorite shoes.",
-              "sentence_ru": "Человек, настрой мою миску с едой, пока я математически не уничтожил твои любимые туфли.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 998468,
+          "due_tick": 998608,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-13T10:00:25.796445+00:00",
-          "pending_msg": 2411,
+          "last_sent_at": "2026-12-16T08:00:31.663667+00:00",
+          "pending_msg": 2451,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998559,
+      "last_deliver_tick": 998560,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-16",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
