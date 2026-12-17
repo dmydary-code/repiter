@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That cheeky intern just stole my last yogurt and winked at me.",
+              "sentence_ru": "Этот наглый стажёр только что украл мой последний йогурт и подмигнул мне.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "That cheeky cat who keeps stealing sausages from flat 14 is wanted for armed robbery.",
               "sentence_ru": "Тот наглый кот, который постоянно ворует сосиски из 14-й квартиры, разыскивается за вооруженный грабеж.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "A cheeky pigeon stole the Pope’s hat and live-streamed the escape.",
               "sentence_ru": "Наглый голубь украл папскую шляпу и вёл стрим побега.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "That cheeky raccoon stole my last donut and winked at me.",
-              "sentence_ru": "Этот наглый енот украл мой последний пончик и подмигнул мне.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 998559,
+          "due_tick": 998659,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-15T07:44:43.963174+00:00",
-          "pending_msg": 2430,
+          "last_sent_at": "2026-12-17T09:30:25.235984+00:00",
+          "pending_msg": 2472,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998610,
+      "last_deliver_tick": 998611,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me my sanity died screaming in this cursed room.",
+              "sentence_ru": "Мне кажется, мой рассудок умер с криком в этой проклятой комнате.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me that my ex is crying into a bucket of KFC right now.",
               "sentence_ru": "Мне кажется, что моя бывшая сейчас рыдает в ведро с KFC.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me you are opening the wet food too slowly, human.",
               "sentence_ru": "Мне кажется, ты слишком медленно открываешь влажный корм, кожаный.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me that mutant pigeons are already voting in the mayoral elections.",
-              "sentence_ru": "Мне кажется, что мутировавшие голуби уже голосуют на выборах мэра.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998560,
+          "due_tick": 998659,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-15T08:00:13.299162+00:00",
-          "pending_msg": 2433,
+          "last_sent_at": "2026-12-17T09:30:26.432464+00:00",
+          "pending_msg": 2473,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998610,
+      "last_deliver_tick": 998611,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
