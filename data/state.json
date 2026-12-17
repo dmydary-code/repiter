@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even in his gold-plated Ferrari, billionaire Chad claims he is totally humble.",
+              "sentence_ru": "Даже в своём позолоченном Ferrari миллиардер Чед утверждает, что он безумно скромный.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "Even the local stray cat is too humble to sleep near apt. 42.",
               "sentence_ru": "Даже местный бродячий кот слишком скромen, чтобы спать возле квартиры 42.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Even in his humble sweatpants, our HOA president still acts like a local dictator.",
               "sentence_ru": "Даже в своих скромных трениках наш председатель ТСЖ всё равно ведет себя как местный диктатор.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Even in his tiny apartment, our humble neighbor keeps screaming at ghosts every Tuesday.",
-              "sentence_ru": "Даже в своей крошечной квартире наш скромный сосед продолжает орать на призраков каждый вторник.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 998523,
+          "due_tick": 998658,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-14T13:30:08.473722+00:00",
-          "pending_msg": 2428,
+          "last_sent_at": "2026-12-17T09:00:23.997195+00:00",
+          "pending_msg": 2470,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998609,
+      "last_deliver_tick": 998610,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mars in Taurus will make you demolish your ex's new sports car with a rusty shovel.",
+              "sentence_ru": "Марс в Тельце заставит тебя снести новую спортивную тачку твоего бывшего ржавой лопатой.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "I will demolish this expensive sofa if you do not buy me salmon right now.",
               "sentence_ru": "Я снесу этот дорогой диван, если ты не купишь мне лосося прямо сейчас.",
               "word_form": "demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "I watched the bulldozer demolish my ex-boyfriend's apartment while I ate popcorn.",
               "sentence_ru": "Я смотрел, как бульдозер сносит квартиру моего бывшего, пока я ел попкорн.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "An angry drunk dinosaur decided to demolish the central bank just for fun.",
-              "sentence_ru": "Разъяренный пьяный динозавр решил снести центральный банк просто ради веселья.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 998559,
+          "due_tick": 998658,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-12-15T07:44:45.406603+00:00",
-          "pending_msg": 2431,
+          "last_sent_at": "2026-12-17T09:00:26.914067+00:00",
+          "pending_msg": 2471,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998609,
+      "last_deliver_tick": 998610,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
