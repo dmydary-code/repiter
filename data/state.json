@@ -50,8 +50,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "That cheeky intern just stole my last yogurt and winked at me.",
-              "sentence_ru": "Этот наглый стажёр только что украл мой последний йогурт и подмигнул мне.",
+              "sentence": "That cheeky neighbor stole my Wi-Fi password and now streams 4K porn all night.",
+              "sentence_ru": "Этот наглый сосед украл мой пароль от вайфая и теперь качает порнуху в 4K всю ночь.",
               "word_form": "cheeky"
             },
             {
@@ -80,8 +80,8 @@
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T09:30:25.235984+00:00",
-          "pending_msg": 2472,
+          "last_sent_at": "2026-12-17T09:50:55.993244+00:00",
+          "pending_msg": 2474,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -1397,8 +1397,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "It seems to me my sanity died screaming in this cursed room.",
-              "sentence_ru": "Мне кажется, мой рассудок умер с криком в этой проклятой комнате.",
+              "sentence": "It seems to me someone is stealing cabbages from the 4th floor balcony again.",
+              "sentence_ru": "Мне кажется, кто-то снова ворует капусту с балкона четвёртого этажа.",
               "word_form": "It seems to me"
             },
             {
@@ -1427,8 +1427,8 @@
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-17T09:30:26.432464+00:00",
-          "pending_msg": 2473,
+          "last_sent_at": "2026-12-17T09:50:59.665591+00:00",
+          "pending_msg": 2475,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
