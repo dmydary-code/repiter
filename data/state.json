@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Do not throw your dead goldfish into the building compound, idiots!",
+              "sentence_ru": "Не бросайте своих дохлых золотых рыбок на территорию жилого комплекса, идиоты!",
+              "word_form": "compound"
+            },
+            {
               "sentence": "My terrible life choices just compound into a monument of pure stupidity.",
               "sentence_ru": "Мои ужасные жизненные выборы просто соединяются в памятник чистой глупости.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "My terrible life choices somehow compound into this glorious, burning dumpster fire of despair.",
               "sentence_ru": "Мои ужасные жизненные выборы почему-то соединяются в этот славный, пылающий мусорный контейнер отчаяния.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "He tried to hide his bald spot with a toupee, but wind made it a tragic compound.",
-              "sentence_ru": "Он попытался скрыть лысину париком, но ветер превратил это в трагическое соединение.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 998560,
+          "due_tick": 998660,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-15T08:00:05.912743+00:00",
-          "pending_msg": 2432,
+          "last_sent_at": "2026-12-17T10:00:17.850344+00:00",
+          "pending_msg": 2476,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998611,
+      "last_deliver_tick": 998612,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1110,6 +1110,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow you will undergo a brutal exorcism after eating that sketchy street tacos.",
+              "sentence_ru": "Завтра тебе предстоить перенести жесткий экзорцизм после съеденного сомнительного уличного тако.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "My ex had to undergo plastic surgery just to look like my new cat.",
               "sentence_ru": "Моей бывшей пришлось перенести пластическую операцию, чтобы просто выглядеть как моя новая кошка.",
               "word_form": "undergo"
@@ -1128,20 +1133,15 @@
               "sentence": "I had to undergo emergency therapy after seeing your new boyfriend's face.",
               "sentence_ru": "Мне пришлось пройти экстренную терапию после того, как я увидела лицо твоего нового парня.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "Local politician had to undergo mandatory exorcism after eating contaminated fast food.",
-              "sentence_ru": "Местный политик был вынужден пройти обязательное изгнание бесов после съеденного фастфуда.",
-              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 998561,
+          "due_tick": 998660,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-15T08:30:04.009880+00:00",
-          "pending_msg": 2435,
+          "last_sent_at": "2026-12-17T10:00:19.582640+00:00",
+          "pending_msg": 2477,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998611,
+      "last_deliver_tick": 998612,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
