@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your wild cocaine parties will devastate this подъезд, so clean up your mess, scumbags.",
+              "sentence_ru": "Ваши дикие кокаиновые тусовки опустошат этот подъезд, так что убирайте за собой мусор, ублюдки.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "My ex's new post about his happy life didn't just hurt me, it totally devastated my entire soul.",
               "sentence_ru": "Новый пост моего бывшего о счастливой жизни не просто задел меня, он полностью опустошил мою душу.",
               "word_form": "devastated"
@@ -232,20 +237,15 @@
               "sentence": "That feral raccoon gang will devastate our lobby if nobody calls animal control!",
               "sentence_ru": "Эта дикая бандия енотов разнесет наше лобби, если никто не вызовет отлов!",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "Your ex will devastate your fridge tomorrow, so hide the good vodka right now.",
-              "sentence_ru": "Твой бывший завтра разнесет твой холодильник в хлам, так что прячь нормальную водку прямо сейчас.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 998561,
+          "due_tick": 998661,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-15T08:30:02.176508+00:00",
-          "pending_msg": 2434,
+          "last_sent_at": "2026-12-17T10:30:21.596060+00:00",
+          "pending_msg": 2478,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998612,
+      "last_deliver_tick": 998613,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My rotting corpse will still be chewing on this juicy gossip.",
+              "sentence_ru": "Мой гниющий труп всё ещё будет пережёвывать эти сочные сплетни.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Alien queen drops hot gossip about the Pope while eating radioactive moss.",
               "sentence_ru": "Королева инопланетян сливает горячие сплетни о Папе Римском, поедая радиоактивный мох.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Stop discussing my divorce on the stairs, your gossip is boring and pathetic.",
               "sentence_ru": "Хватит обсуждать мой развод на лестнице, ваши сплетни скучны и жалки.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "Stop the gossip, human, and fill my bowl before I ruin your Gucci shoes.",
-              "sentence_ru": "Хватит сплетен, человек, и наполни мою миску, пока я не испортил твои туфли Gucci.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 998562,
+          "due_tick": 998661,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-15T09:00:35.632216+00:00",
-          "pending_msg": 2437,
+          "last_sent_at": "2026-12-17T10:30:25.296271+00:00",
+          "pending_msg": 2479,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998612,
+      "last_deliver_tick": 998613,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
