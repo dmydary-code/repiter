@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That expensive leather sofa is my newly acquired scratching post, human.",
+              "sentence_ru": "Этот дорогой кожаный диван — моя новоприобретенная когтеточка, двуногая.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "Attention! All acquired alcohol from apartment 42 will be confiscated for illegal scientific experiments.",
               "sentence_ru": "Внимание! Весь приобретенный алкоголь из квартиры 42 будет конфискован для незаконных научных экспериментов.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "I acquired a new sugar daddy, so lose my number forever.",
               "sentence_ru": "Я приобрел нового папика, так что потеряй мой номер навсегда.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "My expensive taste in betrayal is a purely acquired trait.",
-              "sentence_ru": "Мой дорогой вкус к предательству — это чисто приобретенная черта.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998521,
+          "due_tick": 998656,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-14T12:30:18.318757+00:00",
-          "pending_msg": 2424,
+          "last_sent_at": "2026-12-17T08:00:14.144045+00:00",
+          "pending_msg": 2466,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998607,
+      "last_deliver_tick": 998608,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex-boyfriend's personality was so drab that even the houseplants tried to commit suicide.",
+              "sentence_ru": "Характер моего бывшего был настолько унылым, что даже комнатные растения попытались покончить с собой.",
+              "word_form": "drab"
+            },
+            {
               "sentence": "Your drab curtain color makes this entire entrance hall look like a morgue.",
               "sentence_ru": "Цвет вашей унылой занавески заставляет весь этот подъезд выглядеть как морг.",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "Your new curtains are so drab that even I want to throw up a hairball.",
               "sentence_ru": "Твои новые шторы такие унылые, что даже мне хочется выблевать шерстяной комок.",
               "word_form": "drab"
-            },
-            {
-              "sentence": "Your new curtains are so drab that even I want to throw up on them.",
-              "sentence_ru": "Твои новые шторы такие унылые, что даже мне хочется на них проблеваться.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 998522,
+          "due_tick": 998656,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-14T13:00:33.520646+00:00",
-          "pending_msg": 2427,
+          "last_sent_at": "2026-12-17T08:00:15.249175+00:00",
+          "pending_msg": 2467,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998607,
+      "last_deliver_tick": 998608,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
