@@ -650,12 +650,12 @@
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 998520,
+          "due_tick": 998655,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-14T12:00:07.014481+00:00",
-          "pending_msg": 2422,
+          "last_sent_at": "2026-12-17T07:30:15.011727+00:00",
+          "pending_msg": 2464,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998606,
+      "last_deliver_tick": 998607,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow you will wire up your annoying cat to a toaster for pure chaos.",
+              "sentence_ru": "Завтра ты подключишь проводами своего надоедливого кота к тостеру ради чистого хаоса.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "Neighbors, if you wire up your illegal cannabis lab to the hallway socket again, I will shove these cables down your throat.",
               "sentence_ru": "Соседи, если вы снова подключите свою нелегальную нарколабораторию к розетке в коридоре, я засуну вам эти кабели в глотку.",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "Human, wire up my fish tank heater or I will shit in your boots.",
               "sentence_ru": "Человек, подключи подогреватель для моего аквариума, или я нагажу тебе в ботинки.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "Neighbors, if you try to wire up the elevator to your flat again, I will cut your hands off.",
-              "sentence_ru": "Соседи, если вы снова попытаетесь подключить лифт к своей квартире, я отрублю вам руки.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 998521,
+          "due_tick": 998655,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-14T12:30:24.903195+00:00",
-          "pending_msg": 2425,
+          "last_sent_at": "2026-12-17T07:30:16.002317+00:00",
+          "pending_msg": 2465,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998606,
+      "last_deliver_tick": 998607,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-17",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
