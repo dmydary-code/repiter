@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "When she said she could cook, I decided to try her soup and immediately called an ambulance.",
+              "sentence_ru": "Когда она сказала, что умеет готовить, я решил попробовать её суп и сразу вызвал скорую.",
+              "word_form": "try"
+            },
+            {
               "sentence": "Neighbors, please try to flush your weird green sewage before sending it into my toilet!",
               "sentence_ru": "Соседи, пожалуйста, постарайтесь смывать свою странную зеленую жижу, прежде чем отправлять ее в мой унитаз!",
               "word_form": "try"
@@ -355,20 +360,15 @@
               "sentence": "Try to look less pathetic while crying over your ex's old hoodie.",
               "sentence_ru": "Постарайся выглядеть менее жалко, рыдая над старым худи твоего бывшего.",
               "word_form": "Try"
-            },
-            {
-              "sentence": "Try not to cry when I fire you, HR is watching.",
-              "sentence_ru": "Постарайся не плакать, когда я тебя увожу, кадровичка палит.",
-              "word_form": "Try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 998565,
+          "due_tick": 998705,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-15T10:30:13.426243+00:00",
-          "pending_msg": 2442,
+          "last_sent_at": "2026-12-18T08:30:25.572157+00:00",
+          "pending_msg": 2486,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998656,
+      "last_deliver_tick": 998657,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, mutant raccoons have successfully seized the central bank and demand payment in whiskey.",
+              "sentence_ru": "В целом, еноты-мутанты успешно захватили центральный банк и требуют выкуп виски.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, Scorpio, tomorrow you will accidentally ruin an ex's wedding and feel great about it.",
               "sentence_ru": "В целом, Скорпион, завтра ты случайно сорвешь свадьбу бывшего и будешь чувствовать себя великолепно.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, your trash bags in the hallway smell like rotting corpses, stop it.",
               "sentence_ru": "В общем и целом, ваши мусорные пакеты в коридоре воняют как гниющие трупы, прекратите это.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, your new boyfriend looks like a thumb that survived a blender.",
-              "sentence_ru": "В целом, твой новый парень выглядит как большой палец, переживший блендер.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 998566,
+          "due_tick": 998705,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-15T11:00:13.320622+00:00",
-          "pending_msg": 2445,
+          "last_sent_at": "2026-12-18T08:30:26.744674+00:00",
+          "pending_msg": 2487,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998656,
+      "last_deliver_tick": 998657,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
