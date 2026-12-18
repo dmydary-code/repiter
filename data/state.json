@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A jealous raccoon tried to undermine the mayor's podium with a tiny golden shovel.",
+              "sentence_ru": "Ревнивый енот попытался подорвать трибуну мэра крошечной золотой лопатой.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Cats undermine my mental health by waking me up at 4 AM to stare at walls.",
               "sentence_ru": "Коты подрывают мое ментальное здоровье, будя меня в 4 утра, чтобы пялиться на стены.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "Saturn will undermine your career plans by making your boss slip on a banana.",
               "sentence_ru": "Сатурн подорвет твои карьерные планы, заставив твоего босса поскользнуться на банане.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "My toxic ex tried to undermine my confidence by photoshopping double chins into my selfies.",
-              "sentence_ru": "Мой токсичный бывший пытался подорвать мою уверенность, прифотошопив мне двойные подбородки на селфи.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 998564,
+          "due_tick": 998707,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-15T10:00:19.543244+00:00",
-          "pending_msg": 2440,
+          "last_sent_at": "2026-12-18T09:30:10.931958+00:00",
+          "pending_msg": 2492,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998658,
+      "last_deliver_tick": 998659,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1233,6 +1233,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I buy cheap vibrators here now and then, and they surprisingly survive my wild weekend parties.",
+              "sentence_ru": "Я покупаю здесь дешевые вибраторы время от времени, и они удивительно выживают после моих диких выходных.",
+              "word_form": "now and then"
+            },
+            {
               "sentence": "Now and then someone steals the doormat, so wipe your dirty feet at home.",
               "sentence_ru": "Время от времени кто-то ворует коврик, так что вытирайте свои грязные ноги дома.",
               "word_form": "Now and then"
@@ -1251,20 +1256,15 @@
               "sentence": "My sanity whispers to me now and then, just before I drown in this abyss.",
               "sentence_ru": "Мой рассудок шепчет мне время от времени, прямо перед тем, как я утону в этой бездне.",
               "word_form": "now and then"
-            },
-            {
-              "sentence": "Mutated pigeons overthrow the local government now and then just to feel alive.",
-              "sentence_ru": "Мутировавшие голуби время от времени свергают местное правительство просто чтобы почувствовать себя живыми.",
-              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 998565,
+          "due_tick": 998707,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-15T10:30:14.925520+00:00",
-          "pending_msg": 2443,
+          "last_sent_at": "2026-12-18T09:30:15.217020+00:00",
+          "pending_msg": 2493,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998658,
+      "last_deliver_tick": 998659,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
