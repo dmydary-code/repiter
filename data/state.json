@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I still try to wash away your toxic memory with cheap gin, but my soul just smells like a cheap bar.",
+              "sentence_ru": "Я всё ещё пытаюсь смыть твою токсичную память дешёвым джином, но моя душа просто воняет дешёвым кабаком.",
+              "word_form": "try"
+            },
+            {
               "sentence": "Neighbors, please try to flush your weird green sewage before sending it into my toilet!",
               "sentence_ru": "Соседи, пожалуйста, постарайтесь смывать свою странную зеленую жижу, прежде чем отправлять ее в мой унитаз!",
               "word_form": "try"
@@ -355,20 +360,15 @@
               "sentence": "Try to look less pathetic while crying over your ex's old hoodie.",
               "sentence_ru": "Постарайся выглядеть менее жалко, рыдая над старым худи твоего бывшего.",
               "word_form": "Try"
-            },
-            {
-              "sentence": "Try not to cry when I fire you, HR is watching.",
-              "sentence_ru": "Постарайся не плакать, когда я тебя увожу, кадровичка палит.",
-              "word_form": "Try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 998565,
+          "due_tick": 998708,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-15T10:30:13.426243+00:00",
-          "pending_msg": 2442,
+          "last_sent_at": "2026-12-18T10:00:06.903256+00:00",
+          "pending_msg": 2494,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998659,
+      "last_deliver_tick": 998660,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, our house chat is a circus, but yesterday you guys crossed all the lines.",
+              "sentence_ru": "В общем и целом наш домовой чат — это цирк, но вчера вы, ребята, перешли все границы.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, Scorpio, tomorrow you will accidentally ruin an ex's wedding and feel great about it.",
               "sentence_ru": "В целом, Скорпион, завтра ты случайно сорвешь свадьбу бывшего и будешь чувствовать себя великолепно.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, your trash bags in the hallway smell like rotting corpses, stop it.",
               "sentence_ru": "В общем и целом, ваши мусорные пакеты в коридоре воняют как гниющие трупы, прекратите это.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, your new boyfriend looks like a thumb that survived a blender.",
-              "sentence_ru": "В целом, твой новый парень выглядит как большой палец, переживший блендер.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 998566,
+          "due_tick": 998708,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-15T11:00:13.320622+00:00",
-          "pending_msg": 2445,
+          "last_sent_at": "2026-12-18T10:00:10.903306+00:00",
+          "pending_msg": 2495,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998659,
+      "last_deliver_tick": 998660,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
