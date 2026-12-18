@@ -665,6 +665,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "HR won't care about your tears regarding the aforementioned stolen yogurt in the fridge.",
+              "sentence_ru": "Кадровикам плевать на твои слёзы по поводу вышеупомянутого украденного йогурта в холодильнике.",
+              "word_form": "aforementioned"
+            },
+            {
               "sentence": "The aforementioned raccoon was finally elected president after promising free garbage to all.",
               "sentence_ru": "Вышеназванный енот наконец-то был избран президентом после обещания бесплатного мусора всем.",
               "word_form": "aforementioned"
@@ -683,20 +688,15 @@
               "sentence": "Who the hell let the aforementioned goat eat my doormat again?",
               "sentence_ru": "Кто, черт возьми, позволил вышеупомянутой козе снова сожрать мой коврик?",
               "word_form": "aforementioned"
-            },
-            {
-              "sentence": "The aforementioned idiot who keeps gluing pizza boxes to the elevator door will be evicted.",
-              "sentence_ru": "Вышеупомянутый идиот, который продолжает клеить коробки из-под пиццы на дверь лифта, будет выселен.",
-              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 998562,
+          "due_tick": 998702,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-15T09:00:33.838876+00:00",
-          "pending_msg": 2436,
+          "last_sent_at": "2026-12-18T07:00:15.481859+00:00",
+          "pending_msg": 2480,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998623,
+      "last_deliver_tick": 998654,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A very angry badger managed to emerge from my microwave while I was cooking ramen.",
+              "sentence_ru": "Очень злой барсук умудрился вылезти из моей микроволновки, пока я варил рамен.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "I wait in the dark until my ugly secrets finally emerge from the shadows.",
               "sentence_ru": "Я жду в темноте, пока мои уродливые секреты наконец не выплывут из теней.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "Did Chad just emerge from the supply closet wearing only bubble wrap?",
               "sentence_ru": "Чад только что вылез из подсобки, завернутый только в пупырчатую пленку?",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "Please do not emerge from your basements until the weird mutant pigeon stops squawking outside.",
-              "sentence_ru": "Пожалуйста, не вылезайте из своих подвалов, пока странный мутировавший голубь не перестанет орать на улице.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 998563,
+          "due_tick": 998702,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-15T09:30:26.585380+00:00",
-          "pending_msg": 2439,
+          "last_sent_at": "2026-12-18T07:00:24.804456+00:00",
+          "pending_msg": 2481,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998623,
+      "last_deliver_tick": 998654,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
