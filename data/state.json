@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Why are you looking at my new rich boyfriend so plaintively while eating trash?",
+              "sentence_ru": "Почему ты так жалобно смотришь на моего нового богатого парня, пока ешь мусор?",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "Staring plaintively at the empty pizza box because my ex ate the last slice.",
               "sentence_ru": "Жалобно пялюсь на пустую коробку из-под пиццы, потому что мой бывший сожрал последний кусок.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "Your ex will text you plaintively at 3 AM asking for their stolen dignity back.",
               "sentence_ru": "Твой бывший напишет тебе жалобно в 3 часа ночи с просьбой вернуть украденное достоинство.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Neighbor from 42 meowed plaintively into the chat because my cat stole his delivery sushi.",
-              "sentence_ru": "Сосед из 42-й жалко мяукал в чат, потому что мой кот спер его заказной суши.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998566,
+          "due_tick": 998709,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-15T11:00:04.556274+00:00",
-          "pending_msg": 2444,
+          "last_sent_at": "2026-12-18T10:30:34.916161+00:00",
+          "pending_msg": 2496,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998660,
+      "last_deliver_tick": 998661,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1438,6 +1438,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I'm inclined to think that whoever is stealing doormats will burn in hell.",
+              "sentence_ru": "Я склоняюсь к тому, что тот, кто ворует коврики, сгорит в аду.",
+              "word_form": "I'm inclined to think that"
+            },
+            {
               "sentence": "I'm inclined to think that my sanity died right after my third divorce.",
               "sentence_ru": "Я склонен думать, что мой рассудок сдох сразу после моего третьего развода.",
               "word_form": "I'm inclined to think that"
@@ -1456,20 +1461,15 @@
               "sentence": "I'm inclined to think that the giant cyber-pigeon ate the mayor.",
               "sentence_ru": "Я склоняюсь к тому, что гигантский кибер-голубь сожрал мэра.",
               "word_form": "I'm inclined to think that"
-            },
-            {
-              "sentence": "I'm inclined to think that your new boyfriend's face looks like a squashed potato.",
-              "sentence_ru": "Я склонен думать, что лицо твоего нового парня похоже на мятый картофель.",
-              "word_form": "I'm inclined to think that"
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 998606,
+          "due_tick": 998709,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-16T07:00:12.432723+00:00",
-          "pending_msg": 2447,
+          "last_sent_at": "2026-12-18T10:30:38.960731+00:00",
+          "pending_msg": 2497,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998660,
+      "last_deliver_tick": 998661,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
