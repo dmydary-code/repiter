@@ -460,6 +460,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I set my heart on stealing your cat at 3 AM because he respects me more than you.",
+              "sentence_ru": "Я твердо нацелился украсть твоего кота в 3 ночи, потому что он уважает меня больше, чем тебя.",
+              "word_form": "set my heart on"
+            },
+            {
               "sentence": "You set your heart on that dead pigeon, but I flushed it down the toilet.",
               "sentence_ru": "Ты так страстно желала того дохлого голубя, но я смыл его в унитаз.",
               "word_form": "set your heart on"
@@ -478,20 +483,15 @@
               "sentence": "He set his heart on stealing my last chicken nugget, so I had to pepper-spray his soul.",
               "sentence_ru": "Он страстно возжелал украсть мой последний наггетс, так что мне пришлось залить его душу перцовым баллончиком.",
               "word_form": "set his heart on"
-            },
-            {
-              "sentence": "I set my heart on stealing the Mona Lisa, even if it kills me.",
-              "sentence_ru": "Я страстно возжелал украсть Мону Лизу, даже если это меня убьет.",
-              "word_form": "set my heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 998607,
+          "due_tick": 998719,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-16T07:30:02.473915+00:00",
-          "pending_msg": 2448,
+          "last_sent_at": "2026-12-18T15:30:21.924407+00:00",
+          "pending_msg": 2508,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998670,
+      "last_deliver_tick": 998671,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "He had to adjust his cat's VR headset so the demon rabbit looked smaller.",
+              "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы кролик-демон казался меньше.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "Human, adjust my heating bowl or I will puke into your favorite shoes.",
               "sentence_ru": "Человек, настрой мою греющую миску, или я натошню в твои любимые туфли.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "Had to adjust the straps so my cat stopped screaming during our walks.",
               "sentence_ru": "Пришлось отрегулировать ремешки, чтобы мой кот перестал орать во время прогулок.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "I had to adjust the straps so this cursed backpack stopped strangling my fat cat.",
-              "sentence_ru": "Мне пришлось отрегулировать лямки, чтобы этот проклятый рюкзак перестал душить моего толстого кота.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 998608,
+          "due_tick": 998719,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-16T08:00:31.663667+00:00",
-          "pending_msg": 2451,
+          "last_sent_at": "2026-12-18T15:30:23.231519+00:00",
+          "pending_msg": 2509,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998670,
+      "last_deliver_tick": 998671,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
