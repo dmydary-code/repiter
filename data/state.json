@@ -419,6 +419,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Whenever you cry, my new girlfriend laughs so hard she drops her cocktail.",
+              "sentence_ru": "Всякий раз, когда ты плачешь, моя новая девушка смеется так сильно, что роняет свой коктейль.",
+              "word_form": "Whenever"
+            },
+            {
               "sentence": "Cosmic forces will slap you in the face whenever you try to text your toxic ex tomorrow.",
               "sentence_ru": "Космические силы дадут тебе пощечину всякий раз, когда завтра ты попытаешься написать своему токсичному бывшему.",
               "word_form": "whenever"
@@ -437,20 +442,15 @@
               "sentence": "Whenever my ex breathes, my soul shrivels into a bitter, vengeful raisin.",
               "sentence_ru": "Всякий раз, когда моя бывшая дышит, моя душа сморщивается в горький, мстительный изюм.",
               "word_form": "Whenever"
-            },
-            {
-              "sentence": "Whenever you cry, my new girlfriend laughs so hard she snorts.",
-              "sentence_ru": "Всякий раз когда ты плачешь, моя новая девушка так сильно смеется, что хрюкает.",
-              "word_form": "Whenever"
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 998606,
+          "due_tick": 998710,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-16T07:00:10.986823+00:00",
-          "pending_msg": 2446,
+          "last_sent_at": "2026-12-18T11:00:28.810638+00:00",
+          "pending_msg": 2498,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998661,
+      "last_deliver_tick": 998662,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "We are losing clients, bleeding money, and altogether incompetent.",
+              "sentence_ru": "Мы теряем клиентов, спускаем деньги и в целом абсолютно некомпетентны.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "I deleted your nudes, your cat, and your memory altogether at 3 AM.",
               "sentence_ru": "Я удалил твои голые фото, твоего кота и саму память о тебе в три часа ночи.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "Tomorrow your ex and their new partner will altogether vanish into a parallel dimension.",
               "sentence_ru": "Завтра твой бывший и их новый партнер совсем испарятся в параллельное измерение.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "Your weird cats scratched 47 doors, which costs 5000 dollars altogether!",
-              "sentence_ru": "Ваши странные коты исцарапали 47 дверей, а это в сумме 5000 долларов!",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 998607,
+          "due_tick": 998710,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-16T07:30:07.739959+00:00",
-          "pending_msg": 2449,
+          "last_sent_at": "2026-12-18T11:00:31.390739+00:00",
+          "pending_msg": 2499,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998661,
+      "last_deliver_tick": 998662,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
