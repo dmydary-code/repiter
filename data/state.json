@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Posting selfies to perpetuate the delusion that I have my life together.",
+              "sentence_ru": "Выкладываю селфи, чтобы увековечить иллюзию того, что моя жизнь под контролем.",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Cats knock things off tables just to perpetuate pure chaos.",
               "sentence_ru": "Коты сбрасывают вещи со столов просто ради увековечения чистого хаоса.",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "I had to perpetuate my drunken mistake by texting you at 3 AM again.",
               "sentence_ru": "Я был обязан увековечить свою пьяную ошибку, написав тебе в три часа ночи снова.",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "Stop trying to perpetuate this terrible Friday meeting tradition just to avoid doing real work.",
-              "sentence_ru": "Хватит пытаться увековечить эту ужасную традицию пятничных совещаний только чтобы не работать.",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 998608,
+          "due_tick": 998720,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-16T08:00:28.263998+00:00",
-          "pending_msg": 2450,
+          "last_sent_at": "2026-12-18T16:00:12.585207+00:00",
+          "pending_msg": 2510,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998671,
+      "last_deliver_tick": 998672,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1602,6 +1602,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My brain tends to seize up completely whenever I see your midnight texts.",
+              "sentence_ru": "Мой мозг обычно полностью заклинивает всякий раз, когда я вижу твои полуночные смски.",
+              "word_form": "seize up"
+            },
+            {
               "sentence": "If you don't feed me right now, my brain will seize up and I'll drop dead on this rug.",
               "sentence_ru": "Если ты не покормишь меня прямо сейчас, мой мозг заклинит и я подохну на этом ковре.",
               "word_form": "seize up"
@@ -1620,20 +1625,15 @@
               "sentence": "My ex tried to talk to me and my brain instantly decided to seize up.",
               "sentence_ru": "Мой бывший попытался заговорить со мной, и мой мозг мгновенно решил заклинить.",
               "word_form": "seize up"
-            },
-            {
-              "sentence": "My brain tends to seize up whenever I see your midnight texts, babe.",
-              "sentence_ru": "Мой мозг обычно заклинивает, когда я вижу твои ночные смски, детка.",
-              "word_form": "seize up"
             }
           ],
           "created_at": "2026-08-29T12:05:26.408952+00:00",
-          "due_tick": 998609,
+          "due_tick": 998720,
           "id": "b7d191b063",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-16T08:30:34.023034+00:00",
-          "pending_msg": 2453,
+          "last_sent_at": "2026-12-18T16:00:13.851819+00:00",
+          "pending_msg": 2511,
           "reps": 0,
           "step": 0,
           "word": "to seize up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998671,
+      "last_deliver_tick": 998672,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-18",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
