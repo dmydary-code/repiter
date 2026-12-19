@@ -91,6 +91,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Feeling slightly dead inside while smiling for my ex's new wedding.",
+              "sentence_ru": "Чувствую себя слегка мертвым внутри, улыбаясь на новой свадьбе моего бывшего.",
+              "word_form": "slightly"
+            },
+            {
               "sentence": "I am slightly outside your window and I need my hoodie back right now.",
               "sentence_ru": "Я слегка за твоим окном, и мне срочно нужна моя толстовка.",
               "word_form": "slightly"
@@ -109,20 +114,15 @@
               "sentence": "My neighbor's corpse is slightly blocking the elevator, could someone move it?",
               "sentence_ru": "Труп моего соседа слегка загораживает лифт, не мог бы кто-нибудь его убрать?",
               "word_form": "slightly"
-            },
-            {
-              "sentence": "My sanity is slightly melting while I watch you text your ex again.",
-              "sentence_ru": "Мой рассудок слегка плавится, пока я смотрю, как ты снова пишешь своему бывшему.",
-              "word_form": "slightly"
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 998621,
+          "due_tick": 998753,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-16T14:50:48.929110+00:00",
-          "pending_msg": 2456,
+          "last_sent_at": "2026-12-19T08:30:01.562667+00:00",
+          "pending_msg": 2520,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998704,
+      "last_deliver_tick": 998705,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1356,6 +1356,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that this cursed vibrating blender is possessed by Satan himself.",
+              "sentence_ru": "Я придерживаюсь мнения, что этот проклятый вибрирующий блендер одержим самим Сатаной.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that pineapple on pizza is a crime against humanity.",
               "sentence_ru": "Я придерживаюсь мнения, что ананасы на пицце — это преступление против человечности.",
               "word_form": "I hold the view that"
@@ -1374,20 +1379,15 @@
               "sentence": "I hold the view that eating pizza in bed is a basic human right.",
               "sentence_ru": "Я придерживаюсь мнения, что есть пиццу в постели — это базовое право человека.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that my ex deserves to step on Lego barefoot every single day.",
-              "sentence_ru": "Я придерживаюсь мнения, что мой бывший заслуживает наступать на Лего босиком каждый день.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 998622,
+          "due_tick": 998753,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-16T15:00:46.454129+00:00",
-          "pending_msg": 2459,
+          "last_sent_at": "2026-12-19T08:30:02.980359+00:00",
+          "pending_msg": 2521,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998704,
+      "last_deliver_tick": 998705,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
