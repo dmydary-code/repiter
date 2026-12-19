@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I and the new vacuum cleaner hit it off immediately, unlike your previous boyfriends.",
+              "sentence_ru": "Я и новый пылесос сразу подружились, в отличие от твоих предыдущих бойфрендов.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "I told the new dog we’d hit it off, then I peed in his water bowl.",
               "sentence_ru": "Я сказал новой собаке, что мы быстро сойдемся, а потом насс*л в его миску с водой.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "Remember how we hit it off at that dumpster? Anyway, send nudes.",
               "sentence_ru": "Помнишь, как мы сразу нашли общий язык у того мусорного контейнера? Короче, скинь голые фотки.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "The new guy and the shredder really hit it off on day one.",
-              "sentence_ru": "Новичок и шредер реально сошлись в первый же день.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 998622,
+          "due_tick": 998754,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-16T15:00:36.471154+00:00",
-          "pending_msg": 2458,
+          "last_sent_at": "2026-12-19T09:00:11.352861+00:00",
+          "pending_msg": 2522,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998705,
+      "last_deliver_tick": 998706,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Lost cats and suspicious addicts only gather in these dark backstreets after midnight.",
+              "sentence_ru": "Потерянные коты и подозрительные наркоманы собираются в этих темных переулках только после полуночи.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "I ran through the bloody backstreets while my demons finally caught up with me.",
               "sentence_ru": "Я бежал через кровавые переулки, пока мои демоны наконец не настигли меня.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "Escaping my ex in the backstreets because paying child support is for cowards.",
               "sentence_ru": "Убегаю от бывшей по трущобам, потому что платить алименты — для трусов.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "If you don't pay for your heating, you will freeze to death in the dark backstreets.",
-              "sentence_ru": "Если вы не заплатите за отопление, вы насмерть замерзнете в темных переулках.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998623,
+          "due_tick": 998754,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-16T15:30:27.379167+00:00",
-          "pending_msg": 2461,
+          "last_sent_at": "2026-12-19T09:00:15.256664+00:00",
+          "pending_msg": 2523,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998705,
+      "last_deliver_tick": 998706,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
