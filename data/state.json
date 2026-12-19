@@ -583,6 +583,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A lazy husband never lifts a finger in the house, so his wife summons a demonic vacuum cleaner.",
+              "sentence_ru": "Ленивый муж никогда не ударяет палец о палец по дому, поэтому жена вызывает демонический пылесос.",
+              "word_form": "lifts a finger in the house"
+            },
+            {
               "sentence": "If Greg lifts a finger in the house, the apocalypse is definitely upon us.",
               "sentence_ru": "Если Грег ударит палец о палец дома, апокалипсис точно наступил.",
               "word_form": "lifts a finger in the house"
@@ -601,20 +606,15 @@
               "sentence": "My lazy husband never lifts a finger in the house, while I drown in chaos.",
               "sentence_ru": "Мой ленивый муж никогда не ударяет палец о палец дома, пока я тону в хаосе.",
               "word_form": "lifts a finger in the house"
-            },
-            {
-              "sentence": "If lazy Bob lifts a finger in the house, the apocalypse is officially scheduled for tomorrow.",
-              "sentence_ru": "Если ленивый Боб ударит палец о палец по дому, апокалипсис официально назначен на завтра.",
-              "word_form": "lifts a finger in the house"
             }
           ],
           "created_at": "2026-08-30T18:34:08.277035+00:00",
-          "due_tick": 998654,
+          "due_tick": 998756,
           "id": "4063be8339",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T07:00:25.502360+00:00",
-          "pending_msg": 2462,
+          "last_sent_at": "2026-12-19T10:00:10.366758+00:00",
+          "pending_msg": 2526,
           "reps": 0,
           "step": 0,
           "word": "lifts a finger in the house",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998707,
+      "last_deliver_tick": 998708,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I decided to wire up my cat so it generates Wi-Fi when it purrs.",
+              "sentence_ru": "Я решил подключить кота проводами, чтобы он раздавал вайфай, когда мурчит.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "Tomorrow you will wire up your annoying cat to a toaster for pure chaos.",
               "sentence_ru": "Завтра ты подключишь проводами своего надоедливого кота к тостеру ради чистого хаоса.",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "Who decided to wire up the intercom so it shocks me every time I call 42?",
               "sentence_ru": "Кто додумался так подключить домофон, что он бьёт меня током каждый раз, когда я звоню в 42-ю?",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "Human, wire up my fish tank heater or I will shit in your boots.",
-              "sentence_ru": "Человек, подключи подогреватель для моего аквариума, или я нагажу тебе в ботинки.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 998655,
+          "due_tick": 998756,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-17T07:30:16.002317+00:00",
-          "pending_msg": 2465,
+          "last_sent_at": "2026-12-19T10:00:11.666544+00:00",
+          "pending_msg": 2527,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998707,
+      "last_deliver_tick": 998708,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
