@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Attention! The dead alcoholic's plasma screen is now my acquired property. Do not knock.",
+              "sentence_ru": "Внимание! Плазменный телевизор покойного алкаша теперь моя приобретенная собственность. Не стучите.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "That expensive leather sofa is my newly acquired scratching post, human.",
               "sentence_ru": "Этот дорогой кожаный диван — моя новоприобретенная когтеточка, двуногая.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "That taste for expensive champagne is just an acquired flex to impress my ex.",
               "sentence_ru": "Эта тяга к дорогому шампанскому — просто показуха, чтобы впечатлить бывшую.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "I acquired a new sugar daddy, so lose my number forever.",
-              "sentence_ru": "Я приобрел нового папика, так что потеряй мой номер навсегда.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998656,
+          "due_tick": 998758,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T08:00:14.144045+00:00",
-          "pending_msg": 2466,
+          "last_sent_at": "2026-12-19T11:00:07.406399+00:00",
+          "pending_msg": 2530,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998709,
+      "last_deliver_tick": 998710,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My new life without your toxic drama seems to flourish just fine at 3 AM.",
+              "sentence_ru": "Моя новая жизнь без твоей токсичной драмы прекрасно процветает в 3 часа ночи.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "My ex said I would fail, yet here I flourish, bathing in expensive champagne and spite.",
               "sentence_ru": "Мой бывший говорил, что я потерплю неудачу, но вот я процветаю, купаясь в дорогом шампанском и злости.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "While our ceiling is collapsing, drug dealers in apartment 48 continue to flourish and blast techno.",
               "sentence_ru": "Пока наш потолок рушится, барыги из 48-й квартиры продолжают процветать и громыхать техно.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "My stolen gnomes flourish in the dark basement, fueled by pure chaos and pizza.",
-              "sentence_ru": "Мои украденные гномы процветают в темном подвале, подпитываемые чистым хаосом и пиццей.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998657,
+          "due_tick": 998758,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-17T08:30:22.391748+00:00",
-          "pending_msg": 2469,
+          "last_sent_at": "2026-12-19T11:00:08.753597+00:00",
+          "pending_msg": 2531,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998709,
+      "last_deliver_tick": 998710,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
