@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Boss doesn't mince words when he fires interns over Slack.",
+              "sentence_ru": "Босс не церемонится в выражениях, когда увольняет стажеров через Slack.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "Management will not mince words: stop throwing garbage out of the windows or we will glue your eyes shut.",
               "sentence_ru": "Руководство не будет церемониться в выражениях: прекратите кидать мусор из окон, или мы вам глаза заклеим.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "I won't mince words: this dildo vibrated so weakly my cat fell asleep on it.",
               "sentence_ru": "Я не буду подбирать выражения: этот фаллоимитатор вибрировал так слабо, что мой кот на нем уснул.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "He didn't mince words when telling his cat that the stolen sausage tasted like betrayal.",
-              "sentence_ru": "Он не церемонился в выражениях, объясняя своему коту, что украденная колбаса на вкус как предательство.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998610,
+          "due_tick": 998752,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-16T09:00:22.359991+00:00",
-          "pending_msg": 2454,
+          "last_sent_at": "2026-12-19T08:00:19.099705+00:00",
+          "pending_msg": 2518,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998703,
+      "last_deliver_tick": 998704,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This weird seller tried to impose his cursed collection of creepy dolls on me.",
+              "sentence_ru": "Этот странный продавец попытался навязать мне свою проклятую коллекцию жутких кукол.",
+              "word_form": "impose"
+            },
+            {
               "sentence": "Do not impose your weird yoga cult on neighbors in the shared hallway.",
               "sentence_ru": "Не навязывайте свой странный йога-культ соседям в общем коридоре.",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "My cat tries to impose his sleep schedule on me at 3 AM.",
               "sentence_ru": "Мой кот пытается навязать мне свой режим сна в 3 часа ночи.",
               "word_form": "impose"
-            },
-            {
-              "sentence": "I didn't mean to impose myself on you at 3 AM, but my new sugar daddy kicked me out.",
-              "sentence_ru": "Я не хотел навязываться тебе в 3 часа ночи, но мой новый папик меня выгнал.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998621,
+          "due_tick": 998752,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-16T14:51:03.049725+00:00",
-          "pending_msg": 2457,
+          "last_sent_at": "2026-12-19T08:00:20.254593+00:00",
+          "pending_msg": 2519,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998703,
+      "last_deliver_tick": 998704,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
