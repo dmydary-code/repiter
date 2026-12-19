@@ -501,11 +501,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I won't mince words anymore: whoever keeps dumping trash in the elevator is a filthy goblin.",
-              "sentence_ru": "Я больше не буду подбирать выражения: тот, кто продолжает гадить в лифте — грязный гоблин.",
-              "word_form": "mince words"
-            },
-            {
               "sentence": "Management will not mince words: stop throwing garbage out of the windows or we will glue your eyes shut.",
               "sentence_ru": "Руководство не будет церемониться в выражениях: прекратите кидать мусор из окон, или мы вам глаза заклеим.",
               "word_form": "mince words"
@@ -524,15 +519,20 @@
               "sentence": "I won't mince words: this dildo vibrated so weakly my cat fell asleep on it.",
               "sentence_ru": "Я не буду подбирать выражения: этот фаллоимитатор вибрировал так слабо, что мой кот на нем уснул.",
               "word_form": "mince words"
+            },
+            {
+              "sentence": "He didn't mince words when telling his cat that the stolen sausage tasted like betrayal.",
+              "sentence_ru": "Он не церемонился в выражениях, объясняя своему коту, что украденная колбаса на вкус как предательство.",
+              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998751,
+          "due_tick": 998610,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T07:30:15.901693+00:00",
-          "pending_msg": 2514,
+          "last_sent_at": "2026-12-16T09:00:22.359991+00:00",
+          "pending_msg": 2454,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -747,8 +747,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "He nodded profoundly while the cat explained how to launder money.",
-              "sentence_ru": "Он глубокомысленно кивал, пока кот объяснял, как отмывать деньги.",
+              "sentence": "I stared profoundly into the fridge at 3 AM, realizing my life choices are trash.",
+              "sentence_ru": "Я глубоко всмотрелся в холодильник в 3 часа ночи, осознавая, что мои жизненные выборы — мусор.",
               "word_form": "profoundly"
             },
             {
@@ -773,12 +773,12 @@
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 998750,
+          "due_tick": 998751,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T07:00:02.290667+00:00",
-          "pending_msg": 2512,
+          "last_sent_at": "2026-12-19T07:36:06.246396+00:00",
+          "pending_msg": 2516,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -874,7 +874,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 2,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,8 +1643,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "Grandma had to ramp up her cookie production after the local raccoons formed a cartel.",
-              "sentence_ru": "Бабушке пришлось нарастить производство печенья после того, как местные еноты создали картель.",
+              "sentence": "Bro had to ramp up his caffeine intake just to survive Monday morning.",
+              "sentence_ru": "Чел был вынужден нарастить дозу кофеина, просто чтобы выжить в понедельник утром.",
               "word_form": "ramp up"
             },
             {
@@ -1669,12 +1669,12 @@
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 998750,
+          "due_tick": 998751,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-19T07:00:03.742357+00:00",
-          "pending_msg": 2513,
+          "last_sent_at": "2026-12-19T07:36:07.567406+00:00",
+          "pending_msg": 2517,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1683,11 +1683,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "I hate when HR tries to impose fun team-building games on our miserable souls.",
-              "sentence_ru": "Терпеть не могу, когда HR пытается навязать веселые тимбилдинги нашим несчастным душам.",
-              "word_form": "impose"
-            },
             {
               "sentence": "Do not impose your weird yoga cult on neighbors in the shared hallway.",
               "sentence_ru": "Не навязывайте свой странный йога-культ соседям в общем коридоре.",
@@ -1707,15 +1702,20 @@
               "sentence": "My cat tries to impose his sleep schedule on me at 3 AM.",
               "sentence_ru": "Мой кот пытается навязать мне свой режим сна в 3 часа ночи.",
               "word_form": "impose"
+            },
+            {
+              "sentence": "I didn't mean to impose myself on you at 3 AM, but my new sugar daddy kicked me out.",
+              "sentence_ru": "Я не хотел навязываться тебе в 3 часа ночи, но мой новый папик меня выгнал.",
+              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998751,
+          "due_tick": 998621,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-19T07:30:17.415514+00:00",
-          "pending_msg": 2515,
+          "last_sent_at": "2026-12-16T14:51:03.049725+00:00",
+          "pending_msg": 2457,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1729,7 +1729,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 2,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
