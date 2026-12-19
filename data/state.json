@@ -378,8 +378,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "Attention! The dead alcoholic's plasma screen is now my acquired property. Do not knock.",
-              "sentence_ru": "Внимание! Плазменный телевизор покойного алкаша теперь моя приобретенная собственность. Не стучите.",
+              "sentence": "I have acquired a new addiction to ignoring your late-night drunk texts forever.",
+              "sentence_ru": "Я приобрел новую зависимость — вечно игнорировать твои пьяные ночные смски.",
               "word_form": "acquired"
             },
             {
@@ -404,12 +404,12 @@
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998758,
+          "due_tick": 998762,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T11:00:07.406399+00:00",
-          "pending_msg": 2530,
+          "last_sent_at": "2026-12-19T13:16:37.523018+00:00",
+          "pending_msg": 2532,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -1028,8 +1028,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "My new life without your toxic drama seems to flourish just fine at 3 AM.",
-              "sentence_ru": "Моя новая жизнь без твоей токсичной драмы прекрасно процветает в 3 часа ночи.",
+              "sentence": "Drug dealers flourish in this entryway, so clean your syringes before leaving.",
+              "sentence_ru": "Наркоторговцы процветают в этом подъезде, так что убирайте свои шприцы перед выходом.",
               "word_form": "flourish"
             },
             {
@@ -1054,12 +1054,12 @@
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998758,
+          "due_tick": 998762,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-19T11:00:08.753597+00:00",
-          "pending_msg": 2531,
+          "last_sent_at": "2026-12-19T13:16:38.886017+00:00",
+          "pending_msg": 2533,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
