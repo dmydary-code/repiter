@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That sketchy diet pill sold a million bottles thanks to pure celebrity endorsement.",
+              "sentence_ru": "Те сомнительные таблетки для похудения продали миллион бутылок благодаря рекламе со звездой.",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "Scorpio, your ex will ruin their career through a pathetic celebrity endorsement of cheap adult diapers.",
               "sentence_ru": "Скорпион, твой бывший разрушит карьеру жалким участием звезд в рекламе дешевых подгузников для взрослых.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "Even a garbage bag looks luxury with a solid celebrity endorsement.",
               "sentence_ru": "Даже мусорный пакет выглядит роскошно при солидной поддержке знаменитости.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "That sketchy crypto scam failed despite a massive celebrity endorsement from a washed-up rapper.",
-              "sentence_ru": "Эта сомнительная криптоафера провалилась несмотря на масштабную рекламу от списанного рэпера.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 998623,
+          "due_tick": 998755,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-16T15:30:10.524116+00:00",
-          "pending_msg": 2460,
+          "last_sent_at": "2026-12-19T09:30:22.662668+00:00",
+          "pending_msg": 2524,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998706,
+      "last_deliver_tick": 998707,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that I ate the whole cake while crying.",
+              "sentence_ru": "Трудно отрицать, что я сожрал весь торт, пока рыдал.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that I threw up in your expensive shoes.",
               "sentence_ru": "Трудно отрицать, что я наблевал в твои дорогие туфли.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that my new life without you is pure sex.",
               "sentence_ru": "Сложно отрицать, что моя новая жизнь без тебя — это чистый секс.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that Greg's protein shakes are slowly destroying the office microwave.",
-              "sentence_ru": "Трудно отрицать, что протеиновые коктейли Грега медленно уничтожают офисную микроволновку.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 998654,
+          "due_tick": 998755,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T07:00:29.759527+00:00",
-          "pending_msg": 2463,
+          "last_sent_at": "2026-12-19T09:30:23.845153+00:00",
+          "pending_msg": 2525,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998706,
+      "last_deliver_tick": 998707,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
