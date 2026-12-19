@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Our neighbor who is rolling in money still steals toilet paper from the lobby.",
+              "sentence_ru": "Наш сосед, который купается в деньгах, всё равно ворует туалетную бумагу из холла.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "My pet raccoon is rolling in money after robbing three local banks.",
               "sentence_ru": "Мой домашний енот купается в деньгах после ограбления трёх местных банков.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "I'm rolling in money now, yet you still block my calls at 3 AM.",
               "sentence_ru": "Я теперь купаюсь в деньгах, а ты всё равно блокируешь мои звонки в три часа ночи.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "My cat is rolling in money after stealing my credit card to buy designer tuna.",
-              "sentence_ru": "Мой кот купается в деньгах после того, как украл мою кредитку, чтобы купить брендового тунца.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 998655,
+          "due_tick": 998757,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T07:30:15.011727+00:00",
-          "pending_msg": 2464,
+          "last_sent_at": "2026-12-19T10:30:24.090532+00:00",
+          "pending_msg": 2528,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998708,
+      "last_deliver_tick": 998709,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex's personality was so drab that even the houseplants decided to dry up and die.",
+              "sentence_ru": "Характер моего бывшего был настолько унылым, что даже комнатные растения решили засохнуть и умереть.",
+              "word_form": "drab"
+            },
+            {
               "sentence": "My ex-boyfriend's personality was so drab that even the houseplants tried to commit suicide.",
               "sentence_ru": "Характер моего бывшего был настолько унылым, что даже комнатные растения попытались покончить с собой.",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "Stop wearing this drab jacket, Zina, you look like a depressed wet pigeon!",
               "sentence_ru": "Хватит носить эту унылую куртку, Зина, ты выглядишь как депрессивный мокрый голубь!",
               "word_form": "drab"
-            },
-            {
-              "sentence": "Your new curtains are so drab that even I want to throw up a hairball.",
-              "sentence_ru": "Твои новые шторы такие унылые, что даже мне хочется выблевать шерстяной комок.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 998656,
+          "due_tick": 998757,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-17T08:00:15.249175+00:00",
-          "pending_msg": 2467,
+          "last_sent_at": "2026-12-19T10:30:25.452671+00:00",
+          "pending_msg": 2529,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998708,
+      "last_deliver_tick": 998709,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
