@@ -747,6 +747,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "He nodded profoundly while the cat explained how to launder money.",
+              "sentence_ru": "Он глубокомысленно кивал, пока кот объяснял, как отмывать деньги.",
+              "word_form": "profoundly"
+            },
+            {
               "sentence": "A stray goat has profoundly insulted the president on live television.",
               "sentence_ru": "Бродячая коза глубоко оскорбила президента в прямом эфире.",
               "word_form": "profoundly"
@@ -765,20 +770,15 @@
               "sentence": "I stared at my ex on Tinder and felt profoundly dead inside.",
               "sentence_ru": "Я пялился на бывшую в Тиндере и чувствовал себя глубоко мертвым внутри.",
               "word_form": "profoundly"
-            },
-            {
-              "sentence": "I was profoundly disgusted when my vibrator stopped working right in the middle.",
-              "sentence_ru": "Я был глубоко отвращен, когда мой вибратор перестал работать прямо посреди процесса.",
-              "word_form": "profoundly"
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 998609,
+          "due_tick": 998750,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-16T08:30:25.715056+00:00",
-          "pending_msg": 2452,
+          "last_sent_at": "2026-12-19T07:00:02.290667+00:00",
+          "pending_msg": 2512,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998672,
+      "last_deliver_tick": 998702,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,6 +1643,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Grandma had to ramp up her cookie production after the local raccoons formed a cartel.",
+              "sentence_ru": "Бабушке пришлось нарастить производство печенья после того, как местные еноты создали картель.",
+              "word_form": "ramp up"
+            },
+            {
               "sentence": "If you keep peeing in the elevator, we will ramp up camera surveillance and stream it live.",
               "sentence_ru": "Если вы продолжите ссать в лифте, мы усилим видеонаблюдение и запустим прямую трансляцию.",
               "word_form": "ramp up"
@@ -1661,20 +1666,15 @@
               "sentence": "Mutant raccoons ramp up caffeine production to overthrow the local mayor.",
               "sentence_ru": "Мутантские еноты наращивают производство кофеина, чтобы свергнуть местного мэра.",
               "word_form": "ramp up"
-            },
-            {
-              "sentence": "I had to ramp up my caffeine intake after reading these unhinged reviews.",
-              "sentence_ru": "Мне пришлось увеличить дозу кофеина после прочтения этих невменяемых отзывов.",
-              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 998610,
+          "due_tick": 998750,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-16T09:00:27.831012+00:00",
-          "pending_msg": 2455,
+          "last_sent_at": "2026-12-19T07:00:03.742357+00:00",
+          "pending_msg": 2513,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998672,
+      "last_deliver_tick": 998702,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-19",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
