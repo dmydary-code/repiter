@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex tried to discorage me from eating pizza in bed, so I dumped him.",
+              "sentence_ru": "Мой бывший пытался отговорить меня жрать пиццу в постели, так что я его бросила.",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "Please do not discorage our weird tenants from sacrificing pigeons in the elevator.",
               "sentence_ru": "Пожалуйста, не отговаривайте наших странных жильцов приносить в жертву голубей в лифте.",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "I know I said we're over, but please don't discorage my midnight texts with your new boring life.",
               "sentence_ru": "Я знаю, что мы расстались, но пожалуйста, не отбивай охогу отвечать на мои ночные смс своей новой скучной жизнью.",
               "word_form": "discorage"
-            },
-            {
-              "sentence": "My ex trying to slide into my DMs again will definitely discorage me from using dating apps forever.",
-              "sentence_ru": "Мой бывший, снова пытающийся залезть ко мне в личку, окончательно отобьет у меня желание пользоваться сайтами знакомств.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 998706,
+          "due_tick": 998820,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-18T09:00:14.024074+00:00",
-          "pending_msg": 2490,
+          "last_sent_at": "2026-12-20T18:00:18.862656+00:00",
+          "pending_msg": 2566,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998771,
+      "last_deliver_tick": 998772,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1233,6 +1233,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I still think about your weird toe fungus now and then.",
+              "sentence_ru": "Я всё еще вспоминаю твой странный грибок на ногце время от времени.",
+              "word_form": "now and then"
+            },
+            {
               "sentence": "I buy cheap vibrators here now and then, and they surprisingly survive my wild weekend parties.",
               "sentence_ru": "Я покупаю здесь дешевые вибраторы время от времени, и они удивительно выживают после моих диких выходных.",
               "word_form": "now and then"
@@ -1251,20 +1256,15 @@
               "sentence": "My pet raccoon steals my underwear now and then to build a nest in the toaster.",
               "sentence_ru": "Мой домашний енот время от времени ворует мое нижнее белье, чтобы построить гнездо в тостере.",
               "word_form": "now and then"
-            },
-            {
-              "sentence": "My sanity whispers to me now and then, just before I drown in this abyss.",
-              "sentence_ru": "Мой рассудок шепчет мне время от времени, прямо перед тем, как я утону в этой бездне.",
-              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 998707,
+          "due_tick": 998820,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-18T09:30:15.217020+00:00",
-          "pending_msg": 2493,
+          "last_sent_at": "2026-12-20T18:00:20.052256+00:00",
+          "pending_msg": 2567,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998771,
+      "last_deliver_tick": 998772,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
