@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Humble dictator finally agrees to steal only half of the national budget.",
+              "sentence_ru": "Скромный диктатор наконец соглашается украсть лишь половину государственного бюджета.",
+              "word_form": "Humble"
+            },
+            {
               "sentence": "Even in his gold-plated Ferrari, billionaire Chad claims he is totally humble.",
               "sentence_ru": "Даже в своём позолоченном Ferrari миллиардер Чед утверждает, что он безумно скромный.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Be humble, human, and maybe I won't throw up in your expensive shoes.",
               "sentence_ru": "Будь скромной, человек, и, может быть, я не стану блевать в твои дорогие туфли.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Even in his humble sweatpants, our HOA president still acts like a local dictator.",
-              "sentence_ru": "Даже в своих скромных трениках наш председатель ТСЖ всё равно ведет себя как местный диктатор.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 998658,
+          "due_tick": 998799,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T09:00:23.997195+00:00",
-          "pending_msg": 2470,
+          "last_sent_at": "2026-12-20T07:30:15.547504+00:00",
+          "pending_msg": 2536,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998750,
+      "last_deliver_tick": 998751,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me my ex is crying into a bucket of KFC right now.",
+              "sentence_ru": "Мне кажется, мой бывший прямо сейчас рыдает в ведро из KFC.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me someone is stealing cabbages from the 4th floor balcony again.",
               "sentence_ru": "Мне кажется, кто-то снова ворует капусту с балкона четвёртого этажа.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me my sanity left this room hours ago.",
               "sentence_ru": "Мне кажется, мой рассудок покинул эту комнату несколько часов назад.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me you are opening the wet food too slowly, human.",
-              "sentence_ru": "Мне кажется, ты слишком медленно открываешь влажный корм, кожаный.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998659,
+          "due_tick": 998799,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-17T09:50:59.665591+00:00",
-          "pending_msg": 2475,
+          "last_sent_at": "2026-12-20T07:30:17.953074+00:00",
+          "pending_msg": 2537,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998750,
+      "last_deliver_tick": 998751,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
