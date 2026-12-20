@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That cheeky raccoon stole my sandwich and winked at me.",
+              "sentence_ru": "Этот наглый енот украл мой бутерброд и подмигнул мне.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "That cheeky neighbor stole my Wi-Fi password and now streams 4K porn all night.",
               "sentence_ru": "Этот наглый сосед украл мой пароль от вайфая и теперь качает порнуху в 4K всю ночь.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "A cheeky raccoon stole the mayor's toupee and live-streamed the escape.",
               "sentence_ru": "Наглый енот украл парик мэра и запустил побег в прямой эфир.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "A cheeky pigeon stole the Pope’s hat and live-streamed the escape.",
-              "sentence_ru": "Наглый голубь украл папскую шляпу и вёл стрим побега.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 998659,
+          "due_tick": 998808,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T09:50:55.993244+00:00",
-          "pending_msg": 2474,
+          "last_sent_at": "2026-12-20T12:00:10.198482+00:00",
+          "pending_msg": 2552,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998759,
+      "last_deliver_tick": 998760,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1110,6 +1110,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow you will undergo a brutal plastic surgery because Saturn is sick of your ugly face.",
+              "sentence_ru": "Завтра ты подвергнешься жестокой пластической операции, потому что Сатурн устал от твоего уродливого лица.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "Tomorrow you will undergo a brutal exorcism after eating that sketchy street tacos.",
               "sentence_ru": "Завтра тебе предстоить перенести жесткий экзорцизм после съеденного сомнительного уличного тако.",
               "word_form": "undergo"
@@ -1128,20 +1133,15 @@
               "sentence": "Attention! All loud neighbors will undergo mandatory exorcism in the basement tonight.",
               "sentence_ru": "Внимание! Все шумные соседи сегодня ночью подвергнутся обязательному изгнанию демонов в подвале.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "I had to undergo emergency therapy after seeing your new boyfriend's face.",
-              "sentence_ru": "Мне пришлось пройти экстренную терапию после того, как я увидела лицо твоего нового парня.",
-              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 998660,
+          "due_tick": 998808,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-17T10:00:19.582640+00:00",
-          "pending_msg": 2477,
+          "last_sent_at": "2026-12-20T12:00:13.554207+00:00",
+          "pending_msg": 2553,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998759,
+      "last_deliver_tick": 998760,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
