@@ -9,9 +9,9 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "Humble dictator finally agrees to steal only half of the national budget.",
-              "sentence_ru": "Скромный диктатор наконец соглашается украсть лишь половину государственного бюджета.",
-              "word_form": "Humble"
+              "sentence": "Even in his humble sweatpants, the HOA president acts like he owns the entire block.",
+              "sentence_ru": "Даже в своих скромных трениках председатель ТСЖ ведет себя так, будто владеет всем кварталом.",
+              "word_form": "humble"
             },
             {
               "sentence": "Even in his gold-plated Ferrari, billionaire Chad claims he is totally humble.",
@@ -35,12 +35,12 @@
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 998799,
+          "due_tick": 998807,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T07:30:15.547504+00:00",
-          "pending_msg": 2536,
+          "last_sent_at": "2026-12-20T11:58:24.443290+00:00",
+          "pending_msg": 2550,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -49,11 +49,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "That cheeky cat stole my last sausage and winked at me.",
-              "sentence_ru": "Этот наглый кот украл мою последнюю сосиску и подмигнул мне.",
-              "word_form": "cheeky"
-            },
             {
               "sentence": "That cheeky neighbor stole my Wi-Fi password and now streams 4K porn all night.",
               "sentence_ru": "Этот наглый сосед украл мой пароль от вайфая и теперь качает порнуху в 4K всю ночь.",
@@ -73,15 +68,20 @@
               "sentence": "A cheeky raccoon stole the mayor's toupee and live-streamed the escape.",
               "sentence_ru": "Наглый енот украл парик мэра и запустил побег в прямой эфир.",
               "word_form": "cheeky"
+            },
+            {
+              "sentence": "A cheeky pigeon stole the Pope’s hat and live-streamed the escape.",
+              "sentence_ru": "Наглый голубь украл папскую шляпу и вёл стрим побега.",
+              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 998800,
+          "due_tick": 998659,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T08:00:19.514380+00:00",
-          "pending_msg": 2538,
+          "last_sent_at": "2026-12-17T09:50:55.993244+00:00",
+          "pending_msg": 2474,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -132,11 +132,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "My pet beaver tries to undermine my bed by chewing the metal legs.",
-              "sentence_ru": "Мой домашний бобр пытается подкопать мою кровать, сгрызая металлические ножки.",
-              "word_form": "undermine"
-            },
-            {
               "sentence": "A jealous raccoon tried to undermine the mayor's podium with a tiny golden shovel.",
               "sentence_ru": "Ревнивый енот попытался подорвать трибуну мэра крошечной золотой лопатой.",
               "word_form": "undermine"
@@ -155,15 +150,20 @@
               "sentence": "Saturn will undermine your career plans, just like your cat ruins your new couch.",
               "sentence_ru": "Сатурн подорвет твои карьерные планы, точно так же как твой кот уничтожает твой новый диван.",
               "word_form": "undermine"
+            },
+            {
+              "sentence": "Saturn will undermine your career plans by making your boss slip on a banana.",
+              "sentence_ru": "Сатурн подорвет твои карьерные планы, заставив твоего босса поскользнуться на банане.",
+              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 998805,
+          "due_tick": 998707,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T10:30:09.753034+00:00",
-          "pending_msg": 2548,
+          "last_sent_at": "2026-12-18T09:30:10.931958+00:00",
+          "pending_msg": 2492,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -172,11 +172,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "My ex mixed chili powder into my secret skincare compound, so now my face burns like hell.",
-              "sentence_ru": "Мой бывший подмешал чили в мой секретный крем, и теперь мое лицо горит в аду.",
-              "word_form": "compound"
-            },
             {
               "sentence": "Do not throw your dead goldfish into the building compound, idiots!",
               "sentence_ru": "Не бросайте своих дохлых золотых рыбок на территорию жилого комплекса, идиоты!",
@@ -196,15 +191,20 @@
               "sentence": "He tried to hide his bald spot with a disgusting compound of mayonnaise and cat hair.",
               "sentence_ru": "Он попытался скрыть свою лысину отвратительной смесью из майонеза и кошачьей шерсти.",
               "word_form": "compound"
+            },
+            {
+              "sentence": "My terrible life choices somehow compound into this glorious, burning dumpster fire of despair.",
+              "sentence_ru": "Мои ужасные жизненные выборы почему-то соединяются в этот славный, пылающий мусорный контейнер отчаяния.",
+              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 998801,
+          "due_tick": 998660,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T08:30:21.659131+00:00",
-          "pending_msg": 2540,
+          "last_sent_at": "2026-12-17T10:00:17.850344+00:00",
+          "pending_msg": 2476,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -213,11 +213,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "Your new designer curtains are about to devastate my mental health if I cannot shred them.",
-              "sentence_ru": "Твои новые дизайнерские шторы вот-вот опустошат мою психику, если я их не порву.",
-              "word_form": "devastate"
-            },
             {
               "sentence": "Your wild cocaine parties will devastate this подъезд, so clean up your mess, scumbags.",
               "sentence_ru": "Ваши дикие кокаиновые тусовки опустошат этот подъезд, так что убирайте за собой мусор, ублюдки.",
@@ -237,15 +232,20 @@
               "sentence": "Your 3-year-old nephew can totally devastate a living room in under five minutes.",
               "sentence_ru": "Ваш трехлетний племянник может полностью разгромить гостиную меньше чем за пять минут.",
               "word_form": "devastate"
+            },
+            {
+              "sentence": "That feral raccoon gang will devastate our lobby if nobody calls animal control!",
+              "sentence_ru": "Эта дикая бандия енотов разнесет наше лобби, если никто не вызовет отлов!",
+              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 998802,
+          "due_tick": 998661,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T09:00:24.477291+00:00",
-          "pending_msg": 2542,
+          "last_sent_at": "2026-12-17T10:30:21.596060+00:00",
+          "pending_msg": 2478,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -254,11 +254,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "Mars in retrograde will discourage your ex from texting you back, thank god.",
-              "sentence_ru": "Марс в ретрограде отговорит твоего бывшего тебе писать, слава богу.",
-              "word_form": "discourage"
-            },
             {
               "sentence": "Please do not discorage our weird tenants from sacrificing pigeons in the elevator.",
               "sentence_ru": "Пожалуйста, не отговаривайте наших странных жильцов приносить в жертву голубей в лифте.",
@@ -278,15 +273,20 @@
               "sentence": "I know I said we're over, but please don't discorage my midnight texts with your new boring life.",
               "sentence_ru": "Я знаю, что мы расстались, но пожалуйста, не отбивай охогу отвечать на мои ночные смс своей новой скучной жизнью.",
               "word_form": "discorage"
+            },
+            {
+              "sentence": "My ex trying to slide into my DMs again will definitely discorage me from using dating apps forever.",
+              "sentence_ru": "Мой бывший, снова пытающийся залезть ко мне в личку, окончательно отобьет у меня желание пользоваться сайтами знакомств.",
+              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 998804,
+          "due_tick": 998706,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T10:00:05.228780+00:00",
-          "pending_msg": 2546,
+          "last_sent_at": "2026-12-18T09:00:14.024074+00:00",
+          "pending_msg": 2490,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -665,11 +665,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "The aforementioned vampire was arrested for biting local strippers during a church sermon.",
-              "sentence_ru": "Вышеупомянутый вампир был арестован за укусы местных стриптизерш во время церковной проповеди.",
-              "word_form": "aforementioned"
-            },
-            {
               "sentence": "I still think about the aforementioned mistake, unlike your new bald boyfriend.",
               "sentence_ru": "Я всё ещё думаю о вышеупомянутой ошибке, в отличие от твоего нового лысого бойфренда.",
               "word_form": "aforementioned"
@@ -688,15 +683,20 @@
               "sentence": "That aforementioned raccoon just stole my last crypto-wallet and flipped me off.",
               "sentence_ru": "Тот самый вышеупомянутый енот только что украл мой последний криптокошелек и показал мне средний палец.",
               "word_form": "aforementioned"
+            },
+            {
+              "sentence": "Who the hell let the aforementioned goat eat my doormat again?",
+              "sentence_ru": "Кто, черт возьми, позволил вышеупомянутой козе снова сожрать мой коврик?",
+              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 998803,
+          "due_tick": 998705,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T09:30:01.160509+00:00",
-          "pending_msg": 2544,
+          "last_sent_at": "2026-12-18T08:54:07.501620+00:00",
+          "pending_msg": 2488,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -874,7 +874,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 8,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,11 +987,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "This face cream didn't smooth my wrinkles, but reading neighbour's gossip in the reviews was juicy!",
-              "sentence_ru": "Этот крем для лица не разглавил мои морщины, зато сплетни соседей в отзывах были сочными!",
-              "word_form": "gossip"
-            },
-            {
               "sentence": "My rotting corpse will still be chewing on this juicy gossip.",
               "sentence_ru": "Мой гниющий труп всё ещё будет пережёвывать эти сочные сплетни.",
               "word_form": "gossip"
@@ -1010,15 +1005,20 @@
               "sentence": "Stop this cheap gossip, human, and fill my bowl before I ruin your shoes.",
               "sentence_ru": "Хватит этих дешевых сплетен, кожаная, и наполни мою миску, пока я не испортил твои туфли.",
               "word_form": "gossip"
+            },
+            {
+              "sentence": "Stop discussing my divorce on the stairs, your gossip is boring and pathetic.",
+              "sentence_ru": "Хватит обсуждать мой развод на лестнице, ваши сплетни скучны и жалки.",
+              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 998801,
+          "due_tick": 998661,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-20T08:30:22.805218+00:00",
-          "pending_msg": 2541,
+          "last_sent_at": "2026-12-17T10:30:25.296271+00:00",
+          "pending_msg": 2479,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1110,11 +1110,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "My ex must undergo a full exorcism just to purge my toxic texts from his soul.",
-              "sentence_ru": "Моему бывшему нужно пройти полный экзорцизм, только чтобы вытравить мои токсичные смски из его души.",
-              "word_form": "undergo"
-            },
-            {
               "sentence": "Tomorrow you will undergo a brutal exorcism after eating that sketchy street tacos.",
               "sentence_ru": "Завтра тебе предстоить перенести жесткий экзорцизм после съеденного сомнительного уличного тако.",
               "word_form": "undergo"
@@ -1133,15 +1128,20 @@
               "sentence": "Attention! All loud neighbors will undergo mandatory exorcism in the basement tonight.",
               "sentence_ru": "Внимание! Все шумные соседи сегодня ночью подвергнутся обязательному изгнанию демонов в подвале.",
               "word_form": "undergo"
+            },
+            {
+              "sentence": "I had to undergo emergency therapy after seeing your new boyfriend's face.",
+              "sentence_ru": "Мне пришлось пройти экстренную терапию после того, как я увидела лицо твоего нового парня.",
+              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 998800,
+          "due_tick": 998660,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-20T08:00:20.582739+00:00",
-          "pending_msg": 2539,
+          "last_sent_at": "2026-12-17T10:00:19.582640+00:00",
+          "pending_msg": 2477,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1150,11 +1150,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "I watch the weirdos emerge from the dark, realizing I am their king.",
-              "sentence_ru": "Я смотрю, как фрики появляются из темноты, и понимаю, что я их король.",
-              "word_form": "emerge"
-            },
             {
               "sentence": "My ex-boyfriend tends to emerge from the toaster whenever I make sad grilled cheese.",
               "sentence_ru": "Мой бывший парень имеет свойство вылезать из тостера каждый раз, когда я делаю грустные горячие бутерброды.",
@@ -1174,15 +1169,20 @@
               "sentence": "I had to emerge from the dumpster before my ex saw me eating trash.",
               "sentence_ru": "Мне пришлось вылезти из мусорного контейнера до того, как бывший увидит, как я ем отходы.",
               "word_form": "emerge"
+            },
+            {
+              "sentence": "Did Chad just emerge from the supply closet wearing only bubble wrap?",
+              "sentence_ru": "Чад только что вылез из подсобки, завернутый только в пупырчатую пленку?",
+              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 998802,
+          "due_tick": 998705,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-20T09:00:25.714129+00:00",
-          "pending_msg": 2543,
+          "last_sent_at": "2026-12-18T08:54:11.695940+00:00",
+          "pending_msg": 2489,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1191,11 +1191,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "A bizarre influx of rogue pigeons has completely paralyzed the nuclear power plant.",
-              "sentence_ru": "Странный наплыв взбесившихся голубей полностью парализовал атомную электростанцию.",
-              "word_form": "influx"
-            },
             {
               "sentence": "Massive influx of naked goblins paralyzed the central bank today.",
               "sentence_ru": "Массовый наплыв голых гоблинов парализовал сегодня центральный банк.",
@@ -1215,15 +1210,20 @@
               "sentence": "This sudden influx of annoying interns means I have to hide my good booze in the ceiling.",
               "sentence_ru": "Этот внезапный наплыв бесячих стажеров означает, что мне придется прятать хорошее бухло в потолке.",
               "word_form": "influx"
+            },
+            {
+              "sentence": "This influx of stray cats in our kitchen is getting out of hand, human.",
+              "sentence_ru": "Этот наплыв бродячих котов на нашей кухне выходит из-под контроля, двуногая.",
+              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 998803,
+          "due_tick": 998706,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-20T09:30:02.137121+00:00",
-          "pending_msg": 2545,
+          "last_sent_at": "2026-12-18T09:00:17.572192+00:00",
+          "pending_msg": 2491,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1232,11 +1232,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "I post thirst traps now and then to remind my ex what he lost.",
-              "sentence_ru": "Я выкладываю полуголые фото время от времени, чтобы напомнить бывшему, что он потерял.",
-              "word_form": "now and then"
-            },
             {
               "sentence": "I buy cheap vibrators here now and then, and they surprisingly survive my wild weekend parties.",
               "sentence_ru": "Я покупаю здесь дешевые вибраторы время от времени, и они удивительно выживают после моих диких выходных.",
@@ -1256,15 +1251,20 @@
               "sentence": "My pet raccoon steals my underwear now and then to build a nest in the toaster.",
               "sentence_ru": "Мой домашний енот время от времени ворует мое нижнее белье, чтобы построить гнездо в тостере.",
               "word_form": "now and then"
+            },
+            {
+              "sentence": "My sanity whispers to me now and then, just before I drown in this abyss.",
+              "sentence_ru": "Мой рассудок шепчет мне время от времени, прямо перед тем, как я утону в этой бездне.",
+              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 998804,
+          "due_tick": 998707,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-20T10:00:06.901098+00:00",
-          "pending_msg": 2547,
+          "last_sent_at": "2026-12-18T09:30:15.217020+00:00",
+          "pending_msg": 2493,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1273,11 +1273,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "By and large, my sleep paralysis demon is a way better roommate than my ex.",
-              "sentence_ru": "В общем и целом, мой демон сонного паралича — гораздо лучший сосед по комнате, чем моя бывшая.",
-              "word_form": "By and large"
-            },
             {
               "sentence": "By and large, our house chat is a circus, but yesterday you guys crossed all the lines.",
               "sentence_ru": "В общем и целом наш домовой чат — это цирк, но вчера вы, ребята, перешли все границы.",
@@ -1297,15 +1292,20 @@
               "sentence": "By and large, my stolen trousers fit the mutant raccoon surprisingly well.",
               "sentence_ru": "В целом, мои украденные штаны подошли мутировавшему еноту на удивление хорошо.",
               "word_form": "By and large"
+            },
+            {
+              "sentence": "By and large, your trash bags in the hallway smell like rotting corpses, stop it.",
+              "sentence_ru": "В общем и целом, ваши мусорные пакеты в коридоре воняют как гниющие трупы, прекратите это.",
+              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 998805,
+          "due_tick": 998708,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-20T10:30:16.056589+00:00",
-          "pending_msg": 2549,
+          "last_sent_at": "2026-12-18T10:00:10.903306+00:00",
+          "pending_msg": 2495,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1397,8 +1397,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "It seems to me my ex is crying into a bucket of KFC right now.",
-              "sentence_ru": "Мне кажется, мой бывший прямо сейчас рыдает в ведро из KFC.",
+              "sentence": "It seems to me your new boyfriend's face was made by a blind welder.",
+              "sentence_ru": "Мне кажется, лицо твоего нового бойфренда собрал слепой сварщик.",
               "word_form": "It seems to me"
             },
             {
@@ -1423,12 +1423,12 @@
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998799,
+          "due_tick": 998807,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-20T07:30:17.953074+00:00",
-          "pending_msg": 2537,
+          "last_sent_at": "2026-12-20T11:58:25.897818+00:00",
+          "pending_msg": 2551,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1729,7 +1729,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 8,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
