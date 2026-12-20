@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex tried to devastate my bank account, but I blocked his card first.",
+              "sentence_ru": "Мой бывший пытался опустошить мой банковский счет, но я заблокировала его карту первой.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "Your wild cocaine parties will devastate this подъезд, so clean up your mess, scumbags.",
               "sentence_ru": "Ваши дикие кокаиновые тусовки опустошат этот подъезд, так что убирайте за собой мусор, ублюдки.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "Your 3-year-old nephew can totally devastate a living room in under five minutes.",
               "sentence_ru": "Ваш трехлетний племянник может полностью разгромить гостиную меньше чем за пять минут.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "That feral raccoon gang will devastate our lobby if nobody calls animal control!",
-              "sentence_ru": "Эта дикая бандия енотов разнесет наше лобби, если никто не вызовет отлов!",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 998661,
+          "due_tick": 998810,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T10:30:21.596060+00:00",
-          "pending_msg": 2478,
+          "last_sent_at": "2026-12-20T13:00:03.993338+00:00",
+          "pending_msg": 2556,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998761,
+      "last_deliver_tick": 998762,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "You should emerge from the kitchen before I eat your leather shoes, human.",
+              "sentence_ru": "Тебе стоит вылезти из кухни, пока я не сожрал твои кожаные туфли, кожаная.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "My ex-boyfriend tends to emerge from the toaster whenever I make sad grilled cheese.",
               "sentence_ru": "Мой бывший парень имеет свойство вылезать из тостера каждый раз, когда я делаю грустные горячие бутерброды.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "I had to emerge from the dumpster before my ex saw me eating trash.",
               "sentence_ru": "Мне пришлось вылезти из мусорного контейнера до того, как бывший увидит, как я ем отходы.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "Did Chad just emerge from the supply closet wearing only bubble wrap?",
-              "sentence_ru": "Чад только что вылез из подсобки, завернутый только в пупырчатую пленку?",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 998705,
+          "due_tick": 998810,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-18T08:54:11.695940+00:00",
-          "pending_msg": 2489,
+          "last_sent_at": "2026-12-20T13:00:06.246874+00:00",
+          "pending_msg": 2557,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998761,
+      "last_deliver_tick": 998762,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
