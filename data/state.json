@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex mixed chili powder into my secret skincare compound, so now my face burns like hell.",
+              "sentence_ru": "Мой бывший подмешал чили в мой секретный крем, и теперь мое лицо горит в аду.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "Do not throw your dead goldfish into the building compound, idiots!",
               "sentence_ru": "Не бросайте своих дохлых золотых рыбок на территорию жилого комплекса, идиоты!",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "He tried to hide his bald spot with a disgusting compound of mayonnaise and cat hair.",
               "sentence_ru": "Он попытался скрыть свою лысину отвратительной смесью из майонеза и кошачьей шерсти.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "My terrible life choices somehow compound into this glorious, burning dumpster fire of despair.",
-              "sentence_ru": "Мои ужасные жизненные выборы почему-то соединяются в этот славный, пылающий мусорный контейнер отчаяния.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 998660,
+          "due_tick": 998801,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T10:00:17.850344+00:00",
-          "pending_msg": 2476,
+          "last_sent_at": "2026-12-20T08:30:21.659131+00:00",
+          "pending_msg": 2540,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998752,
+      "last_deliver_tick": 998753,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This face cream didn't smooth my wrinkles, but reading neighbour's gossip in the reviews was juicy!",
+              "sentence_ru": "Этот крем для лица не разглавил мои морщины, зато сплетни соседей в отзывах были сочными!",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "My rotting corpse will still be chewing on this juicy gossip.",
               "sentence_ru": "Мой гниющий труп всё ещё будет пережёвывать эти сочные сплетни.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Stop this cheap gossip, human, and fill my bowl before I ruin your shoes.",
               "sentence_ru": "Хватит этих дешевых сплетен, кожаная, и наполни мою миску, пока я не испортил твои туфли.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "Stop discussing my divorce on the stairs, your gossip is boring and pathetic.",
-              "sentence_ru": "Хватит обсуждать мой развод на лестнице, ваши сплетни скучны и жалки.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 998661,
+          "due_tick": 998801,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-17T10:30:25.296271+00:00",
-          "pending_msg": 2479,
+          "last_sent_at": "2026-12-20T08:30:22.805218+00:00",
+          "pending_msg": 2541,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998752,
+      "last_deliver_tick": 998753,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
