@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex tried to undermine my confidence by telling me my cat hates me.",
+              "sentence_ru": "Мой бывший пытался подорвать мою уверенность в себе, сказав, что мой кот меня ненавидит.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "A jealous raccoon tried to undermine the mayor's podium with a tiny golden shovel.",
               "sentence_ru": "Ревнивый енот попытался подорвать трибуну мэра крошечной золотой лопатой.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "Saturn will undermine your career plans, just like your cat ruins your new couch.",
               "sentence_ru": "Сатурн подорвет твои карьерные планы, точно так же как твой кот уничтожает твой новый диван.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "Saturn will undermine your career plans by making your boss slip on a banana.",
-              "sentence_ru": "Сатурн подорвет твои карьерные планы, заставив твоего босса поскользнуться на банане.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 998707,
+          "due_tick": 998813,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-18T09:30:10.931958+00:00",
-          "pending_msg": 2492,
+          "last_sent_at": "2026-12-20T14:30:16.966214+00:00",
+          "pending_msg": 2562,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998764,
+      "last_deliver_tick": 998765,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, Scorpio, tomorrow you will accidentally ruin a wedding and still look fabulous.",
+              "sentence_ru": "В целом, Скорпион, завтра ты случайно испортишь свадьбу и все равно будешь выглядеть потрясающе.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, our house chat is a circus, but yesterday you guys crossed all the lines.",
               "sentence_ru": "В общем и целом наш домовой чат — это цирк, но вчера вы, ребята, перешли все границы.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, my stolen trousers fit the mutant raccoon surprisingly well.",
               "sentence_ru": "В целом, мои украденные штаны подошли мутировавшему еноту на удивление хорошо.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, your trash bags in the hallway smell like rotting corpses, stop it.",
-              "sentence_ru": "В общем и целом, ваши мусорные пакеты в коридоре воняют как гниющие трупы, прекратите это.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 998708,
+          "due_tick": 998813,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-18T10:00:10.903306+00:00",
-          "pending_msg": 2495,
+          "last_sent_at": "2026-12-20T14:30:18.722198+00:00",
+          "pending_msg": 2563,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998764,
+      "last_deliver_tick": 998765,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
