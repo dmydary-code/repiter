@@ -296,6 +296,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex tried to encorage my new therapist to prescribe stronger psychiatric meds.",
+              "sentence_ru": "Мой бывший пытался подбить моего нового психотерапевта выписать мне препаражки посильнее.",
+              "word_form": "encorage"
+            },
+            {
               "sentence": "We encourage you to flush your weird goldfish down the toilet in complete silence.",
               "sentence_ru": "Мы призываем вас смывать ваших странных золотых рыбок в унитаз в полной тишине.",
               "word_form": "encourage"
@@ -314,20 +319,15 @@
               "sentence": "I still encorage your terrible life choices because I miss the chaos.",
               "sentence_ru": "Я всё ещё одобряю твой ужасный жизненный выбор, потому что скучаю по хаосу.",
               "word_form": "encorage"
-            },
-            {
-              "sentence": "My inner demons encorage me to eat raw meat off the kitchen floor.",
-              "sentence_ru": "Мои внутренние демоны поощряют меня сожрать сырое мясо с кухонного пола.",
-              "word_form": "encorage"
             }
           ],
           "created_at": "2026-08-23T22:10:36.912540+00:00",
-          "due_tick": 998657,
+          "due_tick": 998798,
           "id": "c01e781570",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-17T08:30:17.308830+00:00",
-          "pending_msg": 2468,
+          "last_sent_at": "2026-12-20T07:00:02.995903+00:00",
+          "pending_msg": 2534,
           "reps": 0,
           "step": 0,
           "word": "encorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998725,
+      "last_deliver_tick": 998750,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My angry grandma decided to demolish the kitchen just because the soup was too salty.",
+              "sentence_ru": "Моя злая бабушка решила снести кухню просто потому, что суп был слишком соленым.",
+              "word_form": "to demolish"
+            },
+            {
               "sentence": "Mars in Taurus will make you demolish your ex's new sports car with a rusty shovel.",
               "sentence_ru": "Марс в Тельце заставит тебя снести новую спортивную тачку твоего бывшего ржавой лопатой.",
               "word_form": "demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "Attention, alcoholics! City hall will demolish apartment 42 because your parties cause tectonic shifts.",
               "sentence_ru": "Внимание, алкаши! Мэрия снесет квартиру 42, потому что ваши тусовки вызывают тектонические сдвиги.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "I watched the bulldozer demolish my ex-boyfriend's apartment while I ate popcorn.",
-              "sentence_ru": "Я смотрел, как бульдозер сносит квартиру моего бывшего, пока я ел попкорн.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 998658,
+          "due_tick": 998798,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-12-17T09:00:26.914067+00:00",
-          "pending_msg": 2471,
+          "last_sent_at": "2026-12-20T07:00:13.489443+00:00",
+          "pending_msg": 2535,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998725,
+      "last_deliver_tick": 998750,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-20",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
