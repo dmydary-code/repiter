@@ -117,12 +117,12 @@
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 998853,
+          "due_tick": 998753,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-21T10:30:25.205769+00:00",
-          "pending_msg": 2584,
+          "last_sent_at": "2026-12-19T08:30:01.562667+00:00",
+          "pending_msg": 2520,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -337,8 +337,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I tried to cook this horrible soup, and now my cat judges me silently.",
-              "sentence_ru": "Я попытался приготовить этот ужасный суп, и теперь мой кот осуждает меня молча.",
+              "sentence": "I tried to cook this horrible soup, but even my cat refused to try it.",
+              "sentence_ru": "Я попытался приготовить этот ужасный суп, но даже мой кот отказался его пробовать.",
               "word_form": "tried"
             },
             {
@@ -363,12 +363,12 @@
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 998846,
+          "due_tick": 998853,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T07:00:19.237293+00:00",
-          "pending_msg": 2570,
+          "last_sent_at": "2026-12-21T10:41:16.772080+00:00",
+          "pending_msg": 2586,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -419,11 +419,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I hear her obnoxious laugh whenever my soul desperately tries to bleed in peace.",
-              "sentence_ru": "Я слышу ее противный смех всякий раз, когда моя душа отчаянно пытается истекать кровью в тишине.",
-              "word_form": "whenever"
-            },
-            {
               "sentence": "Scorpio, your ex will text you whenever Mercury gets retrograde and drunk.",
               "sentence_ru": "Скорпион, твой бывший напишет тебе всякий раз, когда Меркурий станет ретроградным и пьяным.",
               "word_form": "whenever"
@@ -442,15 +437,20 @@
               "sentence": "Whenever my ex breathes, my eye starts twitching with pure, unadulterated rage.",
               "sentence_ru": "Всякий раз, когда моя бывшая дышит, у меня начинает дергаться глаз от чистой, незамутненной ярости.",
               "word_form": "Whenever"
+            },
+            {
+              "sentence": "Whenever my ex breathes, my soul shrivels into a bitter, vengeful raisin.",
+              "sentence_ru": "Всякий раз, когда моя бывшая дышит, моя душа сморщивается в горький, мстительный изюм.",
+              "word_form": "Whenever"
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 998848,
+          "due_tick": 998718,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T08:00:11.266709+00:00",
-          "pending_msg": 2574,
+          "last_sent_at": "2026-12-18T15:00:24.918007+00:00",
+          "pending_msg": 2506,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -459,11 +459,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "I set my heart on stealing the Mona Lisa, but ended up buying a stolen cat.",
-              "sentence_ru": "Я страстно желал украсть Мону Лизу, но в итоге купил краденого кота.",
-              "word_form": "set my heart on"
-            },
             {
               "sentence": "I set my heart on stealing your cat at 3 AM because he respects me more than you.",
               "sentence_ru": "Я твердо нацелился украсть твоего кота в 3 ночи, потому что он уважает меня больше, чем тебя.",
@@ -483,15 +478,20 @@
               "sentence": "I set my heart on stealing the Mona Lisa, but ended up buying a cheap postcard.",
               "sentence_ru": "Я страстно желал украсть Мону Лизу, но в итоге купил дешёвую открытку.",
               "word_form": "set my heart on"
+            },
+            {
+              "sentence": "He set his heart on stealing my last chicken nugget, so I had to pepper-spray his soul.",
+              "sentence_ru": "Он страстно возжелал украсть мой последний наггетс, так что мне пришлось залить его душу перцовым баллончиком.",
+              "word_form": "set his heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 998849,
+          "due_tick": 998719,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T08:30:11.596336+00:00",
-          "pending_msg": 2576,
+          "last_sent_at": "2026-12-18T15:30:21.924407+00:00",
+          "pending_msg": 2508,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -500,11 +500,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "I will not mince words while telling my boss he is a toxic psychopath.",
-              "sentence_ru": "Я не стану подбирать выражения, объясняя своему боссу, что он токсичный психопат.",
-              "word_form": "mince words"
-            },
             {
               "sentence": "Boss doesn't mince words when he fires interns over Slack.",
               "sentence_ru": "Босс не церемонится в выражениях, когда увольняет стажеров через Slack.",
@@ -524,15 +519,20 @@
               "sentence": "Aries, stop to mince words when telling your boss where to shove his KPIs.",
               "sentence_ru": "Овны, прекратите церемониться в выражениях, когда указываете боссу, куда засунуть его KPI.",
               "word_form": "mince words"
+            },
+            {
+              "sentence": "I won't mince words: this dildo vibrated so weakly my cat fell asleep on it.",
+              "sentence_ru": "Я не буду подбирать выражения: этот фаллоимитатор вибрировал так слабо, что мой кот на нем уснул.",
+              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998852,
+          "due_tick": 998752,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T10:00:20.513655+00:00",
-          "pending_msg": 2582,
+          "last_sent_at": "2026-12-19T08:00:19.099705+00:00",
+          "pending_msg": 2518,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -706,11 +706,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I'm textin' at 3 AM just to perpetuate our toxic cycle because I miss the drama.",
-              "sentence_ru": "Я пишу в 3 часа ночи только чтобы увековечить наш токсичный цикл, потому что скучаю по драме.",
-              "word_form": "perpetuate"
-            },
-            {
               "sentence": "Posting selfies to perpetuate the delusion that I have my life together.",
               "sentence_ru": "Выкладываю селфи, чтобы увековечить иллюзию того, что моя жизнь под контролем.",
               "word_form": "perpetuate"
@@ -729,15 +724,20 @@
               "sentence": "Please do not feed the stray baboons, it only helps perpetuate their chaotic cult.",
               "sentence_ru": "Пожалуйста, не кормите бродячих бабуинов, это лишь помогает увековечить их хаотичный культ.",
               "word_form": "perpetuate"
+            },
+            {
+              "sentence": "I had to perpetuate my drunken mistake by texting you at 3 AM again.",
+              "sentence_ru": "Я был обязан увековечить свою пьяную ошибку, написав тебе в три часа ночи снова.",
+              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 998850,
+          "due_tick": 998720,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T09:00:07.375269+00:00",
-          "pending_msg": 2578,
+          "last_sent_at": "2026-12-18T16:00:12.585207+00:00",
+          "pending_msg": 2510,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -746,11 +746,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "I stared into the empty fridge, profoundly regretting my life choices.",
-              "sentence_ru": "Я пялился в пустой холодильник, глубоко сожалея о своих жизненных выборах.",
-              "word_form": "profoundly"
-            },
             {
               "sentence": "I stared profoundly into the fridge at 3 AM, realizing my life choices are trash.",
               "sentence_ru": "Я глубоко всмотрелся в холодильник в 3 часа ночи, осознавая, что мои жизненные выборы — мусор.",
@@ -770,15 +765,20 @@
               "sentence": "A stray goat has profoundly insulted the president on live television.",
               "sentence_ru": "Бродячая коза глубоко оскорбила президента в прямом эфире.",
               "word_form": "profoundly"
+            },
+            {
+              "sentence": "I stared at my ex on Tinder and felt profoundly dead inside.",
+              "sentence_ru": "Я пялился на бывшую в Тиндере и чувствовал себя глубоко мертвым внутри.",
+              "word_form": "profoundly"
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 998851,
+          "due_tick": 998751,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T09:30:04.359153+00:00",
-          "pending_msg": 2580,
+          "last_sent_at": "2026-12-19T07:36:06.246396+00:00",
+          "pending_msg": 2516,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -829,11 +829,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "Why are you looking at my new rich boyfriend so plaintively while eating trash?",
-              "sentence_ru": "Чего ты так жалобно смотришь на моего нового богатого парня, пока ешь мусор?",
-              "word_form": "plaintively"
-            },
-            {
               "sentence": "Staring plaintively at my empty wine glass, praying for a sugar daddy to appear.",
               "sentence_ru": "Жалобно уставившись на мой пустой бокал вина, молясь о появлении папика.",
               "word_form": "plaintively"
@@ -852,15 +847,20 @@
               "sentence": "Neighbor from 42 flat barked plaintively in our chat because my bass shook his precious tea.",
               "sentence_ru": "Сосед из 42 квартиры жалобно завыл в нашем чате из-за того, что мой бас тряс его драгоценный чай.",
               "word_form": "plaintively"
+            },
+            {
+              "sentence": "Your ex will text you plaintively at 3 AM asking for their stolen dignity back.",
+              "sentence_ru": "Твой бывший напишет тебе жалобно в 3 часа ночи с просьбой вернуть украденное достоинство.",
+              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998847,
+          "due_tick": 998717,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T07:30:20.788751+00:00",
-          "pending_msg": 2572,
+          "last_sent_at": "2026-12-18T14:34:26.209207+00:00",
+          "pending_msg": 2504,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -874,7 +874,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 8,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,11 +946,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "My racist toaster keeps escaping into the dark backstreets to buy artisanal rat meat.",
-              "sentence_ru": "Мой расистский тостер постоянно сбегает в темные переулки, чтобы купить крафтовое крысиное мясо.",
-              "word_form": "backstreets"
-            },
-            {
               "sentence": "Lost cats and suspicious addicts only gather in these dark backstreets after midnight.",
               "sentence_ru": "Потерянные коты и подозрительные наркоманы собираются в этих темных переулках только после полуночи.",
               "word_form": "backstreets"
@@ -969,15 +964,20 @@
               "sentence": "Cats of the backstreets demand respect and tribute in fish bones or prepare to bleed.",
               "sentence_ru": "Коты трущоб требуют уважения и дань рыбными костями или готовьтесь истечь кровью.",
               "word_form": "backstreets"
+            },
+            {
+              "sentence": "Escaping my ex in the backstreets because paying child support is for cowards.",
+              "sentence_ru": "Убегаю от бывшей по трущобам, потому что платить алименты — для трусов.",
+              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998853,
+          "due_tick": 998754,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-21T10:30:26.602707+00:00",
-          "pending_msg": 2585,
+          "last_sent_at": "2026-12-19T09:00:15.256664+00:00",
+          "pending_msg": 2523,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1356,11 +1356,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I hold the view that your new boyfriend looks like a depressed thumb.",
-              "sentence_ru": "Я придерживаюсь мнения, что твой новый парень похож на депрессивный большой палец.",
-              "word_form": "I hold the view that"
-            },
-            {
               "sentence": "I hold the view that this cursed vibrating blender is possessed by Satan himself.",
               "sentence_ru": "Я придерживаюсь мнения, что этот проклятый вибрирующий блендер одержим самим Сатаной.",
               "word_form": "I hold the view that"
@@ -1379,15 +1374,20 @@
               "sentence": "I hold the view that whoever keeps stealing doormats will burn in apartment hell.",
               "sentence_ru": "Я придерживаюсь мнения, что тот, кто продолжает воровать коврики, сгорит в адском подъезде.",
               "word_form": "I hold the view that"
+            },
+            {
+              "sentence": "I hold the view that eating pizza in bed is a basic human right.",
+              "sentence_ru": "Я придерживаюсь мнения, что есть пиццу в постели — это базовое право человека.",
+              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 998852,
+          "due_tick": 998753,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-21T10:00:21.727580+00:00",
-          "pending_msg": 2583,
+          "last_sent_at": "2026-12-19T08:30:02.980359+00:00",
+          "pending_msg": 2521,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1438,8 +1438,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I'm inclined to think that our talking cat is plotting a bloody coup.",
-              "sentence_ru": "Я склонен думать, что наш говорящий кот замышляет кровавый переворот.",
+              "sentence": "I'm inclined to think that your ex will regret dumping you while drowning in debt.",
+              "sentence_ru": "Я склонен думать, что твой бывший пожалеет о том, что бросил тебя, захлебываясь в долгах.",
               "word_form": "I'm inclined to think that"
             },
             {
@@ -1464,12 +1464,12 @@
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 998846,
+          "due_tick": 998853,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-21T07:00:20.715392+00:00",
-          "pending_msg": 2571,
+          "last_sent_at": "2026-12-21T10:41:18.018650+00:00",
+          "pending_msg": 2587,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1478,11 +1478,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "He had to adjust his cat's VR headset so the demon rabbit looked smaller.",
-              "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы кролик-демон казался меньше.",
-              "word_form": "adjust"
-            },
             {
               "sentence": "He had to adjust his cat's VR headset so the demon rabbit looked smaller.",
               "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы кролик-демон казался меньше.",
@@ -1502,15 +1497,20 @@
               "sentence": "I had to adjust my tinfoil hat so the CIA couldn't read my grocery list.",
               "sentence_ru": "Мне пришлось поправить шапочку из фольги, чтобы ЦРУ не могло прочитать мой список продуктов.",
               "word_form": "adjust"
+            },
+            {
+              "sentence": "Had to adjust the straps so my cat stopped screaming during our walks.",
+              "sentence_ru": "Пришлось отрегулировать ремешки, чтобы мой кот перестал орать во время прогулок.",
+              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 998848,
+          "due_tick": 998719,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-21T08:00:13.150853+00:00",
-          "pending_msg": 2575,
+          "last_sent_at": "2026-12-18T15:30:23.231519+00:00",
+          "pending_msg": 2509,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1519,11 +1519,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "My pet raccoon ate my passport, my wig, and altogether ruined my escape plan.",
-              "sentence_ru": "Мой домашний енот сожрал мой паспорт, парик и вообще окончательно испортил мой план побега.",
-              "word_form": "altogether"
-            },
             {
               "sentence": "Your terrible life choices are altogether hilarious, human.",
               "sentence_ru": "Твои ужасные жизненные выборы в целом уморительны, кожаный.",
@@ -1543,15 +1538,20 @@
               "sentence": "My sanity didn't fade away gradually; it collapsed altogether the moment she spoke.",
               "sentence_ru": "Мой рассудок не угасал постепенно; он рухнул полностью в тот момент, когда она заговорила.",
               "word_form": "altogether"
+            },
+            {
+              "sentence": "Tomorrow your ex and their new partner will altogether vanish into a parallel dimension.",
+              "sentence_ru": "Завтра твой бывший и их новый партнер совсем испарятся в параллельное измерение.",
+              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 998847,
+          "due_tick": 998718,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-21T07:30:22.267513+00:00",
-          "pending_msg": 2573,
+          "last_sent_at": "2026-12-18T15:00:31.768732+00:00",
+          "pending_msg": 2507,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1602,11 +1602,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "My elevator door decided to seize up right when I was carrying twenty bags of beer.",
-              "sentence_ru": "Моя дверь лифта решила заклинить как раз тогда, когда я тащил двадцать пакетов пива.",
-              "word_form": "to seize up"
-            },
-            {
               "sentence": "My brain tends to seize up completely whenever I see your midnight texts.",
               "sentence_ru": "Мой мозг обычно полностью заклинивает всякий раз, когда я вижу твои полуночные смски.",
               "word_form": "seize up"
@@ -1625,15 +1620,20 @@
               "sentence": "If you don't feed me right now, my brain will seize up and I'll die.",
               "sentence_ru": "Если ты не покормишь меня прямо сейчас, мой мозг заклинит и я умру.",
               "word_form": "seize up"
+            },
+            {
+              "sentence": "My ex tried to talk to me and my brain instantly decided to seize up.",
+              "sentence_ru": "Мой бывший попытался заговорить со мной, и мой мозг мгновенно решил заклинить.",
+              "word_form": "seize up"
             }
           ],
           "created_at": "2026-08-29T12:05:26.408952+00:00",
-          "due_tick": 998849,
+          "due_tick": 998720,
           "id": "b7d191b063",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-21T08:30:14.159797+00:00",
-          "pending_msg": 2577,
+          "last_sent_at": "2026-12-18T16:00:13.851819+00:00",
+          "pending_msg": 2511,
           "reps": 0,
           "step": 0,
           "word": "to seize up",
@@ -1642,11 +1642,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "Aries, ramp up your chaos levels tomorrow or the universe will think you are boring.",
-              "sentence_ru": "Овны, завтра наращивайте уровень хаоса, иначе вселенная решит, что вы зануда.",
-              "word_form": "ramp up"
-            },
             {
               "sentence": "Bro had to ramp up his caffeine intake just to survive Monday morning.",
               "sentence_ru": "Чел был вынужден нарастить дозу кофеина, просто чтобы выжить в понедельник утром.",
@@ -1666,15 +1661,20 @@
               "sentence": "I had to ramp up my ex's therapy payments after she threatened to leak my search history.",
               "sentence_ru": "Мне пришлось увеличить выплаты на терапию бывшей после того, как она пригрозила слить мою историю поиска.",
               "word_form": "ramp up"
+            },
+            {
+              "sentence": "Mutant raccoons ramp up caffeine production to overthrow the local mayor.",
+              "sentence_ru": "Мутантские еноты наращивают производство кофеина, чтобы свергнуть местного мэра.",
+              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 998850,
+          "due_tick": 998751,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-21T09:00:11.862770+00:00",
-          "pending_msg": 2579,
+          "last_sent_at": "2026-12-19T07:36:07.567406+00:00",
+          "pending_msg": 2517,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1683,11 +1683,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "Aliens impose a mandatory daily polka dance tax on all bewildered citizens.",
-              "sentence_ru": "Инопланетяне навязывают обязательный ежедневный налог на танец полька всем ошеломленным гражданам.",
-              "word_form": "impose"
-            },
             {
               "sentence": "This weird seller tried to impose his cursed collection of creepy dolls on me.",
               "sentence_ru": "Этот странный продавец попытался навязать мне свою проклятую коллекцию жутких кукол.",
@@ -1707,15 +1702,20 @@
               "sentence": "This weird psychic tried to impose his cursed crystals on me during the delivery!",
               "sentence_ru": "Этот странный экстрасенс попытался навязать мне свои проклятые кристаллы прямо во время доставки!",
               "word_form": "impose"
+            },
+            {
+              "sentence": "My cat tries to impose his sleep schedule on me at 3 AM.",
+              "sentence_ru": "Мой кот пытается навязать мне свой режим сна в 3 часа ночи.",
+              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998851,
+          "due_tick": 998752,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-21T09:30:05.867454+00:00",
-          "pending_msg": 2581,
+          "last_sent_at": "2026-12-19T08:00:20.254593+00:00",
+          "pending_msg": 2519,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1729,7 +1729,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 8,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
