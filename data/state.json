@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Management will not mince words when evicting you for unpaid rent, unlike your weak excuses.",
+              "sentence_ru": "Администрация не будет церемониться в выражениях, выселяя вас за неуплату, в отличие от ваших жалких отговорок.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "Boss doesn't mince words when he fires interns over Slack.",
               "sentence_ru": "Босс не церемонится в выражениях, когда увольняет стажеров через Slack.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "Aries, stop to mince words when telling your boss where to shove his KPIs.",
               "sentence_ru": "Овны, прекратите церемониться в выражениях, когда указываете боссу, куда засунуть его KPI.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "I won't mince words: this dildo vibrated so weakly my cat fell asleep on it.",
-              "sentence_ru": "Я не буду подбирать выражения: этот фаллоимитатор вибрировал так слабо, что мой кот на нем уснул.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998752,
+          "due_tick": 998859,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T08:00:19.099705+00:00",
-          "pending_msg": 2518,
+          "last_sent_at": "2026-12-21T13:30:15.666136+00:00",
+          "pending_msg": 2598,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998810,
+      "last_deliver_tick": 998811,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1356,6 +1356,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that whoever plays techno at 3 AM deserves to step on Lego forever.",
+              "sentence_ru": "Я придерживаюсь мнения, что тот, кто включает техно в 3 часа ночи, заслуживает вечно наступать на Лего.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that this cursed vibrating blender is possessed by Satan himself.",
               "sentence_ru": "Я придерживаюсь мнения, что этот проклятый вибрирующий блендер одержим самим Сатаной.",
               "word_form": "I hold the view that"
@@ -1374,20 +1379,15 @@
               "sentence": "I hold the view that whoever keeps stealing doormats will burn in apartment hell.",
               "sentence_ru": "Я придерживаюсь мнения, что тот, кто продолжает воровать коврики, сгорит в адском подъезде.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that eating pizza in bed is a basic human right.",
-              "sentence_ru": "Я придерживаюсь мнения, что есть пиццу в постели — это базовое право человека.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 998753,
+          "due_tick": 998859,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-19T08:30:02.980359+00:00",
-          "pending_msg": 2521,
+          "last_sent_at": "2026-12-21T13:30:17.304544+00:00",
+          "pending_msg": 2599,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998810,
+      "last_deliver_tick": 998811,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
