@@ -117,12 +117,12 @@
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 998753,
+          "due_tick": 998853,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-19T08:30:01.562667+00:00",
-          "pending_msg": 2520,
+          "last_sent_at": "2026-12-21T10:30:25.205769+00:00",
+          "pending_msg": 2584,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998804,
+      "last_deliver_tick": 998805,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My racist toaster keeps escaping into the dark backstreets to buy artisanal rat meat.",
+              "sentence_ru": "Мой расистский тостер постоянно сбегает в темные переулки, чтобы купить крафтовое крысиное мясо.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "Lost cats and suspicious addicts only gather in these dark backstreets after midnight.",
               "sentence_ru": "Потерянные коты и подозрительные наркоманы собираются в этих темных переулках только после полуночи.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "Cats of the backstreets demand respect and tribute in fish bones or prepare to bleed.",
               "sentence_ru": "Коты трущоб требуют уважения и дань рыбными костями или готовьтесь истечь кровью.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "Escaping my ex in the backstreets because paying child support is for cowards.",
-              "sentence_ru": "Убегаю от бывшей по трущобам, потому что платить алименты — для трусов.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998754,
+          "due_tick": 998853,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-19T09:00:15.256664+00:00",
-          "pending_msg": 2523,
+          "last_sent_at": "2026-12-21T10:30:26.602707+00:00",
+          "pending_msg": 2585,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998804,
+      "last_deliver_tick": 998805,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
