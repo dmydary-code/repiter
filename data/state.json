@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I tried to cook this horrible soup, and now my cat judges me silently.",
+              "sentence_ru": "Я попытался приготовить этот ужасный суп, и теперь мой кот осуждает меня молча.",
+              "word_form": "tried"
+            },
+            {
               "sentence": "I still try to wash away your toxic memory with cheap gin, but my soul just smells like a cheap bar.",
               "sentence_ru": "Я всё ещё пытаюсь смыть твою токсичную память дешёвым джином, но моя душа просто воняет дешёвым кабаком.",
               "word_form": "try"
@@ -355,20 +360,15 @@
               "sentence": "Just try to steal my stapler again and I will staple your eyelids to your desk.",
               "sentence_ru": "Только попробуй снова украсть мой степлер, и я пристеплерую твои веки к твоему столу.",
               "word_form": "try"
-            },
-            {
-              "sentence": "Try to look less pathetic while crying over your ex's old hoodie.",
-              "sentence_ru": "Постарайся выглядеть менее жалко, рыдая над старым худи твоего бывшего.",
-              "word_form": "Try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 998708,
+          "due_tick": 998846,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-18T10:00:06.903256+00:00",
-          "pending_msg": 2494,
+          "last_sent_at": "2026-12-21T07:00:19.237293+00:00",
+          "pending_msg": 2570,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998773,
+      "last_deliver_tick": 998798,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1438,6 +1438,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I'm inclined to think that our talking cat is plotting a bloody coup.",
+              "sentence_ru": "Я склонен думать, что наш говорящий кот замышляет кровавый переворот.",
+              "word_form": "I'm inclined to think that"
+            },
+            {
               "sentence": "I'm inclined to think that your new boyfriend is just a potato in a wig.",
               "sentence_ru": "Я склонен думать, что твой новый парень — это просто картофелина в парике.",
               "word_form": "I'm inclined to think that"
@@ -1456,20 +1461,15 @@
               "sentence": "I'm inclined to think that tomorrow your ex will text you from a dumpster.",
               "sentence_ru": "Я склоняюсь к тому, что завтра твой бывший напишет тебе из мусорного бака.",
               "word_form": "I'm inclined to think that"
-            },
-            {
-              "sentence": "I'm inclined to think that the giant cyber-pigeon ate the mayor.",
-              "sentence_ru": "Я склоняюсь к тому, что гигантский кибер-голубь сожрал мэра.",
-              "word_form": "I'm inclined to think that"
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 998717,
+          "due_tick": 998846,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-18T14:34:27.644597+00:00",
-          "pending_msg": 2505,
+          "last_sent_at": "2026-12-21T07:00:20.715392+00:00",
+          "pending_msg": 2571,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998773,
+      "last_deliver_tick": 998798,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
