@@ -419,6 +419,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hear her obnoxious laugh whenever my soul desperately tries to bleed in peace.",
+              "sentence_ru": "Я слышу ее противный смех всякий раз, когда моя душа отчаянно пытается истекать кровью в тишине.",
+              "word_form": "whenever"
+            },
+            {
               "sentence": "Scorpio, your ex will text you whenever Mercury gets retrograde and drunk.",
               "sentence_ru": "Скорпион, твой бывший напишет тебе всякий раз, когда Меркурий станет ретроградным и пьяным.",
               "word_form": "whenever"
@@ -437,20 +442,15 @@
               "sentence": "Whenever my ex breathes, my eye starts twitching with pure, unadulterated rage.",
               "sentence_ru": "Всякий раз, когда моя бывшая дышит, у меня начинает дергаться глаз от чистой, незамутненной ярости.",
               "word_form": "Whenever"
-            },
-            {
-              "sentence": "Whenever my ex breathes, my soul shrivels into a bitter, vengeful raisin.",
-              "sentence_ru": "Всякий раз, когда моя бывшая дышит, моя душа сморщивается в горький, мстительный изюм.",
-              "word_form": "Whenever"
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 998718,
+          "due_tick": 998848,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-18T15:00:24.918007+00:00",
-          "pending_msg": 2506,
+          "last_sent_at": "2026-12-21T08:00:11.266709+00:00",
+          "pending_msg": 2574,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998799,
+      "last_deliver_tick": 998800,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1484,6 +1484,11 @@
               "word_form": "adjust"
             },
             {
+              "sentence": "He had to adjust his cat's VR headset so the demon rabbit looked smaller.",
+              "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы кролик-демон казался меньше.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "Human, adjust my heating bowl or I will puke into your favorite shoes.",
               "sentence_ru": "Человек, настрой мою греющую миску, или я натошню в твои любимые туфли.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "I had to adjust my tinfoil hat so the CIA couldn't read my grocery list.",
               "sentence_ru": "Мне пришлось поправить шапочку из фольги, чтобы ЦРУ не могло прочитать мой список продуктов.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "Had to adjust the straps so my cat stopped screaming during our walks.",
-              "sentence_ru": "Пришлось отрегулировать ремешки, чтобы мой кот перестал орать во время прогулок.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 998719,
+          "due_tick": 998848,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-18T15:30:23.231519+00:00",
-          "pending_msg": 2509,
+          "last_sent_at": "2026-12-21T08:00:13.150853+00:00",
+          "pending_msg": 2575,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998799,
+      "last_deliver_tick": 998800,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
