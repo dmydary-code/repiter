@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "The raccoon barked plaintively at the microwave because the hot pocket was still frozen solid.",
+              "sentence_ru": "Енот жалобно орал на микроволновку, потому что горячий бутерброд всё ещё был ледяным.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "Staring plaintively at my empty wine glass, praying for a sugar daddy to appear.",
               "sentence_ru": "Жалобно уставившись на мой пустой бокал вина, молясь о появлении папика.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "Neighbor from 42 flat barked plaintively in our chat because my bass shook his precious tea.",
               "sentence_ru": "Сосед из 42 квартиры жалобно завыл в нашем чате из-за того, что мой бас тряс его драгоценный чай.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Your ex will text you plaintively at 3 AM asking for their stolen dignity back.",
-              "sentence_ru": "Твой бывший напишет тебе жалобно в 3 часа ночи с просьбой вернуть украденное достоинство.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998717,
+          "due_tick": 998854,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-18T14:34:26.209207+00:00",
-          "pending_msg": 2504,
+          "last_sent_at": "2026-12-21T11:00:28.887466+00:00",
+          "pending_msg": 2588,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998805,
+      "last_deliver_tick": 998806,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your terrible loud music has altogether destroyed my Sunday morning peace, idiots!",
+              "sentence_ru": "Ваша ужасная громкая музыка полностью уничтожила мой покой воскресным утром, идиоты!",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "Your terrible life choices are altogether hilarious, human.",
               "sentence_ru": "Твои ужасные жизненные выборы в целом уморительны, кожаный.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "My sanity didn't fade away gradually; it collapsed altogether the moment she spoke.",
               "sentence_ru": "Мой рассудок не угасал постепенно; он рухнул полностью в тот момент, когда она заговорила.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "Tomorrow your ex and their new partner will altogether vanish into a parallel dimension.",
-              "sentence_ru": "Завтра твой бывший и их новый партнер совсем испарятся в параллельное измерение.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 998718,
+          "due_tick": 998854,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-18T15:00:31.768732+00:00",
-          "pending_msg": 2507,
+          "last_sent_at": "2026-12-21T11:00:30.733403+00:00",
+          "pending_msg": 2589,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998805,
+      "last_deliver_tick": 998806,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
