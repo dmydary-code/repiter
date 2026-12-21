@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop throwing trash in the elevator, you only perpetuate this stinky nightmare!",
+              "sentence_ru": "Хватит кидать мусор в лифте, вы только увековечиваете этот вонючий кошмар!",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Posting selfies to perpetuate the delusion that I have my life together.",
               "sentence_ru": "Выкладываю селфи, чтобы увековечить иллюзию того, что моя жизнь под контролем.",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "Please do not feed the stray baboons, it only helps perpetuate their chaotic cult.",
               "sentence_ru": "Пожалуйста, не кормите бродячих бабуинов, это лишь помогает увековечить их хаотичный культ.",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "I had to perpetuate my drunken mistake by texting you at 3 AM again.",
-              "sentence_ru": "Я был обязан увековечить свою пьяную ошибку, написав тебе в три часа ночи снова.",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 998720,
+          "due_tick": 998857,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-18T16:00:12.585207+00:00",
-          "pending_msg": 2510,
+          "last_sent_at": "2026-12-21T12:30:13.786307+00:00",
+          "pending_msg": 2594,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998808,
+      "last_deliver_tick": 998809,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,6 +1643,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "We need to ramp up the caffeine intake before HR fires us all.",
+              "sentence_ru": "Нам нужно нарастить потребление кофеина, пока HR нас всех не уволил.",
+              "word_form": "ramp up"
+            },
+            {
               "sentence": "Bro had to ramp up his caffeine intake just to survive Monday morning.",
               "sentence_ru": "Чел был вынужден нарастить дозу кофеина, просто чтобы выжить в понедельник утром.",
               "word_form": "ramp up"
@@ -1661,20 +1666,15 @@
               "sentence": "I had to ramp up my ex's therapy payments after she threatened to leak my search history.",
               "sentence_ru": "Мне пришлось увеличить выплаты на терапию бывшей после того, как она пригрозила слить мою историю поиска.",
               "word_form": "ramp up"
-            },
-            {
-              "sentence": "Mutant raccoons ramp up caffeine production to overthrow the local mayor.",
-              "sentence_ru": "Мутантские еноты наращивают производство кофеина, чтобы свергнуть местного мэра.",
-              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 998751,
+          "due_tick": 998857,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-19T07:36:07.567406+00:00",
-          "pending_msg": 2517,
+          "last_sent_at": "2026-12-21T12:30:17.094618+00:00",
+          "pending_msg": 2595,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998808,
+      "last_deliver_tick": 998809,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
