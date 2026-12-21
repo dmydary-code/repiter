@@ -747,6 +747,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "He was profoundly offended when the stray cat stole his toupee and ran away.",
+              "sentence_ru": "Он был глубоко оскорблен, когда бродячий кот украл его парик и убежал.",
+              "word_form": "profoundly"
+            },
+            {
               "sentence": "I stared profoundly into the fridge at 3 AM, realizing my life choices are trash.",
               "sentence_ru": "Я глубоко всмотрелся в холодильник в 3 часа ночи, осознавая, что мои жизненные выборы — мусор.",
               "word_form": "profoundly"
@@ -765,20 +770,15 @@
               "sentence": "A stray goat has profoundly insulted the president on live television.",
               "sentence_ru": "Бродячая коза глубоко оскорбила президента в прямом эфире.",
               "word_form": "profoundly"
-            },
-            {
-              "sentence": "I stared at my ex on Tinder and felt profoundly dead inside.",
-              "sentence_ru": "Я пялился на бывшую в Тиндере и чувствовал себя глубоко мертвым внутри.",
-              "word_form": "profoundly"
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 998751,
+          "due_tick": 998858,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T07:36:06.246396+00:00",
-          "pending_msg": 2516,
+          "last_sent_at": "2026-12-21T13:00:26.605733+00:00",
+          "pending_msg": 2596,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998809,
+      "last_deliver_tick": 998810,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Why must they constantly impose their toxic positivity on my glorious depression?",
+              "sentence_ru": "Почему они постоянно навязывают свой токсичный оптимизм моей великолепной депрессии?",
+              "word_form": "impose"
+            },
+            {
               "sentence": "This weird seller tried to impose his cursed collection of creepy dolls on me.",
               "sentence_ru": "Этот странный продавец попытался навязать мне свою проклятую коллекцию жутких кукол.",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "This weird psychic tried to impose his cursed crystals on me during the delivery!",
               "sentence_ru": "Этот странный экстрасенс попытался навязать мне свои проклятые кристаллы прямо во время доставки!",
               "word_form": "impose"
-            },
-            {
-              "sentence": "My cat tries to impose his sleep schedule on me at 3 AM.",
-              "sentence_ru": "Мой кот пытается навязать мне свой режим сна в 3 часа ночи.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998752,
+          "due_tick": 998858,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-19T08:00:20.254593+00:00",
-          "pending_msg": 2519,
+          "last_sent_at": "2026-12-21T13:00:28.024444+00:00",
+          "pending_msg": 2597,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998809,
+      "last_deliver_tick": 998810,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-21",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
