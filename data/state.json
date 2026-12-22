@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex said I'll never succeed, yet here I am, rolling in money and buying my cat a diamond collar.",
+              "sentence_ru": "Моя бывшая говорила, что я не преуспею, а вот и я, купаюсь в деньгах и покупаю своему коту бриллиантовый ошейник.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "Our neighbor who is rolling in money still steals toilet paper from the lobby.",
               "sentence_ru": "Наш сосед, который купается в деньгах, всё равно ворует туалетную бумагу из холла.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "The local stray cat is now rolling in money after biting a tech billionaire live on TV.",
               "sentence_ru": "Местный бродячий кот теперь купается в деньгах после того, как укусил техномиллиардера в прямом эфире.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "I'm rolling in money now, yet you still block my calls at 3 AM.",
-              "sentence_ru": "Я теперь купаюсь в деньгах, а ты всё равно блокируешь мои звонки в три часа ночи.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 998757,
+          "due_tick": 998897,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T10:30:24.090532+00:00",
-          "pending_msg": 2528,
+          "last_sent_at": "2026-12-22T08:30:28.700156+00:00",
+          "pending_msg": 2608,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998848,
+      "last_deliver_tick": 998849,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Local cats flourish after successfully staging a coup against the neighborhood dogs.",
+              "sentence_ru": "Местные коты процветают после успешного госпереворота против дворовых собак.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "Drug dealers flourish in this entryway, so clean your syringes before leaving.",
               "sentence_ru": "Наркоторговцы процветают в этом подъезде, так что убирайте свои шприцы перед выходом.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "Karen managed to flourish in this toxic wasteland we call an office.",
               "sentence_ru": "Карен умудрилась преуспеть в этой токсичной помойке, которую мы зовем офисом.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "While our ceiling is collapsing, drug dealers in apartment 48 continue to flourish and blast techno.",
-              "sentence_ru": "Пока наш потолок рушится, барыги из 48-й квартиры продолжают процветать и громыхать техно.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998762,
+          "due_tick": 998897,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-19T13:16:38.886017+00:00",
-          "pending_msg": 2533,
+          "last_sent_at": "2026-12-22T08:30:43.434549+00:00",
+          "pending_msg": 2609,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998848,
+      "last_deliver_tick": 998849,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
