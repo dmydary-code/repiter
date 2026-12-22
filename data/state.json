@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Because of that stupid celebrity endorsement, our dumpster is now full of toxic protein powder.",
+              "sentence_ru": "Из-за этой тупой поддержки знаменитостей наш мусорный контейнер теперь забит токсичным протеином.",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "That sketchy diet pill sold a million bottles thanks to pure celebrity endorsement.",
               "sentence_ru": "Те сомнительные таблетки для похудения продали миллион бутылок благодаря рекламе со звездой.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "That tragic celebrity endorsement made me eat dog food just to feel rich.",
               "sentence_ru": "Такая убогая реклама со звездой заставила меня жрать собачий корм, просто чтобы почувствовать себя богатым.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "Even a garbage bag looks luxury with a solid celebrity endorsement.",
-              "sentence_ru": "Даже мусорный пакет выглядит роскошно при солидной поддержке знаменитости.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 998755,
+          "due_tick": 998895,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T09:30:22.662668+00:00",
-          "pending_msg": 2524,
+          "last_sent_at": "2026-12-22T07:30:03.514807+00:00",
+          "pending_msg": 2604,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998846,
+      "last_deliver_tick": 998847,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1587,12 +1587,12 @@
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 998756,
+          "due_tick": 998895,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-19T10:00:11.666544+00:00",
-          "pending_msg": 2527,
+          "last_sent_at": "2026-12-22T07:30:23.071868+00:00",
+          "pending_msg": 2605,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998846,
+      "last_deliver_tick": 998847,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
