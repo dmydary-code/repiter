@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbors who hit it off over cheap vodka will share my router password.",
+              "sentence_ru": "Соседи, которые сразу сдружились на почве дешевой водки, будут делить пароль от моего роутера.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "I and the new vacuum cleaner hit it off immediately, unlike your previous boyfriends.",
               "sentence_ru": "Я и новый пылесос сразу подружились, в отличие от твоих предыдущих бойфрендов.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "My cat and the demonic entity from my closet really hit it off.",
               "sentence_ru": "Мой кот и демоническая сущность из шкафа сразу нашли общий язык.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "Remember how we hit it off at that dumpster? Anyway, send nudes.",
-              "sentence_ru": "Помнишь, как мы сразу нашли общий язык у того мусорного контейнера? Короче, скинь голые фотки.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 998754,
+          "due_tick": 998894,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T09:00:11.352861+00:00",
-          "pending_msg": 2522,
+          "last_sent_at": "2026-12-22T07:00:47.481063+00:00",
+          "pending_msg": 2602,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998821,
+      "last_deliver_tick": 998846,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that someone is stealing pickled cucumbers from the third floor.",
+              "sentence_ru": "Трудно отрицать, что кто-то ворует маринованные огурцы с третьего этажа.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that I ate the whole cake while crying.",
               "sentence_ru": "Трудно отрицать, что я сожрал весь торт, пока рыдал.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that this catnip made my cat possessed.",
               "sentence_ru": "Трудно отрицать, что эта кошачья мята превратила моего кота в одержимого демона.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that my new life without you is pure sex.",
-              "sentence_ru": "Сложно отрицать, что моя новая жизнь без тебя — это чистый секс.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 998755,
+          "due_tick": 998894,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T09:30:23.845153+00:00",
-          "pending_msg": 2525,
+          "last_sent_at": "2026-12-22T07:00:48.526723+00:00",
+          "pending_msg": 2603,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998821,
+      "last_deliver_tick": 998846,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
