@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I acquired this cursed antique mirror just to piss off my mother-in-law.",
+              "sentence_ru": "Я приобрел это проклятое антикварное зеркало только чтобы взбесить тещу.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "I have acquired a new addiction to ignoring your late-night drunk texts forever.",
               "sentence_ru": "Я приобрел новую зависимость — вечно игнорировать твои пьяные ночные смски.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "A local hipster acquired a rare goblin soul on eBay to boost his street cred.",
               "sentence_ru": "Местный хипстер приобрел редкую душу гоблина на eBay, чтобы поднять свой авторитет.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "That taste for expensive champagne is just an acquired flex to impress my ex.",
-              "sentence_ru": "Эта тяга к дорогому шампанскому — просто показуха, чтобы впечатлить бывшую.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998762,
+          "due_tick": 998898,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-19T13:16:37.523018+00:00",
-          "pending_msg": 2532,
+          "last_sent_at": "2026-12-22T09:00:25.682239+00:00",
+          "pending_msg": 2610,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998849,
+      "last_deliver_tick": 998850,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mars in Taurus means you will demolish your ex's new sports car with a baseball bat.",
+              "sentence_ru": "Марс в Тельце означает, что вы снесете битой новый спорткар вашего бывшего.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "My angry grandma decided to demolish the kitchen just because the soup was too salty.",
               "sentence_ru": "Моя злая бабушка решила снести кухню просто потому, что суп был слишком соленым.",
               "word_form": "to demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "My fat cat tried to demolish the fridge after I forgot his midnight salmon.",
               "sentence_ru": "Мой жирный кот попытался разнести холодильник после того, как я забыл про его полуночный лосось.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "Attention, alcoholics! City hall will demolish apartment 42 because your parties cause tectonic shifts.",
-              "sentence_ru": "Внимание, алкаши! Мэрия снесет квартиру 42, потому что ваши тусовки вызывают тектонические сдвиги.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 998798,
+          "due_tick": 998898,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-12-20T07:00:13.489443+00:00",
-          "pending_msg": 2535,
+          "last_sent_at": "2026-12-22T09:00:30.684503+00:00",
+          "pending_msg": 2611,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998849,
+      "last_deliver_tick": 998850,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
