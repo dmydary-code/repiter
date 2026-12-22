@@ -296,6 +296,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My dealer tried to encorage me, saying these illegal crypto-gummies would definitely make me fly.",
+              "sentence_ru": "Мой барыга пытался меня подбодрить, говоря, что эти нелегальные крипто-мармеладки точно заставят меня летать.",
+              "word_form": "encorage"
+            },
+            {
               "sentence": "My ex tried to encorage my new therapist to prescribe stronger psychiatric meds.",
               "sentence_ru": "Мой бывший пытался подбить моего нового психотерапевта выписать мне препаражки посильнее.",
               "word_form": "encorage"
@@ -314,20 +319,15 @@
               "sentence": "My therapist tried to encorage my weird habit of yelling at pigeons.",
               "sentence_ru": "Мой психотерапевт попытался поощрять мою странную привычку орать на голубей.",
               "word_form": "encorage"
-            },
-            {
-              "sentence": "I still encorage your terrible life choices because I miss the chaos.",
-              "sentence_ru": "Я всё ещё одобряю твой ужасный жизненный выбор, потому что скучаю по хаосу.",
-              "word_form": "encorage"
             }
           ],
           "created_at": "2026-08-23T22:10:36.912540+00:00",
-          "due_tick": 998798,
+          "due_tick": 998899,
           "id": "c01e781570",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T07:00:02.995903+00:00",
-          "pending_msg": 2534,
+          "last_sent_at": "2026-12-22T09:30:30.551380+00:00",
+          "pending_msg": 2612,
           "reps": 0,
           "step": 0,
           "word": "encorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998850,
+      "last_deliver_tick": 998851,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me your ex will crash into a tree tomorrow.",
+              "sentence_ru": "Мне кажется, твой бывший завтра врежется в дерево.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me your new boyfriend's face was made by a blind welder.",
               "sentence_ru": "Мне кажется, лицо твоего нового бойфренда собрал слепой сварщик.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me your ex will finally date a cactus tomorrow.",
               "sentence_ru": "Мне кажется, твой бывший завтра наконец-то начнет встречаться с кактусом.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me my sanity left this room hours ago.",
-              "sentence_ru": "Мне кажется, мой рассудок покинул эту комнату несколько часов назад.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998807,
+          "due_tick": 998899,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-20T11:58:25.897818+00:00",
-          "pending_msg": 2551,
+          "last_sent_at": "2026-12-22T09:30:34.329010+00:00",
+          "pending_msg": 2613,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998850,
+      "last_deliver_tick": 998851,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
