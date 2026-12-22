@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even in my designer gold chains, I try to remain humble for the gram.",
+              "sentence_ru": "Даже в моих дизайнерских золотых цепях я стараюсь оставаться скромным ради инстаграма.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "Even in his humble sweatpants, the HOA president acts like he owns the entire block.",
               "sentence_ru": "Даже в своих скромных трениках председатель ТСЖ ведет себя так, будто владеет всем кварталом.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Humble local goblin overthrows corrupt corporate CEO using only rusty spoon and pure rage.",
               "sentence_ru": "Скромный местный гоблин свергает коррупционированного гендиректора корпорации, используя лишь ржавую ложку и чистую ярость.",
               "word_form": "Humble"
-            },
-            {
-              "sentence": "Be humble, human, and maybe I won't throw up in your expensive shoes.",
-              "sentence_ru": "Будь скромной, человек, и, может быть, я не стану блевать в твои дорогие туфли.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 998807,
+          "due_tick": 998900,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T11:58:24.443290+00:00",
-          "pending_msg": 2550,
+          "last_sent_at": "2026-12-22T10:00:19.097822+00:00",
+          "pending_msg": 2614,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998851,
+      "last_deliver_tick": 998852,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1110,6 +1110,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My pet raccoon had to undergo a strict etiquette course after biting the mayor.",
+              "sentence_ru": "Моему домашнему еноту пришлось пройти строгий курс этикета после того, как он укусил мэра.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "Tomorrow you will undergo a brutal plastic surgery because Saturn is sick of your ugly face.",
               "sentence_ru": "Завтра ты подвергнешься жестокой пластической операции, потому что Сатурн устал от твоего уродливого лица.",
               "word_form": "undergo"
@@ -1128,20 +1133,15 @@
               "sentence": "Local politician had to undergo mandatory exorcism after sneezing backwards during the debate.",
               "sentence_ru": "Местному политику пришлось пройти обязательное изгнание бесов после того, как он чихнул задом наперед во время дебатов.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "Attention! All loud neighbors will undergo mandatory exorcism in the basement tonight.",
-              "sentence_ru": "Внимание! Все шумные соседи сегодня ночью подвергнутся обязательному изгнанию демонов в подвале.",
-              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 998808,
+          "due_tick": 998900,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-20T12:00:13.554207+00:00",
-          "pending_msg": 2553,
+          "last_sent_at": "2026-12-22T10:00:20.800506+00:00",
+          "pending_msg": 2615,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998851,
+      "last_deliver_tick": 998852,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-22",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
