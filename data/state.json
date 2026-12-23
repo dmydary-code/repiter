@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbor Igor tries to undermine my balcony by secretly licking the concrete supports every night.",
+              "sentence_ru": "Сосед Игорь пытается подрывать мой балкон, тайно облизывая бетонные опоры каждую ночь.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Saturn will undermine your career plans by making your boss slip on a banana peel.",
               "sentence_ru": "Сатурн подорвет твои карьерные планы, заставив твоего босса поскользнуться на банановой кожуре.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "Neighbor Oleg keeps trying to undermine the foundation of our porch to steal our Wi-Fi router.",
               "sentence_ru": "Сосед Олег продолжает подрывать фундамент нашего крыльца, чтобы украсть наш вайфай-роутер.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "Saturn will undermine your career plans, just like your cat ruins your new couch.",
-              "sentence_ru": "Сатурн подорвет твои карьерные планы, точно так же как твой кот уничтожает твой новый диван.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 998821,
+          "due_tick": 998946,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T18:30:03.539889+00:00",
-          "pending_msg": 2568,
+          "last_sent_at": "2026-12-23T09:00:21.541157+00:00",
+          "pending_msg": 2626,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998897,
+      "last_deliver_tick": 998898,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1438,6 +1438,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I'm inclined to think that sentient pigeons orchestrated the mayor's bizarre disappearance.",
+              "sentence_ru": "Я склоняюсь к мысли, что разумные голуби подстроили странное исчезновение мэра.",
+              "word_form": "I'm inclined to think that"
+            },
+            {
               "sentence": "I'm inclined to think that your ex will regret dumping you while drowning in debt.",
               "sentence_ru": "Я склонен думать, что твой бывший пожалеет о том, что бросил тебя, захлебываясь в долгах.",
               "word_form": "I'm inclined to think that"
@@ -1456,20 +1461,15 @@
               "sentence": "I'm inclined to think that my cat is plotting to murder me for being late with food.",
               "sentence_ru": "Я склоняюсь к мысли, что мой кот планирует убить меня за опоздание с едой.",
               "word_form": "I'm inclined to think that"
-            },
-            {
-              "sentence": "I'm inclined to think that tomorrow your ex will text you from a dumpster.",
-              "sentence_ru": "Я склоняюсь к тому, что завтра твой бывший напишет тебе из мусорного бака.",
-              "word_form": "I'm inclined to think that"
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 998853,
+          "due_tick": 998946,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-21T10:41:18.018650+00:00",
-          "pending_msg": 2587,
+          "last_sent_at": "2026-12-23T09:00:22.864877+00:00",
+          "pending_msg": 2627,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998897,
+      "last_deliver_tick": 998898,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
