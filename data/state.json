@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Do not throw your stale fish into the compound yard, or the baboons will eat your shoes.",
+              "sentence_ru": "Не бросайте тухлую рыбу во двор компаунда, иначе павианы сожрут ваши ботинки.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "Don't compound your mistakes by texting me back at this ungodly hour.",
               "sentence_ru": "Не усугубляй свои ошибки, отвечая мне на смс в этот нечестивый час.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "Do not throw your rotting fish into the compound yard, or the stench will summon Satan.",
               "sentence_ru": "Не бросайте гниющую рыбу во двор жилого комплекса, иначе вонь вызовет Сатану.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "He tried to hide his bald spot with a disgusting compound of mayonnaise and cat hair.",
-              "sentence_ru": "Он попытался скрыть свою лысину отвратительной смесью из майонеза и кошачьей шерсти.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 998809,
+          "due_tick": 998942,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T12:30:19.053609+00:00",
-          "pending_msg": 2554,
+          "last_sent_at": "2026-12-23T07:00:16.543752+00:00",
+          "pending_msg": 2618,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998867,
+      "last_deliver_tick": 998894,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A very judgemental cat managed to emerge from my secret snack drawer.",
+              "sentence_ru": "Крайне осуждающий кот умудрился вылезти из моего секретного ящика с едой.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "You should emerge from the kitchen before I eat your leather shoes, human.",
               "sentence_ru": "Тебе стоит вылезти из кухни, пока я не сожрал твои кожаные туфли, кожаная.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "Did Michael just emerge from a giant cardboard box during the budget meeting?",
               "sentence_ru": "Майкл только что вылез из гигантской картонной коробки во время совещания по бюджету?",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "I had to emerge from the dumpster before my ex saw me eating trash.",
-              "sentence_ru": "Мне пришлось вылезти из мусорного контейнера до того, как бывший увидит, как я ем отходы.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 998810,
+          "due_tick": 998942,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-20T13:00:06.246874+00:00",
-          "pending_msg": 2557,
+          "last_sent_at": "2026-12-23T07:00:23.125827+00:00",
+          "pending_msg": 2619,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998867,
+      "last_deliver_tick": 998894,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
