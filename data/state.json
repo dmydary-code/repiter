@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Trying to look mysterious while eating a massive burger is my daily extreme sport.",
+              "sentence_ru": "Пытаться выглядеть загадочно во время поедания огромного бургера — мой ежедневный экстремальный спорт.",
+              "word_form": "Trying"
+            },
+            {
               "sentence": "I tried to cook this horrible soup, but even my cat refused to try it.",
               "sentence_ru": "Я попытался приготовить этот ужасный суп, но даже мой кот отказался его пробовать.",
               "word_form": "tried"
@@ -355,20 +360,15 @@
               "sentence": "Aries, try not to accidentally sell your ex to Gypsies tomorrow.",
               "sentence_ru": "Овен, постарайся завтра случайно не продать своего бывшего цыганам.",
               "word_form": "try"
-            },
-            {
-              "sentence": "Just try to steal my stapler again and I will staple your eyelids to your desk.",
-              "sentence_ru": "Только попробуй снова украсть мой степлер, и я пристеплерую твои веки к твоему столу.",
-              "word_form": "try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 998853,
+          "due_tick": 998947,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T10:41:16.772080+00:00",
-          "pending_msg": 2586,
+          "last_sent_at": "2026-12-23T09:30:15.574382+00:00",
+          "pending_msg": 2628,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998898,
+      "last_deliver_tick": 998899,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "If we count your screw-ups, you've ruined the Q3 report altogether, Gary.",
+              "sentence_ru": "Если посчитать твои косяки, ты полностью завалил отчет за третий квартал, Гэри.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "Your terrible loud music has altogether destroyed my Sunday morning peace, idiots!",
               "sentence_ru": "Ваша ужасная громкая музыка полностью уничтожила мой покой воскресным утром, идиоты!",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "This weird sex-swing cost fifty bucks and my dignity altogether.",
               "sentence_ru": "Эта странная секс-качель стоила пятьдесят баксов и моей гордости в придачу.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "My sanity didn't fade away gradually; it collapsed altogether the moment she spoke.",
-              "sentence_ru": "Мой рассудок не угасал постепенно; он рухнул полностью в тот момент, когда она заговорила.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 998854,
+          "due_tick": 998947,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-21T11:00:30.733403+00:00",
-          "pending_msg": 2589,
+          "last_sent_at": "2026-12-23T09:30:20.675601+00:00",
+          "pending_msg": 2629,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998898,
+      "last_deliver_tick": 998899,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
