@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Why are you looking at my new rich boyfriend so plaintively while eating trash?",
+              "sentence_ru": "Чё ты так жалобно смотришь на моего нового богатого парня, пока жрёшь мусор?",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "The raccoon barked plaintively at the microwave because the hot pocket was still frozen solid.",
               "sentence_ru": "Енот жалобно орал на микроволновку, потому что горячий бутерброд всё ещё был ледяным.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "I stared at my last leftover pizza slice, weeping plaintively into the cold melted cheese.",
               "sentence_ru": "Я тупо пялился на свой последний кусок пиццы, жалобно рыдая прямо в остывший плавленый сыр.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Neighbor from 42 flat barked plaintively in our chat because my bass shook his precious tea.",
-              "sentence_ru": "Сосед из 42 квартиры жалобно завыл в нашем чате из-за того, что мой бас тряс его драгоценный чай.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998854,
+          "due_tick": 998948,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T11:00:28.887466+00:00",
-          "pending_msg": 2588,
+          "last_sent_at": "2026-12-23T10:00:11.367588+00:00",
+          "pending_msg": 2630,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998899,
+      "last_deliver_tick": 998900,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I need to adjust my rear-view mirror to finally watch you cry properly.",
+              "sentence_ru": "Мне нужно настроить зеркало заднего вида, чтобы наконец-то нормально посмотреть, как ты плачешь.",
+              "word_form": "to adjust"
+            },
+            {
               "sentence": "He had to adjust his cat's VR headset so the fluffy idiot stopped headbutting the microwave.",
               "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы этот пушистый идиот перестал бодаться с микроволновкой.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "I had to adjust the rear-view mirror so I couldn't see my ex crying behind me.",
               "sentence_ru": "Мне пришлось настроить зеркало заднего вида, чтобы не видеть плачущую сзади бывшую.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "I had to adjust my tinfoil hat so the CIA couldn't read my grocery list.",
-              "sentence_ru": "Мне пришлось поправить шапочку из фольги, чтобы ЦРУ не могло прочитать мой список продуктов.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 998855,
+          "due_tick": 998948,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-21T11:30:21.104648+00:00",
-          "pending_msg": 2591,
+          "last_sent_at": "2026-12-23T10:00:12.645574+00:00",
+          "pending_msg": 2631,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998899,
+      "last_deliver_tick": 998900,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
