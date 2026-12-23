@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mars will discourage you from robbing banks tomorrow, but do it anyway.",
+              "sentence_ru": "Марс отговорит тебя грабить банки завтра, но всё равно сделай это.",
+              "word_form": "discourage"
+            },
+            {
               "sentence": "My ex tried to discorage me from eating pizza in bed, so I dumped him.",
               "sentence_ru": "Мой бывший пытался отговорить меня жрать пиццу в постели, так что я его бросила.",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "I wanted to text you not to discorage me from loving your crazy ex.",
               "sentence_ru": "Я хотел написать тебе, чтобы ты не отговаривал меня любить твою сумасшедшую бывшую.",
               "word_form": "discorage"
-            },
-            {
-              "sentence": "I know I said we're over, but please don't discorage my midnight texts with your new boring life.",
-              "sentence_ru": "Я знаю, что мы расстались, но пожалуйста, не отбивай охогу отвечать на мои ночные смс своей новой скучной жизнью.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 998820,
+          "due_tick": 998945,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-20T18:00:18.862656+00:00",
-          "pending_msg": 2566,
+          "last_sent_at": "2026-12-23T08:30:03.822516+00:00",
+          "pending_msg": 2624,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998896,
+      "last_deliver_tick": 998897,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, my life is just a circus burning down with me inside.",
+              "sentence_ru": "В общем и целом, моя жизнь — это просто цирк, который горит вместе со мной внутри.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, my life is just a circus burning to the ground.",
               "sentence_ru": "В общем и целом, моя жизнь — это просто цирк, который горит дотла.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, Scorpio, your boss will still be an idiot tomorrow.",
               "sentence_ru": "В целом, Скорпион, твой начальник завтра останется полным идиотом.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, my stolen trousers fit the mutant raccoon surprisingly well.",
-              "sentence_ru": "В целом, мои украденные штаны подошли мутировавшему еноту на удивление хорошо.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 998821,
+          "due_tick": 998945,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-20T18:30:04.700097+00:00",
-          "pending_msg": 2569,
+          "last_sent_at": "2026-12-23T08:30:06.269256+00:00",
+          "pending_msg": 2625,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998896,
+      "last_deliver_tick": 998897,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-23",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
