@@ -583,6 +583,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "You never lifts a finger in the house, you lazy fur-ball!",
+              "sentence_ru": "Ты никогда не ударяешь палец о палец по дому, ленивый меховой комок!",
+              "word_form": "lifts a finger in the house"
+            },
+            {
               "sentence": "My lazy roommate never lifts a finger in the house while I drown in filth.",
               "sentence_ru": "Мой ленивый сосед по комнате никогда не ударяет палец о палец по дому, пока я тону в грязи.",
               "word_form": "lifts a finger in the house"
@@ -601,20 +606,15 @@
               "sentence": "My lazy roommate never lifts a finger in the house, even when Mount Trashmore collapses.",
               "sentence_ru": "Мой ленивый соседяра никогда не ударит палец о палец по дому, даже когда гора Мусорморт рушится.",
               "word_form": "lifts a finger in the house"
-            },
-            {
-              "sentence": "Nobody lifts a finger in the house, so I am drowning in dirty dishes!",
-              "sentence_ru": "Никто в доме палец о палец не ударит, так что я тону в грязной посуде!",
-              "word_form": "lifts a finger in the house"
             }
           ],
           "created_at": "2026-08-30T18:34:08.277035+00:00",
-          "due_tick": 998896,
+          "due_tick": 998997,
           "id": "4063be8339",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T08:00:26.612572+00:00",
-          "pending_msg": 2606,
+          "last_sent_at": "2026-12-24T10:30:02.961272+00:00",
+          "pending_msg": 2648,
           "reps": 0,
           "step": 0,
           "word": "lifts a finger in the house",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998948,
+      "last_deliver_tick": 998949,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Our sales department managed to flourish only after we fired the toxic manager.",
+              "sentence_ru": "Наш отдел продаж умудрился зацвести пышным цветом только после того, как мы уволили токсичного менеджера.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "Local cats flourish after successfully staging a coup against the neighborhood dogs.",
               "sentence_ru": "Местные коты процветают после успешного госпереворота против дворовых собак.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "The feral cats continue to flourish in the garbage chute despite management's constant crying.",
               "sentence_ru": "Дикие коты продолжают процветать в мусоропроводе, несмотря на постоянный плач администрации.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "Karen managed to flourish in this toxic wasteland we call an office.",
-              "sentence_ru": "Карен умудрилась преуспеть в этой токсичной помойке, которую мы зовем офисом.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998897,
+          "due_tick": 998997,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-22T08:30:43.434549+00:00",
-          "pending_msg": 2609,
+          "last_sent_at": "2026-12-24T10:30:04.574307+00:00",
+          "pending_msg": 2649,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998948,
+      "last_deliver_tick": 998949,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
