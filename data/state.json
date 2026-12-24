@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "The angry chef refused to mince words when the rat stole his last meatball.",
+              "sentence_ru": "Злой шеф-повар отказался подбирать выражения, когда крыса украла его последнюю фрикадельку.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "Management will not mince words when evicting you for unpaid rent, unlike your weak excuses.",
               "sentence_ru": "Администрация не будет церемониться в выражениях, выселяя вас за неуплату, в отличие от ваших жалких отговорок.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "I won't mince words at 3 AM: your new boyfriend's face looks like a squashed potato.",
               "sentence_ru": "Я не буду церемониться в выражениях в 3 ночи: лицо твоего нового парня похоже на ммятую картошку.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "Aries, stop to mince words when telling your boss where to shove his KPIs.",
-              "sentence_ru": "Овны, прекратите церемониться в выражениях, когда указываете боссу, куда засунуть его KPI.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998859,
+          "due_tick": 998993,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T13:30:15.666136+00:00",
-          "pending_msg": 2598,
+          "last_sent_at": "2026-12-24T08:30:14.731460+00:00",
+          "pending_msg": 2640,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998944,
+      "last_deliver_tick": 998945,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "HR had to chase Bob through the dark backstreets just to make him sign his NDA.",
+              "sentence_ru": "Эйчару пришлось гоняться за Бобом по темным задворкам только для того, чтобы заставить его подписать онеразглашении.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "Cats smoking in the backstreets know about your illegal crypto debts, pay tonight.",
               "sentence_ru": "Коты, курящие в переулках, знают о твоих нелегальных криптодолгах, плати сегодня ночью.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "Stop dumping your weird stolen furniture in our backstreets, degenerate neighbors!",
               "sentence_ru": "Хватит сваливать свою странную краденую мебель в наших переулках, дегенеративные соседи!",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "Cats of the backstreets demand respect and tribute in fish bones or prepare to bleed.",
-              "sentence_ru": "Коты трущоб требуют уважения и дань рыбными костями или готовьтесь истечь кровью.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998860,
+          "due_tick": 998993,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-21T14:00:27.062581+00:00",
-          "pending_msg": 2601,
+          "last_sent_at": "2026-12-24T08:30:19.141185+00:00",
+          "pending_msg": 2641,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998944,
+      "last_deliver_tick": 998945,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
