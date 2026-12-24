@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow you will blindly perpetuate your ex's terrible fashion choices through sheer spite.",
+              "sentence_ru": "Завтра вы из чистого злорадства будете слепо увековечивать ужасный стиль одежды вашего бывшего.",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Stop throwing trash in the elevator, you only perpetuate this stinky nightmare!",
               "sentence_ru": "Хватит кидать мусор в лифте, вы только увековечиваете этот вонючий кошмар!",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "This terrible cream seems to perpetuate my eternal suffering and disgusting wrinkles!",
               "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и отвратительные морщины!",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "Please do not feed the stray baboons, it only helps perpetuate their chaotic cult.",
-              "sentence_ru": "Пожалуйста, не кормите бродячих бабуинов, это лишь помогает увековечить их хаотичный культ.",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 998857,
+          "due_tick": 998991,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-21T12:30:13.786307+00:00",
-          "pending_msg": 2594,
+          "last_sent_at": "2026-12-24T07:30:04.168982+00:00",
+          "pending_msg": 2636,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998942,
+      "last_deliver_tick": 998943,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
+              "sentence_ru": "Я не хотел навязывать тебе свой новый крипто-культ в 3 часа ночи.",
+              "word_form": "impose"
+            },
+            {
               "sentence": "Why must they constantly impose their toxic positivity on my glorious depression?",
               "sentence_ru": "Почему они постоянно навязывают свой токсичный оптимизм моей великолепной депрессии?",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
               "sentence_ru": "Я не хотел навязывать тебе свой новый криптокульт в 3 часа ночи.",
               "word_form": "impose"
-            },
-            {
-              "sentence": "This weird psychic tried to impose his cursed crystals on me during the delivery!",
-              "sentence_ru": "Этот странный экстрасенс попытался навязать мне свои проклятые кристаллы прямо во время доставки!",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998858,
+          "due_tick": 998991,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-21T13:00:28.024444+00:00",
-          "pending_msg": 2597,
+          "last_sent_at": "2026-12-24T07:30:05.037394+00:00",
+          "pending_msg": 2637,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998942,
+      "last_deliver_tick": 998943,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
