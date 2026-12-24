@@ -91,6 +91,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbor, your techno at 4 AM is slightly annoying, like a drill in my brain.",
+              "sentence_ru": "Сосед, твое техно в 4 утра слегка раздражает, как дрель в моем мозгу.",
+              "word_form": "slightly"
+            },
+            {
               "sentence": "My ex looks slightly better after being run over by a steamroller.",
               "sentence_ru": "Мой бывший выглядит слегка лучше после того, как по нему проехал паровой каток.",
               "word_form": "slightly"
@@ -109,20 +114,15 @@
               "sentence": "I am slightly outside your window and I need your Wi-Fi password.",
               "sentence_ru": "Я слегка за твоим окном, и мне нужен пароль от твоего вайфая.",
               "word_form": "slightly"
-            },
-            {
-              "sentence": "My sanity is slightly bleeding out, yet I still smile at the wall.",
-              "sentence_ru": "Мой рассудок слегка истекает кровью, но я всё ещё улыбаюсь стене.",
-              "word_form": "slightly"
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 998860,
+          "due_tick": 998994,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-21T14:00:25.828817+00:00",
-          "pending_msg": 2600,
+          "last_sent_at": "2026-12-24T09:00:21.248624+00:00",
+          "pending_msg": 2642,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998945,
+      "last_deliver_tick": 998946,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that your ex will text you absolute garbage tomorrow.",
+              "sentence_ru": "Трудно отрицать, что твой бывший напишет тебе абсолютную чушь завтра.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that someone is stealing pickled cucumbers from the third floor.",
               "sentence_ru": "Трудно отрицать, что кто-то ворует маринованные огурцы с третьего этажа.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that Satan makes the best iced coffee.",
               "sentence_ru": "Трудно отрицать, что Сатана варит лучший кофе со льдом.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that this catnip made my cat possessed.",
-              "sentence_ru": "Трудно отрицать, что эта кошачья мята превратила моего кота в одержимого демона.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 998894,
+          "due_tick": 998994,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T07:00:48.526723+00:00",
-          "pending_msg": 2603,
+          "last_sent_at": "2026-12-24T09:00:23.767044+00:00",
+          "pending_msg": 2643,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998945,
+      "last_deliver_tick": 998946,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
