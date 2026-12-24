@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbor Oleg and the stray pitbull hit it off immediately, so your cat is next.",
+              "sentence_ru": "Сосед Олег и бродячий питбуль сразу нашли общий язык, так что ваш кот следующий.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "Neighbors who hit it off over cheap vodka will share my router password.",
               "sentence_ru": "Соседи, которые сразу сдружились на почве дешевой водки, будут делить пароль от моего роутера.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "My cat and the serial killer hiding in my closet totally hit it off.",
               "sentence_ru": "Мой кот и серийный убийца, прячущийся в моем шкафу, сразу нашли общий язык.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "My cat and the demonic entity from my closet really hit it off.",
-              "sentence_ru": "Мой кот и демоническая сущность из шкафа сразу нашли общий язык.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 998894,
+          "due_tick": 998995,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T07:00:47.481063+00:00",
-          "pending_msg": 2602,
+          "last_sent_at": "2026-12-24T09:30:26.018781+00:00",
+          "pending_msg": 2644,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998946,
+      "last_deliver_tick": 998947,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Cyborg monkeys wire up the stolen nuclear reactor using chewing gum and pure rage.",
+              "sentence_ru": "Кибернетические обезьяны подключают украденный ядерный реактор с помощью жвачки и чистой ярости.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "I decided to wire up my cat so it generates Wi-Fi when it purrs.",
               "sentence_ru": "Я решил подключить кота проводами, чтобы он раздавал вайфай, когда мурчит.",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "I tried to wire up my smart fridge, and now it orders whiskey instead of milk.",
               "sentence_ru": "Я попытался подключить провода к своему умному холодильнику, и теперь он заказывает виски вместо молока.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "Who decided to wire up the intercom so it shocks me every time I call 42?",
-              "sentence_ru": "Кто додумался так подключить домофон, что он бьёт меня током каждый раз, когда я звоню в 42-ю?",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 998895,
+          "due_tick": 998995,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-22T07:30:23.071868+00:00",
-          "pending_msg": 2605,
+          "last_sent_at": "2026-12-24T09:30:27.230946+00:00",
+          "pending_msg": 2645,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998946,
+      "last_deliver_tick": 998947,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
