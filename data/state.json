@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This weird cream smells like trash, but the celebrity endorsement made me buy three jars.",
+              "sentence_ru": "Этот странный крем воняет помойкой, но звездная рекомендация заставила меня купить три банки.",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "Because of that stupid celebrity endorsement, our dumpster is now full of toxic protein powder.",
               "sentence_ru": "Из-за этой тупой поддержки знаменитостей наш мусорный контейнер теперь забит токсичным протеином.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "Even my cat's mediocre litter box needs a celebrity endorsement to sell.",
               "sentence_ru": "Даже посредственный лоток моего кота нуждается в поддержке знаменитости, чтобы продаваться.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "That tragic celebrity endorsement made me eat dog food just to feel rich.",
-              "sentence_ru": "Такая убогая реклама со звездой заставила меня жрать собачий корм, просто чтобы почувствовать себя богатым.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 998895,
+          "due_tick": 998996,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T07:30:03.514807+00:00",
-          "pending_msg": 2604,
+          "last_sent_at": "2026-12-24T10:00:02.940871+00:00",
+          "pending_msg": 2646,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998947,
+      "last_deliver_tick": 998948,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even the radioactive pigeon looked drab sitting on our depressing balcony.",
+              "sentence_ru": "Даже радиоактивный голубь выглядел уныло, сидя на нашем депрессивном балконе.",
+              "word_form": "drab"
+            },
+            {
               "sentence": "Aliens refuse to invade Earth, calling our radioactive mutant wasteland too drab.",
               "sentence_ru": "Инопланетяне отказываются захватывать Землю, называя нашу радиоактивную мутантскую пустошь слишком унылой.",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "Your drab curtain color makes this entire entrance hall look like a morgue.",
               "sentence_ru": "Цвет вашей унылой занавески заставляет весь этот подъезд выглядеть как морг.",
               "word_form": "drab"
-            },
-            {
-              "sentence": "My soul is just as drab and lifeless as these cheap office walls.",
-              "sentence_ru": "Моя душа такая же унылая и безжизненная, как эти дешевые офисные стены.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 998896,
+          "due_tick": 998996,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-22T08:00:35.349075+00:00",
-          "pending_msg": 2607,
+          "last_sent_at": "2026-12-24T10:00:04.124674+00:00",
+          "pending_msg": 2647,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998947,
+      "last_deliver_tick": 998948,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-24",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
