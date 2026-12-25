@@ -296,6 +296,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My therapist tries to encorage my weird habit of hissing at delivery guys.",
+              "sentence_ru": "Мой психотерапевт пытается поощрять мою странную привычку шипеть на доставщиков.",
+              "word_form": "encorage"
+            },
+            {
               "sentence": "My dealer tried to encorage me, saying these illegal crypto-gummies would definitely make me fly.",
               "sentence_ru": "Мой барыга пытался меня подбодрить, говоря, что эти нелегальные крипто-мармеладки точно заставят меня летать.",
               "word_form": "encorage"
@@ -314,20 +319,15 @@
               "sentence": "I bought this whip to encourage my lazy husband to vacuum faster.",
               "sentence_ru": "Я купила этот хлыст, чтобы поощрять моего ленивого мужа пылесосить быстрее.",
               "word_form": "encourage"
-            },
-            {
-              "sentence": "My therapist tried to encorage my weird habit of yelling at pigeons.",
-              "sentence_ru": "Мой психотерапевт попытался поощрять мою странную привычку орать на голубей.",
-              "word_form": "encorage"
             }
           ],
           "created_at": "2026-08-23T22:10:36.912540+00:00",
-          "due_tick": 998899,
+          "due_tick": 999040,
           "id": "c01e781570",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T09:30:30.551380+00:00",
-          "pending_msg": 2612,
+          "last_sent_at": "2026-12-25T08:00:26.949967+00:00",
+          "pending_msg": 2658,
           "reps": 0,
           "step": 0,
           "word": "encorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998991,
+      "last_deliver_tick": 998992,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1110,6 +1110,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex had to undergo a full brain transplant just to remember my birthday.",
+              "sentence_ru": "Моему бывшему пришлось перенести полную пересадку мозга, только чтобы вспомнить мой день рождения.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "My pet raccoon had to undergo a strict etiquette course after biting the mayor.",
               "sentence_ru": "Моему домашнему еноту пришлось пройти строгий курс этикета после того, как он укусил мэра.",
               "word_form": "undergo"
@@ -1128,20 +1133,15 @@
               "sentence": "My ex had to undergo plastic surgery just to look like my new cat.",
               "sentence_ru": "Моей бывшей пришлось перенести пластическую операцию, чтобы просто выглядеть как моя новая кошка.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "Local politician had to undergo mandatory exorcism after sneezing backwards during the debate.",
-              "sentence_ru": "Местному политику пришлось пройти обязательное изгнание бесов после того, как он чихнул задом наперед во время дебатов.",
-              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 998900,
+          "due_tick": 999040,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-22T10:00:20.800506+00:00",
-          "pending_msg": 2615,
+          "last_sent_at": "2026-12-25T08:00:28.181908+00:00",
+          "pending_msg": 2659,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998991,
+      "last_deliver_tick": 998992,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
