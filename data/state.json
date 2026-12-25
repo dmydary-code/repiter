@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That cheeky cat stole my salmon sushi right off the kitchen counter again.",
+              "sentence_ru": "Этот дерзкий кот снова спер мои суши с лососем прямо с кухонного стола.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "That cheeky neighbor parked his trash can right in front of my garage again!",
               "sentence_ru": "Этот наглый сосед опять поставил свой мусорный бак прямо перед моим гаражом!",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "That cheeky cat who keeps stealing sausages from flat 14 is wanted for armed robbery.",
               "sentence_ru": "Тот наглый кот, который постоянно ворует сосиски из 14-й квартиры, разыскивается за вооруженный грабеж.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "That cheeky neighbor parked his trash can right in front of my shiny BMW again.",
-              "sentence_ru": "Этот наглый соседа кусок дерьма снова поставил мусорный бак прямо перед моим блестящим бэхой.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 998901,
+          "due_tick": 999042,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T10:59:15.876096+00:00",
-          "pending_msg": 2616,
+          "last_sent_at": "2026-12-25T09:00:22.932992+00:00",
+          "pending_msg": 2662,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998993,
+      "last_deliver_tick": 998994,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "If that weird naked guy tries to emerge from the elevator again, call the cops.",
+              "sentence_ru": "Если этот странный голый чувак снова попытается вылезти из лифта, вызывайте полицию.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "A very judgemental cat managed to emerge from my secret snack drawer.",
               "sentence_ru": "Крайне осуждающий кот умудрился вылезти из моего секретного ящика с едой.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "I wait in the dark until my ugly secrets finally emerge from the shadows.",
               "sentence_ru": "Я жду в темноте, пока мои уродливые секреты наконец не выплывут из теней.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "Did Michael just emerge from a giant cardboard box during the budget meeting?",
-              "sentence_ru": "Майкл только что вылез из гигантской картонной коробки во время совещания по бюджету?",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 998942,
+          "due_tick": 999042,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-23T07:00:23.125827+00:00",
-          "pending_msg": 2619,
+          "last_sent_at": "2026-12-25T09:00:26.240365+00:00",
+          "pending_msg": 2663,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998993,
+      "last_deliver_tick": 998994,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
