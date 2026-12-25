@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Try to look at least a little humble while I fire you.",
+              "sentence_ru": "Постарайся выглядеть хотя бы немного скромным, пока я тебя увольняю.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "Even in my designer gold chains, I try to remain humble for the gram.",
               "sentence_ru": "Даже в моих дизайнерских золотых цепях я стараюсь оставаться скромным ради инстаграма.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Even the local stray cat is too humble to sleep near apt. 42.",
               "sentence_ru": "Даже местный бродячий кот слишком скромen, чтобы спать возле квартиры 42.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Humble local goblin overthrows corrupt corporate CEO using only rusty spoon and pure rage.",
-              "sentence_ru": "Скромный местный гоблин свергает коррупционированного гендиректора корпорации, используя лишь ржавую ложку и чистую ярость.",
-              "word_form": "Humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 998900,
+          "due_tick": 999041,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T10:00:19.097822+00:00",
-          "pending_msg": 2614,
+          "last_sent_at": "2026-12-25T08:30:13.702188+00:00",
+          "pending_msg": 2660,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998992,
+      "last_deliver_tick": 998993,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Local witch caught using neighbor's dark gossip to bake prophetic cupcakes.",
+              "sentence_ru": "Местная ведьма попалась на использовании темных сплетен соседки для выпечки пророческих кексов.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Tomorrow your ex will start a stupid gossip about your invisible cat.",
               "sentence_ru": "Завтра твой бывший запустит тупую сплетню о твоем невидимом коте.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Alien queen drops hot gossip about the Pope while eating radioactive moss.",
               "sentence_ru": "Королева инопланетян сливает горячие сплетни о Папе Римском, поедая радиоактивный мох.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "My talking toaster spreads juicy gossip about the microwave's torrid affair with the blender.",
-              "sentence_ru": "Мой говорящий тостер распускает сочные сплетни о бурной интрижке микроволновки с блендером.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 998901,
+          "due_tick": 999041,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-22T10:59:17.041286+00:00",
-          "pending_msg": 2617,
+          "last_sent_at": "2026-12-25T08:30:15.093091+00:00",
+          "pending_msg": 2661,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998992,
+      "last_deliver_tick": 998993,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
