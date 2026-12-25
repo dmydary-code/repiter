@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My cat has acquired a weird taste for stealing expensive designer underwear.",
+              "sentence_ru": "У моего кота появилась странная привычка воровать дорогое брендовое исподнее.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "I acquired this cursed antique mirror just to piss off my mother-in-law.",
               "sentence_ru": "Я приобрел это проклятое антикварное зеркало только чтобы взбесить тещу.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "Attention! All acquired alcohol from apartment 42 will be confiscated for illegal scientific experiments.",
               "sentence_ru": "Внимание! Весь приобретенный алкоголь из квартиры 42 будет конфискован для незаконных научных экспериментов.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "A local hipster acquired a rare goblin soul on eBay to boost his street cred.",
-              "sentence_ru": "Местный хипстер приобрел редкую душу гоблина на eBay, чтобы поднять свой авторитет.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 998898,
+          "due_tick": 999039,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T09:00:25.682239+00:00",
-          "pending_msg": 2610,
+          "last_sent_at": "2026-12-25T07:30:19.667253+00:00",
+          "pending_msg": 2656,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998990,
+      "last_deliver_tick": 998991,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me you are opening the wet food too slowly.",
+              "sentence_ru": "Мне кажется, ты слишком медленно открываешь влажный корм.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me your ex will crash into a tree tomorrow.",
               "sentence_ru": "Мне кажется, твой бывший завтра врежется в дерево.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me that my ex is crying into a bucket of KFC right now.",
               "sentence_ru": "Мне кажется, что моя бывшая сейчас рыдает в ведро с KFC.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me your ex will finally date a cactus tomorrow.",
-              "sentence_ru": "Мне кажется, твой бывший завтра наконец-то начнет встречаться с кактусом.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 998899,
+          "due_tick": 999039,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-22T09:30:34.329010+00:00",
-          "pending_msg": 2613,
+          "last_sent_at": "2026-12-25T07:30:20.855599+00:00",
+          "pending_msg": 2657,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998990,
+      "last_deliver_tick": 998991,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
