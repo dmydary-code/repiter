@@ -173,8 +173,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "My ex built a compound for stray cats, but they still hate him.",
-              "sentence_ru": "Мой бывший построил компаунд для бродячих кошек, но они всё равно его ненавидят.",
+              "sentence": "My ex built a secret compound for his weird cult, but at least the Wi-Fi is strong.",
+              "sentence_ru": "Мой бывший построил секретный компаунд для своего странного культа, но зато вай-фай отличный.",
               "word_form": "compound"
             },
             {
@@ -199,12 +199,12 @@
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 999043,
+          "due_tick": 999044,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-25T09:30:07.539862+00:00",
-          "pending_msg": 2664,
+          "last_sent_at": "2026-12-25T10:02:18.475258+00:00",
+          "pending_msg": 2668,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -213,11 +213,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "Karen will totally devastate the office fridge if someone touches her oat milk.",
-              "sentence_ru": "Керен полностью разнесет офисный холодильник, если кто-то прикоснется к ее овсяному молоку.",
-              "word_form": "devastate"
-            },
             {
               "sentence": "I will devastate your new boyfriend's entire Spotify playlist just like you devastated me.",
               "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в Spotify точно так же, как ты опустошила меня.",
@@ -237,15 +232,20 @@
               "sentence": "My ex's new post about his happy life didn't just hurt me, it totally devastated my entire soul.",
               "sentence_ru": "Новый пост моего бывшего о счастливой жизни не просто задел меня, он полностью опустошил мою душу.",
               "word_form": "devastated"
+            },
+            {
+              "sentence": "I will devastate your new boyfriend's entire Spotify playlist while you are asleep.",
+              "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в спотифае, пока ты спишь.",
+              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 999044,
+          "due_tick": 998943,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-25T10:00:16.019902+00:00",
-          "pending_msg": 2666,
+          "last_sent_at": "2026-12-23T07:30:08.658536+00:00",
+          "pending_msg": 2620,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -874,7 +874,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 7,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,8 +1192,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "This sudden influx of my ex-lovers into the bar feels like a coordinated attack.",
-              "sentence_ru": "Этот внезапный наплыв моих бывших любовников в бар ощущается как скоординированная атака.",
+              "sentence": "An influx of stray cats ruined my goth aesthetic.",
+              "sentence_ru": "Наплыв бродячих котов испортил мою готическую эстетику.",
               "word_form": "influx"
             },
             {
@@ -1218,12 +1218,12 @@
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 999043,
+          "due_tick": 999044,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-25T09:30:08.722061+00:00",
-          "pending_msg": 2665,
+          "last_sent_at": "2026-12-25T10:02:19.921810+00:00",
+          "pending_msg": 2669,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1232,11 +1232,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "I still think about your weird toe fungus now and then.",
-              "sentence_ru": "Я всё еще вспоминаю твой странный грибок на пальце ног время от времени.",
-              "word_form": "now and then"
-            },
             {
               "sentence": "My ex texts me now and then just to ruin my peaceful gaming session.",
               "sentence_ru": "Моя бывшая пишет мне время от времени просто чтобы испортить мою спокойную игровую сессию.",
@@ -1256,15 +1251,20 @@
               "sentence": "Now and then someone steals the doormat, so wipe your dirty feet at home.",
               "sentence_ru": "Время от времени кто-то ворует коврик, так что вытирайте свои грязные ноги дома.",
               "word_form": "Now and then"
+            },
+            {
+              "sentence": "My ex texts me now and then just to ruin my peaceful vibe.",
+              "sentence_ru": "Мой бывший пишет мне время от времени только чтобы испортить мой вайб.",
+              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 999044,
+          "due_tick": 998944,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-25T10:00:21.334057+00:00",
-          "pending_msg": 2667,
+          "last_sent_at": "2026-12-23T08:00:28.504888+00:00",
+          "pending_msg": 2623,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1729,7 +1729,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 7,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
