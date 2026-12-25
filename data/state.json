@@ -665,6 +665,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "The aforementioned garbage bag tore instantly, covering my cat in hot soup.",
+              "sentence_ru": "Вышеназванный мусорный пакет порвался моментально, покрыв моего кота горячим супом.",
+              "word_form": "aforementioned"
+            },
+            {
               "sentence": "If the aforementioned idiot touches my stapler again, I’m locking him in the server room.",
               "sentence_ru": "Если этот вышеупомянутый идиот еще раз прикоснется к моему степлеру, я запру его в серверной.",
               "word_form": "aforementioned"
@@ -683,20 +688,15 @@
               "sentence": "The aforementioned raccoon was finally elected president after promising free garbage to all.",
               "sentence_ru": "Вышеназванный енот наконец-то был избран президентом после обещания бесплатного мусора всем.",
               "word_form": "aforementioned"
-            },
-            {
-              "sentence": "I still blame the aforementioned ex for ruining my taste in men forever.",
-              "sentence_ru": "Я до сих пор виню вышеупомянутого бывшего за то, что он навсегда испортил мой вкус на мужчин.",
-              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 998944,
+          "due_tick": 999046,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-23T08:00:24.542307+00:00",
-          "pending_msg": 2622,
+          "last_sent_at": "2026-12-25T11:00:26.285440+00:00",
+          "pending_msg": 2672,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998997,
+      "last_deliver_tick": 998998,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, this dildo vibrates so hard my neighbors thought it was an earthquake.",
+              "sentence_ru": "В общем и целом, этот фаллоимитатор вибрирует так сильно, что соседи приняли его за землетрясение.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, my life is just a circus burning down with me inside.",
               "sentence_ru": "В общем и целом, моя жизнь — это просто цирк, который горит вместе со мной внутри.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, Scorpio, tomorrow you will accidentally ruin an ex's wedding and feel great about it.",
               "sentence_ru": "В целом, Скорпион, завтра ты случайно сорвешь свадьбу бывшего и будешь чувствовать себя великолепно.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, Scorpio, your boss will still be an idiot tomorrow.",
-              "sentence_ru": "В целом, Скорпион, твой начальник завтра останется полным идиотом.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 998945,
+          "due_tick": 999046,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-23T08:30:06.269256+00:00",
-          "pending_msg": 2625,
+          "last_sent_at": "2026-12-25T11:00:36.838979+00:00",
+          "pending_msg": 2673,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998997,
+      "last_deliver_tick": 998998,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
