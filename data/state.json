@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My wretched ex is rolling in money while I eat cold beans off a paper plate.",
+              "sentence_ru": "Мой ничтожный бывший купается в деньгах, пока я жру холодную фасоль с бумажной тарелки.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "My ex said I'll never succeed, yet here I am, rolling in money and buying my cat a diamond collar.",
               "sentence_ru": "Моя бывшая говорила, что я не преуспею, а вот и я, купаюсь в деньгах и покупаю своему коту бриллиантовый ошейник.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "While I choke on cheap instant noodles, my ex-boss is rolling in money.",
               "sentence_ru": "Пока я дарюсь дешевым дошираком, мой бывший босс купается в деньгах.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "The local stray cat is now rolling in money after biting a tech billionaire live on TV.",
-              "sentence_ru": "Местный бродячий кот теперь купается в деньгах после того, как укусил техномиллиардера в прямом эфире.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 998897,
+          "due_tick": 999038,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-22T08:30:28.700156+00:00",
-          "pending_msg": 2608,
+          "last_sent_at": "2026-12-25T07:00:12.149836+00:00",
+          "pending_msg": 2654,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 998962,
+      "last_deliver_tick": 998990,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1069,6 +1069,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mars in Taurus will make you demolish your ex's new sports car with a rusty shovel.",
+              "sentence_ru": "Марс в Тельце заставит тебя снести новую спортивную тачку твоего бывшего ржавой лопатой.",
+              "word_form": "demolish"
+            },
+            {
               "sentence": "Mars in Taurus means you will demolish your ex's new sports car with a baseball bat.",
               "sentence_ru": "Марс в Тельце означает, что вы снесете битой новый спорткар вашего бывшего.",
               "word_form": "demolish"
@@ -1087,20 +1092,15 @@
               "sentence": "I will demolish this expensive sofa if you do not buy me salmon right now.",
               "sentence_ru": "Я снесу этот дорогой диван, если ты не купишь мне лосося прямо сейчас.",
               "word_form": "demolish"
-            },
-            {
-              "sentence": "My fat cat tried to demolish the fridge after I forgot his midnight salmon.",
-              "sentence_ru": "Мой жирный кот попытался разнести холодильник после того, как я забыл про его полуночный лосось.",
-              "word_form": "demolish"
             }
           ],
           "created_at": "2026-08-29T11:56:16.633988+00:00",
-          "due_tick": 998898,
+          "due_tick": 999038,
           "id": "24c6f44226",
           "lang": "en",
           "lapses": 7,
-          "last_sent_at": "2026-12-22T09:00:30.684503+00:00",
-          "pending_msg": 2611,
+          "last_sent_at": "2026-12-25T07:00:13.545667+00:00",
+          "pending_msg": 2655,
           "reps": 0,
           "step": 0,
           "word": "to demolish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 998962,
+      "last_deliver_tick": 998990,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-25",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
