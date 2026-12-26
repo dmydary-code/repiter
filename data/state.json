@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Her whispered insults slowly undermine my last shreds of sanity.",
+              "sentence_ru": "Её шёпотом брошенные оскорбления медленно подрывают мои последние крохи здравого смысла.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Neighbor Igor tries to undermine my balcony by secretly licking the concrete supports every night.",
               "sentence_ru": "Сосед Игорь пытается подрывать мой балкон, тайно облизывая бетонные опоры каждую ночь.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "Cats undermine my mental health by waking me up at 4 AM to stare at walls.",
               "sentence_ru": "Коты подрывают мое ментальное здоровье, будя меня в 4 утра, чтобы пялиться на стены.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "Neighbor Oleg keeps trying to undermine the foundation of our porch to steal our Wi-Fi router.",
-              "sentence_ru": "Сосед Олег продолжает подрывать фундамент нашего крыльца, чтобы украсть наш вайфай-роутер.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 998946,
+          "due_tick": 999087,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-23T09:00:21.541157+00:00",
-          "pending_msg": 2626,
+          "last_sent_at": "2026-12-26T07:30:07.734316+00:00",
+          "pending_msg": 2676,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999038,
+      "last_deliver_tick": 999039,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your expensive leather shoes are altogether ruined after I barfed in them.",
+              "sentence_ru": "Твои дорогие кожаные туфли совсем испорчены после того, как я в них блеванул.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "If we count your screw-ups, you've ruined the Q3 report altogether, Gary.",
               "sentence_ru": "Если посчитать твои косяки, ты полностью завалил отчет за третий квартал, Гэри.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "I deleted your nudes, your cat, and your memory altogether at 3 AM.",
               "sentence_ru": "Я удалил твои голые фото, твоего кота и саму память о тебе в три часа ночи.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "This weird sex-swing cost fifty bucks and my dignity altogether.",
-              "sentence_ru": "Эта странная секс-качель стоила пятьдесят баксов и моей гордости в придачу.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 998947,
+          "due_tick": 999087,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-23T09:30:20.675601+00:00",
-          "pending_msg": 2629,
+          "last_sent_at": "2026-12-26T07:30:11.454732+00:00",
+          "pending_msg": 2677,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999038,
+      "last_deliver_tick": 999039,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
