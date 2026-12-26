@@ -460,6 +460,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I set my heart on stealing the Mona Lisa, but ended up with a postcard.",
+              "sentence_ru": "Я страстно желал украсть Мону Лизу, но в итоге остался с открыткой.",
+              "word_form": "set my heart on"
+            },
+            {
               "sentence": "I set heart on this vibrator, but the seller sent me a dead hamster.",
               "sentence_ru": "Я страстно желал этот вибратор, но продавец прислал мне мертвого хомяка.",
               "word_form": "set heart on"
@@ -478,20 +483,15 @@
               "sentence": "You set your heart on that dead pigeon, but I flushed it down the toilet.",
               "sentence_ru": "Ты так страстно желала того дохлого голубя, но я смыл его в унитаз.",
               "word_form": "set your heart on"
-            },
-            {
-              "sentence": "Neighbor Oleg set heart on stealing my Wi-Fi router, but he will burn in hell.",
-              "sentence_ru": "Сосед Олег страстно возжелал украсть мой Wi-Fi роутер, но он сгорит в аду.",
-              "word_form": "set heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 998990,
+          "due_tick": 999092,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-24T07:00:27.484875+00:00",
-          "pending_msg": 2634,
+          "last_sent_at": "2026-12-26T10:00:14.083556+00:00",
+          "pending_msg": 2688,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999043,
+      "last_deliver_tick": 999044,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop trying to impose your weird vegan rules on the entire building chat!",
+              "sentence_ru": "Хватит пытаться навязывать свои странные веганские правила всему домовому чату!",
+              "word_form": "impose"
+            },
+            {
               "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
               "sentence_ru": "Я не хотел навязывать тебе свой новый крипто-культ в 3 часа ночи.",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "Do not impose your weird yoga cult on neighbors in the shared hallway.",
               "sentence_ru": "Не навязывайте свой странный йога-культ соседям в общем коридоре.",
               "word_form": "impose"
-            },
-            {
-              "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
-              "sentence_ru": "Я не хотел навязывать тебе свой новый криптокульт в 3 часа ночи.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 998991,
+          "due_tick": 999092,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-24T07:30:05.037394+00:00",
-          "pending_msg": 2637,
+          "last_sent_at": "2026-12-26T10:00:15.275935+00:00",
+          "pending_msg": 2689,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999043,
+      "last_deliver_tick": 999044,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
