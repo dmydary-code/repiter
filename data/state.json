@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This terrible cream seems to perpetuate my eternal suffering and disgusting wrinkles!",
+              "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и отвратительные морщины!",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Tomorrow you will blindly perpetuate your ex's terrible fashion choices through sheer spite.",
               "sentence_ru": "Завтра вы из чистого злорадства будете слепо увековечивать ужасный стиль одежды вашего бывшего.",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "Cats knock things off tables just to perpetuate pure chaos.",
               "sentence_ru": "Коты сбрасывают вещи со столов просто ради увековечения чистого хаоса.",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "This terrible cream seems to perpetuate my eternal suffering and disgusting wrinkles!",
-              "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и отвратительные морщины!",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 998991,
+          "due_tick": 999093,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-24T07:30:04.168982+00:00",
-          "pending_msg": 2636,
+          "last_sent_at": "2026-12-26T10:30:12.821539+00:00",
+          "pending_msg": 2690,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999044,
+      "last_deliver_tick": 999045,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1356,6 +1356,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that your ex will burst into flames tomorrow.",
+              "sentence_ru": "Я придерживаюсь мнения, что твой бывший завтра вспыхнет прямо на улице.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that these cursed dildos should be larger for such money.",
               "sentence_ru": "Я придерживаюсь мнения, что эти проклятые дилдо должны быть больше за такие деньги.",
               "word_form": "I hold the view that"
@@ -1374,20 +1379,15 @@
               "sentence": "I hold the view that pineapple on pizza is a crime against humanity.",
               "sentence_ru": "Я придерживаюсь мнения, что ананасы на пицце — это преступление против человечности.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that your new boyfriend looks like a depressed potato.",
-              "sentence_ru": "Я считаю, что твой новый парень выглядит как депрессивная картофелина.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 998992,
+          "due_tick": 999093,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-24T08:00:11.285992+00:00",
-          "pending_msg": 2639,
+          "last_sent_at": "2026-12-26T10:30:18.180790+00:00",
+          "pending_msg": 2691,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999044,
+      "last_deliver_tick": 999045,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
