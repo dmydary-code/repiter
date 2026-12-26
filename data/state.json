@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "A ghost will cry plaintively from your toilet bowl because your ex stole the plumber.",
+              "sentence_ru": "Призрак будет жалобно плакать из твоего унитаза, потому что твой бывший украл сантехника.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "Why are you looking at my new rich boyfriend so plaintively while eating trash?",
               "sentence_ru": "Чё ты так жалобно смотришь на моего нового богатого парня, пока жрёшь мусор?",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "Staring plaintively at the empty pizza box because my ex ate the last slice.",
               "sentence_ru": "Жалобно пялюсь на пустую коробку из-под пиццы, потому что мой бывший сожрал последний кусок.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "I stared at my last leftover pizza slice, weeping plaintively into the cold melted cheese.",
-              "sentence_ru": "Я тупо пялился на свой последний кусок пиццы, жалобно рыдая прямо в остывший плавленый сыр.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 998948,
+          "due_tick": 999089,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-23T10:00:11.367588+00:00",
-          "pending_msg": 2630,
+          "last_sent_at": "2026-12-26T08:30:21.464806+00:00",
+          "pending_msg": 2680,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999040,
+      "last_deliver_tick": 999041,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1602,6 +1602,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My cowardly brain will suddenly seize up the exact second I need to lie convincingly.",
+              "sentence_ru": "Мой трусливый мозг внезапно заклинит ровно в тот момент, когда мне нужно будет убедительно соврать.",
+              "word_form": "seize up"
+            },
+            {
               "sentence": "Robot dictator's knees suddenly seize up live on air while executing a clumsy breakdance.",
               "sentence_ru": "Колени робота-диктатора внезапно заклинило в прямом эфире во время исполнения неловкого брейк-данса.",
               "word_form": "seize up"
@@ -1620,20 +1625,15 @@
               "sentence": "If you don't feed me right now, my brain will seize up and I'll drop dead on this rug.",
               "sentence_ru": "Если ты не покормишь меня прямо сейчас, мой мозг заклинит и я подохну на этом ковре.",
               "word_form": "seize up"
-            },
-            {
-              "sentence": "My brain tends to seize up whenever the HOA president starts talking about new fees.",
-              "sentence_ru": "Мой мозг обычно заклинивает, когда председатель ТСЖ начинает говорить о новых сборах.",
-              "word_form": "seize up"
             }
           ],
           "created_at": "2026-08-29T12:05:26.408952+00:00",
-          "due_tick": 998949,
+          "due_tick": 999089,
           "id": "b7d191b063",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-23T10:30:15.397307+00:00",
-          "pending_msg": 2633,
+          "last_sent_at": "2026-12-26T08:30:22.672837+00:00",
+          "pending_msg": 2681,
           "reps": 0,
           "step": 0,
           "word": "to seize up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999040,
+      "last_deliver_tick": 999041,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
