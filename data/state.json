@@ -419,8 +419,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "Whenever I post a selfie, my ex instantly blocks his own WiFi.",
-              "sentence_ru": "Всякий раз, когда я выкладываю селфи, мой бывший моментально отключает свой вайфай.",
+              "sentence": "Whenever my ex cries, I charge her for emotional damage coaching.",
+              "sentence_ru": "Всякий раз, когда моя бывшая плачет, я выставляю ей счёт за коучинг по эмоциональному ущербу.",
               "word_form": "Whenever"
             },
             {
@@ -445,12 +445,12 @@
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 999090,
+          "due_tick": 999091,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-26T09:00:25.361984+00:00",
-          "pending_msg": 2682,
+          "last_sent_at": "2026-12-26T09:51:17.314936+00:00",
+          "pending_msg": 2686,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -459,11 +459,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "Karen set her heart on stealing my stapler, but I glued it to her forehead.",
-              "sentence_ru": "Карен твердо нацелилась украсть мой степлер, но я приклеил его к ее лбу.",
-              "word_form": "set her heart on"
-            },
             {
               "sentence": "I set heart on this vibrator, but the seller sent me a dead hamster.",
               "sentence_ru": "Я страстно желал этот вибратор, но продавец прислал мне мертвого хомяка.",
@@ -483,15 +478,20 @@
               "sentence": "You set your heart on that dead pigeon, but I flushed it down the toilet.",
               "sentence_ru": "Ты так страстно желала того дохлого голубя, но я смыл его в унитаз.",
               "word_form": "set your heart on"
+            },
+            {
+              "sentence": "Neighbor Oleg set heart on stealing my Wi-Fi router, but he will burn in hell.",
+              "sentence_ru": "Сосед Олег страстно возжелал украсть мой Wi-Fi роутер, но он сгорит в аду.",
+              "word_form": "set heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 999091,
+          "due_tick": 998990,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-26T09:30:04.052338+00:00",
-          "pending_msg": 2684,
+          "last_sent_at": "2026-12-24T07:00:27.484875+00:00",
+          "pending_msg": 2634,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -874,7 +874,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 6,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,8 +1643,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I had to ramp up production of my cursed voodoo dolls because demand is insane.",
-              "sentence_ru": "Мне пришлось нарастить производство проклятых кукол вуду, потому что спрос просто безумный.",
+              "sentence": "Aries, ramp up your chaos quota tomorrow or the universe will get bored.",
+              "sentence_ru": "Овны, завтра наращивайте свою норму хаоса, иначе вселенная заскучает.",
               "word_form": "ramp up"
             },
             {
@@ -1669,12 +1669,12 @@
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 999090,
+          "due_tick": 999091,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-26T09:00:26.575535+00:00",
-          "pending_msg": 2683,
+          "last_sent_at": "2026-12-26T09:51:21.185277+00:00",
+          "pending_msg": 2687,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1683,11 +1683,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "My cat tried to impose his sleeping schedule on my face at 3 AM.",
-              "sentence_ru": "Мой кот попытался навязать мне свой график сна прямо на моем лице в 3 часа ночи.",
-              "word_form": "impose"
-            },
             {
               "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
               "sentence_ru": "Я не хотел навязывать тебе свой новый крипто-культ в 3 часа ночи.",
@@ -1707,15 +1702,20 @@
               "sentence": "Do not impose your weird yoga cult on neighbors in the shared hallway.",
               "sentence_ru": "Не навязывайте свой странный йога-культ соседям в общем коридоре.",
               "word_form": "impose"
+            },
+            {
+              "sentence": "I didn't mean to impose my new crypto cult on you at 3 AM.",
+              "sentence_ru": "Я не хотел навязывать тебе свой новый криптокульт в 3 часа ночи.",
+              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 999091,
+          "due_tick": 998991,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-26T09:30:20.411270+00:00",
-          "pending_msg": 2685,
+          "last_sent_at": "2026-12-24T07:30:05.037394+00:00",
+          "pending_msg": 2637,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1729,7 +1729,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 6,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
