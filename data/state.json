@@ -747,6 +747,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "You are profoundly stupid if you think I will eat this dry kibble, human.",
+              "sentence_ru": "Ты глубоко тупа, если думаешь, что я буду есть этот сухой корм, кожаная.",
+              "word_form": "profoundly"
+            },
+            {
               "sentence": "I stared into the empty fridge, profoundly regretting my life choices.",
               "sentence_ru": "Я пялился в пустой холодильник, глубоко сожалея о своих жизненных выборах.",
               "word_form": "profoundly"
@@ -765,20 +770,15 @@
               "sentence": "A stray goat has profoundly insulted the president on live television.",
               "sentence_ru": "Бродячая коза глубоко оскорбила президента в прямом эфире.",
               "word_form": "profoundly"
-            },
-            {
-              "sentence": "I stared at my empty wine glass, profoundly regretting every life choice that led here.",
-              "sentence_ru": "Я таращился на пустой бокал из-под вина, глубоко жалея о каждом жизненном выборе, приведшем сюда.",
-              "word_form": "profoundly"
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 998992,
+          "due_tick": 999094,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-24T08:00:10.135922+00:00",
-          "pending_msg": 2638,
+          "last_sent_at": "2026-12-26T11:00:15.507820+00:00",
+          "pending_msg": 2692,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999045,
+      "last_deliver_tick": 999046,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Lost my dignity and a left shoe in the dark backstreets behind the night club.",
+              "sentence_ru": "Потерял достоинство и левый туфель в темных задворках за ночным клубом.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "HR had to chase Bob through the dark backstreets just to make him sign his NDA.",
               "sentence_ru": "Эйчару пришлось гоняться за Бобом по темным задворкам только для того, чтобы заставить его подписать онеразглашении.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "I ran through the bloody backstreets while my demons finally caught up with me.",
               "sentence_ru": "Я бежал через кровавые переулки, пока мои демоны наконец не настигли меня.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "Stop dumping your weird stolen furniture in our backstreets, degenerate neighbors!",
-              "sentence_ru": "Хватит сваливать свою странную краденую мебель в наших переулках, дегенеративные соседи!",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 998993,
+          "due_tick": 999094,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-24T08:30:19.141185+00:00",
-          "pending_msg": 2641,
+          "last_sent_at": "2026-12-26T11:00:18.685649+00:00",
+          "pending_msg": 2693,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999045,
+      "last_deliver_tick": 999046,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-26",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
