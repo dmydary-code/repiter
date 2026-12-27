@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "The angry witch did not mince words when the goblin served her cold toad soup.",
+              "sentence_ru": "Злая ведьма не стала церемониться в выражениях, когда гоблен подал ей холодный суп из жаб.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "The angry chef refused to mince words when the rat stole his last meatball.",
               "sentence_ru": "Злой шеф-повар отказался подбирать выражения, когда крыса украла его последнюю фрикадельку.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "Management will not mince words: stop throwing garbage out of the windows or we will glue your eyes shut.",
               "sentence_ru": "Руководство не будет церемониться в выражениях: прекратите кидать мусор из окон, или мы вам глаза заклеим.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "I won't mince words at 3 AM: your new boyfriend's face looks like a squashed potato.",
-              "sentence_ru": "Я не буду церемониться в выражениях в 3 ночи: лицо твоего нового парня похоже на ммятую картошку.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 998993,
+          "due_tick": 999134,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-24T08:30:14.731460+00:00",
-          "pending_msg": 2640,
+          "last_sent_at": "2026-12-27T07:00:23.229787+00:00",
+          "pending_msg": 2694,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999055,
+      "last_deliver_tick": 999086,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that I ate the entire wedding cake alone.",
+              "sentence_ru": "Трудно отрицать, что я в одиночку слопал весь свадебный торт.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that your ex will text you absolute garbage tomorrow.",
               "sentence_ru": "Трудно отрицать, что твой бывший напишет тебе абсолютную чушь завтра.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that I threw up in your expensive shoes.",
               "sentence_ru": "Трудно отрицать, что я наблевал в твои дорогие туфли.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that Satan makes the best iced coffee.",
-              "sentence_ru": "Трудно отрицать, что Сатана варит лучший кофе со льдом.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 998994,
+          "due_tick": 999134,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-24T09:00:23.767044+00:00",
-          "pending_msg": 2643,
+          "last_sent_at": "2026-12-27T07:00:24.635003+00:00",
+          "pending_msg": 2695,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999055,
+      "last_deliver_tick": 999086,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
