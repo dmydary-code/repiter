@@ -788,6 +788,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop throwing garbage at the entrance, even celebrity endorsement from Lady Gaga won't clean your mess!",
+              "sentence_ru": "Хватит бросать мусор у подъезда, даже рекламная поддержка от Леди Гаги не уберет ваш срач!",
+              "word_form": "celebrity endorsement"
+            },
+            {
               "sentence": "Satan's new deodorant brand skyrockets thanks to a shady celebrity endorsement from the Pope.",
               "sentence_ru": "Новый бренд дезодоранта Сатаны взлетает до небес благодаря сомнительной поддержке знаменитости от Папы Римского.",
               "word_form": "celebrity endorsement"
@@ -806,20 +811,15 @@
               "sentence": "Scorpio, your ex will ruin their career through a pathetic celebrity endorsement of cheap adult diapers.",
               "sentence_ru": "Скорпион, твой бывший разрушит карьеру жалким участием звезд в рекламе дешевых подгузников для взрослых.",
               "word_form": "celebrity endorsement"
-            },
-            {
-              "sentence": "Even my cat's mediocre litter box needs a celebrity endorsement to sell.",
-              "sentence_ru": "Даже посредственный лоток моего кота нуждается в поддержке знаменитости, чтобы продаваться.",
-              "word_form": "celebrity endorsement"
             }
           ],
           "created_at": "2026-10-15T21:52:19.675963+00:00",
-          "due_tick": 998997,
+          "due_tick": 999137,
           "id": "95a7fd961e",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-24T10:33:44.977630+00:00",
-          "pending_msg": 2650,
+          "last_sent_at": "2026-12-27T08:30:23.886011+00:00",
+          "pending_msg": 2700,
           "reps": 0,
           "step": 0,
           "word": "celebrity endorsement",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999088,
+      "last_deliver_tick": 999089,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Drug dealers seem to flourish in our lobby while the intercom is broken again.",
+              "sentence_ru": "Наркоторговцы, кажется, процветают в нашем вестибюле, пока домофон снова сломан.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "While our ceiling is leaking, drug dealers in apartment 48 continue to flourish.",
               "sentence_ru": "Пока у нас протекает потолок, наркоторговцы в 48-й квартире продолжают процветать.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "My ex said I would fail, yet here I flourish, bathing in expensive champagne and spite.",
               "sentence_ru": "Мой бывший говорил, что я потерплю неудачу, но вот я процветаю, купаясь в дорогом шампанском и злости.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "The feral cats continue to flourish in the garbage chute despite management's constant crying.",
-              "sentence_ru": "Дикие коты продолжают процветать в мусоропроводе, несмотря на постоянный плач администрации.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 998998,
+          "due_tick": 999137,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-24T11:00:26.764195+00:00",
-          "pending_msg": 2653,
+          "last_sent_at": "2026-12-27T08:30:32.420916+00:00",
+          "pending_msg": 2701,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999088,
+      "last_deliver_tick": 999089,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
