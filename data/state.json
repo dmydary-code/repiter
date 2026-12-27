@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My cat is rolling in money after selling his bathwater to simps online.",
+              "sentence_ru": "Мой кот купается в деньгах после продажи воды из своей ванны интернет-симпрам.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "My wretched ex is rolling in money while I eat cold beans off a paper plate.",
               "sentence_ru": "Мой ничтожный бывший купается в деньгах, пока я жру холодную фасоль с бумажной тарелки.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "My pet raccoon is rolling in money after robbing three local banks.",
               "sentence_ru": "Мой домашний енот купается в деньгах после ограбления трёх местных банков.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "While I choke on cheap instant noodles, my ex-boss is rolling in money.",
-              "sentence_ru": "Пока я дарюсь дешевым дошираком, мой бывший босс купается в деньгах.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 999038,
+          "due_tick": 999140,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-25T07:00:12.149836+00:00",
-          "pending_msg": 2654,
+          "last_sent_at": "2026-12-27T10:00:25.656912+00:00",
+          "pending_msg": 2704,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999091,
+      "last_deliver_tick": 999092,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me your cat is plotting a global domination coup right now.",
+              "sentence_ru": "Мне кажется, твой кот прямо сейчас планирует переворот для захвата мира.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me you are opening the wet food too slowly.",
               "sentence_ru": "Мне кажется, ты слишком медленно открываешь влажный корм.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me someone is stealing cabbages from the 4th floor balcony again.",
               "sentence_ru": "Мне кажется, кто-то снова ворует капусту с балкона четвёртого этажа.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me that my ex is crying into a bucket of KFC right now.",
-              "sentence_ru": "Мне кажется, что моя бывшая сейчас рыдает в ведро с KFC.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 999039,
+          "due_tick": 999140,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-25T07:30:20.855599+00:00",
-          "pending_msg": 2657,
+          "last_sent_at": "2026-12-27T10:00:27.818139+00:00",
+          "pending_msg": 2705,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999091,
+      "last_deliver_tick": 999092,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
