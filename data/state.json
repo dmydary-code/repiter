@@ -296,6 +296,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I had to encorage my talking hamster after it watched too many true crime podcasts.",
+              "sentence_ru": "Мне пришлось подбодрить своего говорящего хомяка после того, как он посмотрел слишком много подкастов про маньяков.",
+              "word_form": "encorage"
+            },
+            {
               "sentence": "My therapist tries to encorage my weird habit of hissing at delivery guys.",
               "sentence_ru": "Мой психотерапевт пытается поощрять мою странную привычку шипеть на доставщиков.",
               "word_form": "encorage"
@@ -314,20 +319,15 @@
               "sentence": "We encourage you to flush your weird goldfish down the toilet in complete silence.",
               "sentence_ru": "Мы призываем вас смывать ваших странных золотых рыбок в унитаз в полной тишине.",
               "word_form": "encourage"
-            },
-            {
-              "sentence": "I bought this whip to encourage my lazy husband to vacuum faster.",
-              "sentence_ru": "Я купила этот хлыст, чтобы поощрять моего ленивого мужа пылесосить быстрее.",
-              "word_form": "encourage"
             }
           ],
           "created_at": "2026-08-23T22:10:36.912540+00:00",
-          "due_tick": 999040,
+          "due_tick": 999142,
           "id": "c01e781570",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-25T08:00:26.949967+00:00",
-          "pending_msg": 2658,
+          "last_sent_at": "2026-12-27T11:00:03.016472+00:00",
+          "pending_msg": 2708,
           "reps": 0,
           "step": 0,
           "word": "encorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999093,
+      "last_deliver_tick": 999094,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Drinking iced coffee and chewing on fresh gossip like it's a gourmet brunch.",
+              "sentence_ru": "Пью айс-кофе и пережевываю свежие сплетни, как будто это изысканный бранч.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Local witch caught using neighbor's dark gossip to bake prophetic cupcakes.",
               "sentence_ru": "Местная ведьма попалась на использовании темных сплетен соседки для выпечки пророческих кексов.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "My rotting corpse will still be chewing on this juicy gossip.",
               "sentence_ru": "Мой гниющий труп всё ещё будет пережёвывать эти сочные сплетни.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "Alien queen drops hot gossip about the Pope while eating radioactive moss.",
-              "sentence_ru": "Королева инопланетян сливает горячие сплетни о Папе Римском, поедая радиоактивный мох.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 999041,
+          "due_tick": 999142,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-25T08:30:15.093091+00:00",
-          "pending_msg": 2661,
+          "last_sent_at": "2026-12-27T11:00:05.388136+00:00",
+          "pending_msg": 2709,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999093,
+      "last_deliver_tick": 999094,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
