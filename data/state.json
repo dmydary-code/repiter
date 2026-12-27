@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow you and a wild raccoon will hit it off instantly while robbing a bank.",
+              "sentence_ru": "Завтра ты и дикий енот сразу поладите во время ограбления банка.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "Neighbor Oleg and the stray pitbull hit it off immediately, so your cat is next.",
               "sentence_ru": "Сосед Олег и бродячий питбуль сразу нашли общий язык, так что ваш кот следующий.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "I told the new dog we’d hit it off, then I peed in his water bowl.",
               "sentence_ru": "Я сказал новой собаке, что мы быстро сойдемся, а потом насс*л в его миску с водой.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "My cat and the serial killer hiding in my closet totally hit it off.",
-              "sentence_ru": "Мой кот и серийный убийца, прячущийся в моем шкафу, сразу нашли общий язык.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 998995,
+          "due_tick": 999136,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-24T09:30:26.018781+00:00",
-          "pending_msg": 2644,
+          "last_sent_at": "2026-12-27T08:00:09.866923+00:00",
+          "pending_msg": 2698,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999087,
+      "last_deliver_tick": 999088,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop painting your front door in such drab gray colors, it looks like a depression clinic.",
+              "sentence_ru": "Хватит красить свою входную дверь в такие унылые серые цвета, она выглядит как клиника для депрессивных.",
+              "word_form": "drab"
+            },
+            {
               "sentence": "Your new curtains are so drab that even I want to barf on them.",
               "sentence_ru": "Твои новые шторы такие унылые, что даже мне хочется на них проблеваться.",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "My ex-boyfriend's personality was so drab that even the houseplants tried to commit suicide.",
               "sentence_ru": "Характер моего бывшего был настолько унылым, что даже комнатные растения попытались покончить с собой.",
               "word_form": "drab"
-            },
-            {
-              "sentence": "Your drab curtain color makes this entire entrance hall look like a morgue.",
-              "sentence_ru": "Цвет вашей унылой занавески заставляет весь этот подъезд выглядеть как морг.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 998997,
+          "due_tick": 999136,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-24T10:33:46.347937+00:00",
-          "pending_msg": 2651,
+          "last_sent_at": "2026-12-27T08:00:11.241105+00:00",
+          "pending_msg": 2699,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999087,
+      "last_deliver_tick": 999088,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
