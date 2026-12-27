@@ -91,6 +91,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My pet goblin looks slightly hungover after eating all my scented candles.",
+              "sentence_ru": "Мой домашний гоблин выглядит слегка с похмелья после того, как сожрал все мои ароматические свечи.",
+              "word_form": "slightly"
+            },
+            {
               "sentence": "Neighbor, your techno at 4 AM is slightly annoying, like a drill in my brain.",
               "sentence_ru": "Сосед, твое техно в 4 утра слегка раздражает, как дрель в моем мозгу.",
               "word_form": "slightly"
@@ -109,20 +114,15 @@
               "sentence": "I am slightly outside your window and I need my hoodie back right now.",
               "sentence_ru": "Я слегка за твоим окном, и мне срочно нужна моя толстовка.",
               "word_form": "slightly"
-            },
-            {
-              "sentence": "I am slightly outside your window and I need your Wi-Fi password.",
-              "sentence_ru": "Я слегка за твоим окном, и мне нужен пароль от твоего вайфая.",
-              "word_form": "slightly"
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 998994,
+          "due_tick": 999135,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-24T09:00:21.248624+00:00",
-          "pending_msg": 2642,
+          "last_sent_at": "2026-12-27T07:30:14.547486+00:00",
+          "pending_msg": 2696,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999086,
+      "last_deliver_tick": 999087,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Cyborg monkeys wire up the stolen nuclear reactor to a blender.",
+              "sentence_ru": "Киборги-обезьяны подключают украденный ядерный реактор к блендеру.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "Cyborg monkeys wire up the stolen nuclear reactor using chewing gum and pure rage.",
               "sentence_ru": "Кибернетические обезьяны подключают украденный ядерный реактор с помощью жвачки и чистой ярости.",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "Neighbors, if you wire up your illegal cannabis lab to the hallway socket again, I will shove these cables down your throat.",
               "sentence_ru": "Соседи, если вы снова подключите свою нелегальную нарколабораторию к розетке в коридоре, я засуну вам эти кабели в глотку.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "I tried to wire up my smart fridge, and now it orders whiskey instead of milk.",
-              "sentence_ru": "Я попытался подключить провода к своему умному холодильнику, и теперь он заказывает виски вместо молока.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 998995,
+          "due_tick": 999135,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-24T09:30:27.230946+00:00",
-          "pending_msg": 2645,
+          "last_sent_at": "2026-12-27T07:30:23.124213+00:00",
+          "pending_msg": 2697,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999086,
+      "last_deliver_tick": 999087,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-27",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
