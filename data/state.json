@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Our humble neighbor finally stopped playing death metal at 4 AM and died in silence.",
+              "sentence_ru": "Наш скромный сосед наконец-то перестал играть дэт-метал в 4 утра и сдох в тишине.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "Try to look at least a little humble while I fire you.",
               "sentence_ru": "Постарайся выглядеть хотя бы немного скромным, пока я тебя увольняю.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Even in his gold-plated Ferrari, billionaire Chad claims he is totally humble.",
               "sentence_ru": "Даже в своём позолоченном Ferrari миллиардер Чед утверждает, что он безумно скромный.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Even the local stray cat is too humble to sleep near apt. 42.",
-              "sentence_ru": "Даже местный бродячий кот слишком скромen, чтобы спать возле квартиры 42.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 999041,
+          "due_tick": 999182,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-25T08:30:13.702188+00:00",
-          "pending_msg": 2660,
+          "last_sent_at": "2026-12-28T07:00:06.421988+00:00",
+          "pending_msg": 2710,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999105,
+      "last_deliver_tick": 999134,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex had to emerge from the bushes right when I looked my absolute worst.",
+              "sentence_ru": "Моя бывшая обязана была вынырнуть из кустов именно тогда, когда я выглядел максимально отвратительно.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "If that weird naked guy tries to emerge from the elevator again, call the cops.",
               "sentence_ru": "Если этот странный голый чувак снова попытается вылезти из лифта, вызывайте полицию.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "My ex-boyfriend tends to emerge from the toaster whenever I make sad grilled cheese.",
               "sentence_ru": "Мой бывший парень имеет свойство вылезать из тостера каждый раз, когда я делаю грустные горячие бутерброды.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "I wait in the dark until my ugly secrets finally emerge from the shadows.",
-              "sentence_ru": "Я жду в темноте, пока мои уродливые секреты наконец не выплывут из теней.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 999042,
+          "due_tick": 999182,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-25T09:00:26.240365+00:00",
-          "pending_msg": 2663,
+          "last_sent_at": "2026-12-28T07:00:07.622948+00:00",
+          "pending_msg": 2711,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999105,
+      "last_deliver_tick": 999134,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
