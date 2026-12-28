@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mutant raccoons discorage local politicians from wearing bright neon suits.",
+              "sentence_ru": "Мутировавшие еноты отговаривают местных политиков носить яркие неоновые костюмы.",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "Your terrible cooking doesn't discourage me from stealing your salmon, human.",
               "sentence_ru": "Твоя ужасная стряпня не отбивает у меня охоту красть твой лосось, двуногая.",
               "word_form": "discourage"
@@ -273,20 +278,15 @@
               "sentence": "Please do not discorage our weird tenants from sacrificing pigeons in the elevator.",
               "sentence_ru": "Пожалуйста, не отговаривайте наших странных жильцов приносить в жертву голубей в лифте.",
               "word_form": "discorage"
-            },
-            {
-              "sentence": "My talking toaster tried to discorage me from eating its burnt toast.",
-              "sentence_ru": "Мой говорящий тостер пытался отговорить меня от поедания его подгорелого хлеба.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 999086,
+          "due_tick": 999189,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-26T07:00:04.059711+00:00",
-          "pending_msg": 2674,
+          "last_sent_at": "2026-12-28T10:30:18.887939+00:00",
+          "pending_msg": 2726,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999140,
+      "last_deliver_tick": 999141,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow your ex and their new partner will look altogether ridiculous in public.",
+              "sentence_ru": "Завтра твой бывший и их новый партнер будут выглядеть в обществе совершенно нелепо.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "Your expensive leather shoes are altogether ruined after I barfed in them.",
               "sentence_ru": "Твои дорогие кожаные туфли совсем испорчены после того, как я в них блеванул.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "Your terrible life choices are altogether hilarious, human.",
               "sentence_ru": "Твои ужасные жизненные выборы в целом уморительны, кожаный.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "I deleted your nudes, your cat, and your memory altogether at 3 AM.",
-              "sentence_ru": "Я удалил твои голые фото, твоего кота и саму память о тебе в три часа ночи.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 999087,
+          "due_tick": 999189,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-26T07:30:11.454732+00:00",
-          "pending_msg": 2677,
+          "last_sent_at": "2026-12-28T10:30:20.487919+00:00",
+          "pending_msg": 2727,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999140,
+      "last_deliver_tick": 999141,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
