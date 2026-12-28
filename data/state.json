@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I will devastate your favorite sofa unless you give me wet food right now, human.",
+              "sentence_ru": "Я разнесу твой любимый диван, если ты не дашь мне влажный корм прямо сейчас, кожаная.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "Your new designer curtains are going to devastate my inner peace, human.",
               "sentence_ru": "Твои новые дизайнерские шторы полностью опустошат мой внутренний покой, кожаная.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "Your wild cocaine parties will devastate this подъезд, so clean up your mess, scumbags.",
               "sentence_ru": "Ваши дикие кокаиновые тусовки опустошат этот подъезд, так что убирайте за собой мусор, ублюдки.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "My ex's new post about his happy life didn't just hurt me, it totally devastated my entire soul.",
-              "sentence_ru": "Новый пост моего бывшего о счастливой жизни не просто задел меня, он полностью опустошил мою душу.",
-              "word_form": "devastated"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 999045,
+          "due_tick": 999185,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-25T10:30:11.163005+00:00",
-          "pending_msg": 2670,
+          "last_sent_at": "2026-12-28T08:30:06.607644+00:00",
+          "pending_msg": 2716,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999136,
+      "last_deliver_tick": 999137,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, our new boss is a psycho who drinks glue.",
+              "sentence_ru": "В целом, наш новый босс — психопат, который пьет клей.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, this dildo vibrates so hard my neighbors thought it was an earthquake.",
               "sentence_ru": "В общем и целом, этот фаллоимитатор вибрирует так сильно, что соседи приняли его за землетрясение.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, our house chat is a circus, but yesterday you guys crossed all the lines.",
               "sentence_ru": "В общем и целом наш домовой чат — это цирк, но вчера вы, ребята, перешли все границы.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, Scorpio, tomorrow you will accidentally ruin an ex's wedding and feel great about it.",
-              "sentence_ru": "В целом, Скорпион, завтра ты случайно сорвешь свадьбу бывшего и будешь чувствовать себя великолепно.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 999046,
+          "due_tick": 999185,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-25T11:00:36.838979+00:00",
-          "pending_msg": 2673,
+          "last_sent_at": "2026-12-28T08:30:07.642533+00:00",
+          "pending_msg": 2717,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999136,
+      "last_deliver_tick": 999137,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
