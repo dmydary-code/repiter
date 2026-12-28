@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That cheeky cat stole my last sausage and winked at me.",
+              "sentence_ru": "Этот наглый кот украл мою последнюю сосиску и подмигнул мне.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "That cheeky cat stole my salmon sushi right off the kitchen counter again.",
               "sentence_ru": "Этот дерзкий кот снова спер мои суши с лососем прямо с кухонного стола.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "That cheeky neighbor stole my Wi-Fi password and now streams 4K porn all night.",
               "sentence_ru": "Этот наглый сосед украл мой пароль от вайфая и теперь качает порнуху в 4K всю ночь.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "That cheeky cat who keeps stealing sausages from flat 14 is wanted for armed robbery.",
-              "sentence_ru": "Тот наглый кот, который постоянно ворует сосиски из 14-й квартиры, разыскивается за вооруженный грабеж.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 999042,
+          "due_tick": 999183,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-25T09:00:22.932992+00:00",
-          "pending_msg": 2662,
+          "last_sent_at": "2026-12-28T07:30:06.720978+00:00",
+          "pending_msg": 2712,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999134,
+      "last_deliver_tick": 999135,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,6 +1192,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow brings a massive influx of angry exes crashing your stupid party.",
+              "sentence_ru": "Завтра ожидается огромный наплыв злых бывших, которые ворвутся на твою тупую вечеринку.",
+              "word_form": "influx"
+            },
+            {
               "sentence": "An influx of stray cats ruined my goth aesthetic.",
               "sentence_ru": "Наплыв бродячих котов испортил мою готическую эстетику.",
               "word_form": "influx"
@@ -1210,20 +1215,15 @@
               "sentence": "Massive influx of naked goblins paralyzed the central bank today.",
               "sentence_ru": "Массовый наплыв голых гоблинов парализовал сегодня центральный банк.",
               "word_form": "influx"
-            },
-            {
-              "sentence": "This sudden influx of annoying interns means I am officially hiding in the server room.",
-              "sentence_ru": "Этот внезапный наплыв бесячих стажеров означает, что я официально прячусь в серверной.",
-              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 999044,
+          "due_tick": 999183,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-25T10:02:19.921810+00:00",
-          "pending_msg": 2669,
+          "last_sent_at": "2026-12-28T07:30:09.322226+00:00",
+          "pending_msg": 2713,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999134,
+      "last_deliver_tick": 999135,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
