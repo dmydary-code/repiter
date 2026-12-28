@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop digging your disgusting potato holes in the front yard to undermine the neighbor's porch!",
+              "sentence_ru": "Хватит рыть свои отвратительные картофельные ямы во дворе, чтобы подкопаться под крыльцо соседа!",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Her whispered insults slowly undermine my last shreds of sanity.",
               "sentence_ru": "Её шёпотом брошенные оскорбления медленно подрывают мои последние крохи здравого смысла.",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "A jealous raccoon tried to undermine the mayor's podium with a tiny golden shovel.",
               "sentence_ru": "Ревнивый енот попытался подорвать трибуну мэра крошечной золотой лопатой.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "Cats undermine my mental health by waking me up at 4 AM to stare at walls.",
-              "sentence_ru": "Коты подрывают мое ментальное здоровье, будя меня в 4 утра, чтобы пялиться на стены.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 999087,
+          "due_tick": 999190,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-26T07:30:07.734316+00:00",
-          "pending_msg": 2676,
+          "last_sent_at": "2026-12-28T11:00:15.725053+00:00",
+          "pending_msg": 2728,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999141,
+      "last_deliver_tick": 999142,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "He had to adjust his cat's VR headset so the demon pigs looked realistic.",
+              "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы свиньи-демоны выглядели реалистично.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "Please adjust your screaming volume before entering the elevator, or wear a muzzle.",
               "sentence_ru": "Пожалуйста, отрегулируйте громкость своего орла перед входом в лифт или наденьте намордник.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "He had to adjust his cat's VR headset so the demon rabbit looked smaller.",
               "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы кролик-демон казался меньше.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "Human, adjust my heating bowl or I will puke into your favorite shoes.",
-              "sentence_ru": "Человек, настрой мою греющую миску, или я натошню в твои любимые туфли.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 999088,
+          "due_tick": 999190,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-26T08:00:16.557840+00:00",
-          "pending_msg": 2679,
+          "last_sent_at": "2026-12-28T11:00:25.082987+00:00",
+          "pending_msg": 2729,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999141,
+      "last_deliver_tick": 999142,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
