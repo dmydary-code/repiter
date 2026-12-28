@@ -214,8 +214,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I will devastate your favorite sofa unless you give me wet food right now, human.",
-              "sentence_ru": "Я разнесу твой любимый диван, если ты не дашь мне влажный корм прямо сейчас, кожаная.",
+              "sentence": "I will devastate your new boyfriend's entire Spotify playlist while you are asleep.",
+              "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в спотифае, пока ты спишь.",
               "word_form": "devastate"
             },
             {
@@ -240,12 +240,12 @@
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 999185,
+          "due_tick": 999187,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T08:30:06.607644+00:00",
-          "pending_msg": 2716,
+          "last_sent_at": "2026-12-28T09:49:27.222518+00:00",
+          "pending_msg": 2722,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -254,11 +254,6 @@
         {
           "archived": false,
           "cache": [
-            {
-              "sentence": "The tiny portions in this restaurant would discorage even a starving stray dog.",
-              "sentence_ru": "Такие крошечные порции в этом ресторане разочаровали бы даже голодную бродячую собаку.",
-              "word_form": "discorage"
-            },
             {
               "sentence": "Your terrible cooking doesn't discourage me from stealing your salmon, human.",
               "sentence_ru": "Твоя ужасная стряпня не отбивает у меня охоту красть твой лосось, двуногая.",
@@ -278,15 +273,20 @@
               "sentence": "Please do not discorage our weird tenants from sacrificing pigeons in the elevator.",
               "sentence_ru": "Пожалуйста, не отговаривайте наших странных жильцов приносить в жертву голубей в лифте.",
               "word_form": "discorage"
+            },
+            {
+              "sentence": "My talking toaster tried to discorage me from eating its burnt toast.",
+              "sentence_ru": "Мой говорящий тостер пытался отговорить меня от поедания его подгорелого хлеба.",
+              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 999187,
+          "due_tick": 999086,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T09:30:10.965915+00:00",
-          "pending_msg": 2720,
+          "last_sent_at": "2026-12-26T07:00:04.059711+00:00",
+          "pending_msg": 2674,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -665,11 +665,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I still think about the aforementioned mistake you made in bed, legend.",
-              "sentence_ru": "Я все еще думаю о вышеупомянутой ошибке, которую ты совершил в постели, легенда.",
-              "word_form": "aforementioned"
-            },
-            {
               "sentence": "The aforementioned garbage bag tore instantly, covering my cat in hot soup.",
               "sentence_ru": "Вышеназванный мусорный пакет порвался моментально, покрыв моего кота горячим супом.",
               "word_form": "aforementioned"
@@ -688,15 +683,20 @@
               "sentence": "I still think about the aforementioned mistake, unlike your new bald boyfriend.",
               "sentence_ru": "Я всё ещё думаю о вышеупомянутой ошибке, в отличие от твоего нового лысого бойфренда.",
               "word_form": "aforementioned"
+            },
+            {
+              "sentence": "The aforementioned raccoon was finally elected president after promising free garbage to all.",
+              "sentence_ru": "Вышеназванный енот наконец-то был избран президентом после обещания бесплатного мусора всем.",
+              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 999186,
+          "due_tick": 999046,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T09:00:05.612817+00:00",
-          "pending_msg": 2718,
+          "last_sent_at": "2026-12-25T11:00:26.285440+00:00",
+          "pending_msg": 2672,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -874,7 +874,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 6,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,8 +1274,8 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "By and large, our new boss is a psycho who drinks glue.",
-              "sentence_ru": "В целом, наш новый босс — психопат, который пьет клей.",
+              "sentence": "By and large, my cat’s life goal is to ruin my sleep and scream at walls.",
+              "sentence_ru": "В целом, жизненная цель моего кота — разрушить мой сон и орать на стены.",
               "word_form": "By and large"
             },
             {
@@ -1300,12 +1300,12 @@
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 999185,
+          "due_tick": 999187,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-28T08:30:07.642533+00:00",
-          "pending_msg": 2717,
+          "last_sent_at": "2026-12-28T09:49:42.406169+00:00",
+          "pending_msg": 2723,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1438,11 +1438,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "I'm inclined to think that my ex is crying into a pillow tonight.",
-              "sentence_ru": "Я склонен думать, что мой бывший сегодня рыдает в подушку.",
-              "word_form": "I'm inclined to think that"
-            },
-            {
               "sentence": "I'm inclined to think that my cat is plotting a coup against me.",
               "sentence_ru": "Я склонен думать, что мой кот замышляет против меня государственный переворот.",
               "word_form": "I'm inclined to think that"
@@ -1461,15 +1456,20 @@
               "sentence": "I'm inclined to think that your new boyfriend is just a potato in a wig.",
               "sentence_ru": "Я склонен думать, что твой новый парень — это просто картофелина в парике.",
               "word_form": "I'm inclined to think that"
+            },
+            {
+              "sentence": "I'm inclined to think that my sanity died right after my third divorce.",
+              "sentence_ru": "Я склонен думать, что мой рассудок сдох сразу после моего третьего развода.",
+              "word_form": "I'm inclined to think that"
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 999186,
+          "due_tick": 999086,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-28T09:00:06.566670+00:00",
-          "pending_msg": 2719,
+          "last_sent_at": "2026-12-26T07:00:05.517460+00:00",
+          "pending_msg": 2675,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1520,11 +1520,6 @@
           "archived": false,
           "cache": [
             {
-              "sentence": "Your insane techno parties are altogether driving me to commit a felony tonight.",
-              "sentence_ru": "Ваши безумные техно-вечеринки в целом доводят меня до совершения уголовщины сегодня ночью.",
-              "word_form": "altogether"
-            },
-            {
               "sentence": "Your expensive leather shoes are altogether ruined after I barfed in them.",
               "sentence_ru": "Твои дорогие кожаные туфли совсем испорчены после того, как я в них блеванул.",
               "word_form": "altogether"
@@ -1543,15 +1538,20 @@
               "sentence": "Your terrible life choices are altogether hilarious, human.",
               "sentence_ru": "Твои ужасные жизненные выборы в целом уморительны, кожаный.",
               "word_form": "altogether"
+            },
+            {
+              "sentence": "I deleted your nudes, your cat, and your memory altogether at 3 AM.",
+              "sentence_ru": "Я удалил твои голые фото, твоего кота и саму память о тебе в три часа ночи.",
+              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 999187,
+          "due_tick": 999087,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-28T09:30:15.714956+00:00",
-          "pending_msg": 2721,
+          "last_sent_at": "2026-12-26T07:30:11.454732+00:00",
+          "pending_msg": 2677,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1729,7 +1729,7 @@
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-28",
-      "sent_today": 6,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
