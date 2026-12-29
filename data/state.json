@@ -747,6 +747,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I was profoundly offended when these ugly boots didn't cure my depression.",
+              "sentence_ru": "Я был глубоко оскорблен, когда эти уродливые ботинки не вылечили мою депрессию.",
+              "word_form": "profoundly"
+            },
+            {
               "sentence": "You are profoundly stupid if you think I will eat this dry kibble, human.",
               "sentence_ru": "Ты глубоко тупа, если думаешь, что я буду есть этот сухой корм, кожаная.",
               "word_form": "profoundly"
@@ -765,20 +770,15 @@
               "sentence": "I stared profoundly into the fridge at 3 AM, realizing my life choices are trash.",
               "sentence_ru": "Я глубоко всмотрелся в холодильник в 3 часа ночи, осознавая, что мои жизненные выборы — мусор.",
               "word_form": "profoundly"
-            },
-            {
-              "sentence": "A stray goat has profoundly insulted the president on live television.",
-              "sentence_ru": "Бродячая коза глубоко оскорбила президента в прямом эфире.",
-              "word_form": "profoundly"
             }
           ],
           "created_at": "2026-09-28T13:28:56.647193+00:00",
-          "due_tick": 999094,
+          "due_tick": 999236,
           "id": "3679df0451",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-26T11:00:15.507820+00:00",
-          "pending_msg": 2692,
+          "last_sent_at": "2026-12-29T10:00:25.988810+00:00",
+          "pending_msg": 2740,
           "reps": 0,
           "step": 0,
           "word": "profoundly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999187,
+      "last_deliver_tick": 999188,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that my cat wears a tuxedo better than I do.",
+              "sentence_ru": "Трудно отрицать, что мой кот носит смокинг лучше, чем я.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that I ate the entire wedding cake alone.",
               "sentence_ru": "Трудно отрицать, что я в одиночку слопал весь свадебный торт.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that I ate the whole cake while crying.",
               "sentence_ru": "Трудно отрицать, что я сожрал весь торт, пока рыдал.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that I threw up in your expensive shoes.",
-              "sentence_ru": "Трудно отрицать, что я наблевал в твои дорогие туфли.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 999134,
+          "due_tick": 999236,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-27T07:00:24.635003+00:00",
-          "pending_msg": 2695,
+          "last_sent_at": "2026-12-29T10:00:27.030426+00:00",
+          "pending_msg": 2741,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999187,
+      "last_deliver_tick": 999188,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
