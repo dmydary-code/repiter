@@ -542,6 +542,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My stolen gnome and the neighbor's aggressive blender really hit it off at 3 AM.",
+              "sentence_ru": "Мой украденный гном и агрессивный блендер соседа реально сошлись в три часа ночи.",
+              "word_form": "hit it off"
+            },
+            {
               "sentence": "Tomorrow you and a wild raccoon will hit it off instantly while robbing a bank.",
               "sentence_ru": "Завтра ты и дикий енот сразу поладите во время ограбления банка.",
               "word_form": "hit it off"
@@ -560,20 +565,15 @@
               "sentence": "I and the new vacuum cleaner hit it off immediately, unlike your previous boyfriends.",
               "sentence_ru": "Я и новый пылесос сразу подружились, в отличие от твоих предыдущих бойфрендов.",
               "word_form": "hit it off"
-            },
-            {
-              "sentence": "I told the new dog we’d hit it off, then I peed in his water bowl.",
-              "sentence_ru": "Я сказал новой собаке, что мы быстро сойдемся, а потом насс*л в его миску с водой.",
-              "word_form": "hit it off"
             }
           ],
           "created_at": "2026-08-30T18:31:17.602286+00:00",
-          "due_tick": 999136,
+          "due_tick": 999239,
           "id": "2318b21371",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-27T08:00:09.866923+00:00",
-          "pending_msg": 2698,
+          "last_sent_at": "2026-12-29T11:30:12.794862+00:00",
+          "pending_msg": 2746,
           "reps": 0,
           "step": 0,
           "word": "hit it off",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999190,
+      "last_deliver_tick": 999191,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex's new relationship started to flourish right after she found my hidden crypto wallet.",
+              "sentence_ru": "Новые отношения моей бывшей начали процветать сразу после того, как она нашла мой скрытый криптокошелек.",
+              "word_form": "to flourish"
+            },
+            {
               "sentence": "Drug dealers seem to flourish in our lobby while the intercom is broken again.",
               "sentence_ru": "Наркоторговцы, кажется, процветают в нашем вестибюле, пока домофон снова сломан.",
               "word_form": "flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "Drug dealers flourish in this entryway, so clean your syringes before leaving.",
               "sentence_ru": "Наркоторговцы процветают в этом подъезде, так что убирайте свои шприцы перед выходом.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "My ex said I would fail, yet here I flourish, bathing in expensive champagne and spite.",
-              "sentence_ru": "Мой бывший говорил, что я потерплю неудачу, но вот я процветаю, купаясь в дорогом шампанском и злости.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 999137,
+          "due_tick": 999239,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-27T08:30:32.420916+00:00",
-          "pending_msg": 2701,
+          "last_sent_at": "2026-12-29T11:30:13.811853+00:00",
+          "pending_msg": 2747,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999190,
+      "last_deliver_tick": 999191,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
