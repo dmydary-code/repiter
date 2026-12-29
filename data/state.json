@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Neighbor from 42 keeps crying plaintively into the group chat about my bass at 3 AM.",
+              "sentence_ru": "Сосед из 42-й продолжает жалобно ныть в чате про мой бас в 3 часа ночи.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "A ghost will cry plaintively from your toilet bowl because your ex stole the plumber.",
               "sentence_ru": "Призрак будет жалобно плакать из твоего унитаза, потому что твой бывший украл сантехника.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "Staring plaintively at my empty wine glass, praying for a sugar daddy to appear.",
               "sentence_ru": "Жалобно уставившись на мой пустой бокал вина, молясь о появлении папика.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Staring plaintively at the empty pizza box because my ex ate the last slice.",
-              "sentence_ru": "Жалобно пялюсь на пустую коробку из-под пиццы, потому что мой бывший сожрал последний кусок.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 999089,
+          "due_tick": 999230,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-26T08:30:21.464806+00:00",
-          "pending_msg": 2680,
+          "last_sent_at": "2026-12-29T07:00:11.392755+00:00",
+          "pending_msg": 2732,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999150,
+      "last_deliver_tick": 999182,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,6 +1643,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "We need to ramp up productivity, or the boss will feed us to his chinchillas.",
+              "sentence_ru": "Нам нужно нарастить производительность, иначе босс скормит нас своим шиншиллам.",
+              "word_form": "ramp up"
+            },
+            {
               "sentence": "Aries, ramp up your chaos quota tomorrow or the universe will get bored.",
               "sentence_ru": "Овны, завтра наращивайте свою норму хаоса, иначе вселенная заскучает.",
               "word_form": "ramp up"
@@ -1661,20 +1666,15 @@
               "sentence": "Bro had to ramp up his caffeine intake just to survive Monday morning.",
               "sentence_ru": "Чел был вынужден нарастить дозу кофеина, просто чтобы выжить в понедельник утром.",
               "word_form": "ramp up"
-            },
-            {
-              "sentence": "If you keep peeing in the elevator, we will ramp up camera surveillance and stream it live.",
-              "sentence_ru": "Если вы продолжите ссать в лифте, мы усилим видеонаблюдение и запустим прямую трансляцию.",
-              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 999091,
+          "due_tick": 999230,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-26T09:51:21.185277+00:00",
-          "pending_msg": 2687,
+          "last_sent_at": "2026-12-29T07:00:15.170560+00:00",
+          "pending_msg": 2733,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999150,
+      "last_deliver_tick": 999182,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
