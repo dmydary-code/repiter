@@ -91,6 +91,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Attention! The lift is slightly haunted, so please tip the ghost with snacks.",
+              "sentence_ru": "Внимание! Лифт слегка с привидением, поэтому, пожалуйста, давайте призраку чаевые в виде закусок.",
+              "word_form": "slightly"
+            },
+            {
               "sentence": "My pet goblin looks slightly hungover after eating all my scented candles.",
               "sentence_ru": "Мой домашний гоблин выглядит слегка с похмелья после того, как сожрал все мои ароматические свечи.",
               "word_form": "slightly"
@@ -109,20 +114,15 @@
               "sentence": "Feeling slightly dead inside while smiling for my ex's new wedding.",
               "sentence_ru": "Чувствую себя слегка мертвым внутри, улыбаясь на новой свадьбе моего бывшего.",
               "word_form": "slightly"
-            },
-            {
-              "sentence": "I am slightly outside your window and I need my hoodie back right now.",
-              "sentence_ru": "Я слегка за твоим окном, и мне срочно нужна моя толстовка.",
-              "word_form": "slightly"
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 999135,
+          "due_tick": 999238,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-27T07:30:14.547486+00:00",
-          "pending_msg": 2696,
+          "last_sent_at": "2026-12-29T11:00:04.736565+00:00",
+          "pending_msg": 2744,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999189,
+      "last_deliver_tick": 999190,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your soul is just as drab as this beige cubicle, Kevin.",
+              "sentence_ru": "Твоя душа такая же унылая, как этот бежевый опенспейс, Кевин.",
+              "word_form": "drab"
+            },
+            {
               "sentence": "Stop painting your front door in such drab gray colors, it looks like a depression clinic.",
               "sentence_ru": "Хватит красить свою входную дверь в такие унылые серые цвета, она выглядит как клиника для депрессивных.",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "My ex's personality was so drab that even the houseplants decided to dry up and die.",
               "sentence_ru": "Характер моего бывшего был настолько унылым, что даже комнатные растения решили засохнуть и умереть.",
               "word_form": "drab"
-            },
-            {
-              "sentence": "My ex-boyfriend's personality was so drab that even the houseplants tried to commit suicide.",
-              "sentence_ru": "Характер моего бывшего был настолько унылым, что даже комнатные растения попытались покончить с собой.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 999136,
+          "due_tick": 999238,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-27T08:00:11.241105+00:00",
-          "pending_msg": 2699,
+          "last_sent_at": "2026-12-29T11:00:06.060441+00:00",
+          "pending_msg": 2745,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999189,
+      "last_deliver_tick": 999190,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
