@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Don't mince words, human, just admit my food bowl is empty and you're pathetic.",
+              "sentence_ru": "Не церемонись, человек, просто признай, что моя миска пуста и ты ничтожен.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "The angry witch did not mince words when the goblin served her cold toad soup.",
               "sentence_ru": "Злая ведьма не стала церемониться в выражениях, когда гоблен подал ей холодный суп из жаб.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "Boss doesn't mince words when he fires interns over Slack.",
               "sentence_ru": "Босс не церемонится в выражениях, когда увольняет стажеров через Slack.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "Management will not mince words: stop throwing garbage out of the windows or we will glue your eyes shut.",
-              "sentence_ru": "Руководство не будет церемониться в выражениях: прекратите кидать мусор из окон, или мы вам глаза заклеим.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 999134,
+          "due_tick": 999237,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-27T07:00:23.229787+00:00",
-          "pending_msg": 2694,
+          "last_sent_at": "2026-12-29T10:30:03.106045+00:00",
+          "pending_msg": 2742,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999188,
+      "last_deliver_tick": 999189,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1561,6 +1561,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I tried to wire up my smart toaster, and now it speaks fluent Satanic.",
+              "sentence_ru": "Я попытался подключить свой умный тостер, и теперь он свободно говорит на сатанинском.",
+              "word_form": "wire up"
+            },
+            {
               "sentence": "Cyborg monkeys wire up the stolen nuclear reactor to a blender.",
               "sentence_ru": "Киборги-обезьяны подключают украденный ядерный реактор к блендеру.",
               "word_form": "wire up"
@@ -1579,20 +1584,15 @@
               "sentence": "Tomorrow you will wire up your annoying cat to a toaster for pure chaos.",
               "sentence_ru": "Завтра ты подключишь проводами своего надоедливого кота к тостеру ради чистого хаоса.",
               "word_form": "wire up"
-            },
-            {
-              "sentence": "Neighbors, if you wire up your illegal cannabis lab to the hallway socket again, I will shove these cables down your throat.",
-              "sentence_ru": "Соседи, если вы снова подключите свою нелегальную нарколабораторию к розетке в коридоре, я засуну вам эти кабели в глотку.",
-              "word_form": "wire up"
             }
           ],
           "created_at": "2026-08-29T12:05:24.590113+00:00",
-          "due_tick": 999135,
+          "due_tick": 999237,
           "id": "a4fcb2ea78",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-27T07:30:23.124213+00:00",
-          "pending_msg": 2697,
+          "last_sent_at": "2026-12-29T10:30:04.245602+00:00",
+          "pending_msg": 2743,
           "reps": 5,
           "step": 5,
           "word": "wire up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999188,
+      "last_deliver_tick": 999189,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
