@@ -711,6 +711,11 @@
               "word_form": "perpetuate"
             },
             {
+              "sentence": "This terrible cream seems to perpetuate my eternal suffering and disgusting wrinkles!",
+              "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и отвратительные морщины!",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "Tomorrow you will blindly perpetuate your ex's terrible fashion choices through sheer spite.",
               "sentence_ru": "Завтра вы из чистого злорадства будете слепо увековечивать ужасный стиль одежды вашего бывшего.",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "Posting selfies to perpetuate the delusion that I have my life together.",
               "sentence_ru": "Выкладываю селфи, чтобы увековечить иллюзию того, что моя жизнь под контролем.",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "Cats knock things off tables just to perpetuate pure chaos.",
-              "sentence_ru": "Коты сбрасывают вещи со столов просто ради увековечения чистого хаоса.",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 999093,
+          "due_tick": 999235,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-26T10:30:12.821539+00:00",
-          "pending_msg": 2690,
+          "last_sent_at": "2026-12-29T09:59:06.232930+00:00",
+          "pending_msg": 2738,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999184,
+      "last_deliver_tick": 999187,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Bro, my ex lives in the darkest backstreets where even Google Maps cries for help.",
+              "sentence_ru": "Брат, моя бывшая живет в таких темных трущобах, где даже Гугл Карты плачут о помощи.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "Lost my dignity and a left shoe in the dark backstreets behind the night club.",
               "sentence_ru": "Потерял достоинство и левый туфель в темных задворках за ночным клубом.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "Lost cats and suspicious addicts only gather in these dark backstreets after midnight.",
               "sentence_ru": "Потерянные коты и подозрительные наркоманы собираются в этих темных переулках только после полуночи.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "I ran through the bloody backstreets while my demons finally caught up with me.",
-              "sentence_ru": "Я бежал через кровавые переулки, пока мои демоны наконец не настигли меня.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 999094,
+          "due_tick": 999235,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-26T11:00:18.685649+00:00",
-          "pending_msg": 2693,
+          "last_sent_at": "2026-12-29T09:59:07.533047+00:00",
+          "pending_msg": 2739,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999184,
+      "last_deliver_tick": 999187,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-29",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
