@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Who threw a toxic chemical compound into the kids' sandbox in our yard?",
+              "sentence_ru": "Кто бросил токсичное химическое вещество в детскую песочницу в нашем дворе?",
+              "word_form": "compound"
+            },
+            {
               "sentence": "Your terrible breath in this small meeting room does not compound my respect for you.",
               "sentence_ru": "Твой ужасный запах изо рта в этой тесной переговорке никак не прибавляет мне уважения к тебе.",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "Don't compound your mistakes by texting me back at this ungodly hour.",
               "sentence_ru": "Не усугубляй свои ошибки, отвечая мне на смс в этот нечестивый час.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "Do not throw your dead goldfish into the building compound, idiots!",
-              "sentence_ru": "Не бросайте своих дохлых золотых рыбок на территорию жилого комплекса, идиоты!",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 999184,
+          "due_tick": 999285,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T08:00:08.455759+00:00",
-          "pending_msg": 2714,
+          "last_sent_at": "2026-12-30T10:30:08.748893+00:00",
+          "pending_msg": 2762,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999236,
+      "last_deliver_tick": 999237,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, mutant raccoons now control the entire subway system.",
+              "sentence_ru": "В целом, мутировавшие еноты теперь контролируют всю систему метрополитена.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, my cat’s life goal is to ruin my sleep and scream at walls.",
               "sentence_ru": "В целом, жизненная цель моего кота — разрушить мой сон и орать на стены.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, my life is just a circus burning to the ground.",
               "sentence_ru": "В общем и целом, моя жизнь — это просто цирк, который горит дотла.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, our house chat is a circus, but yesterday you guys crossed all the lines.",
-              "sentence_ru": "В общем и целом наш домовой чат — это цирк, но вчера вы, ребята, перешли все границы.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 999187,
+          "due_tick": 999285,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-28T09:49:42.406169+00:00",
-          "pending_msg": 2723,
+          "last_sent_at": "2026-12-30T10:30:20.052244+00:00",
+          "pending_msg": 2763,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999236,
+      "last_deliver_tick": 999237,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
