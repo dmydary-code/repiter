@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That acquired taste for expensive caviar completely ruined my broke student budget.",
+              "sentence_ru": "Эта приобретенная тяга к дорогой икре окончательно уничтожила мой студенческий бюджет нищеброда.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "My love for expensive caviar is an acquired taste, human.",
               "sentence_ru": "Моя любовь к дорогой икре — это приобретенный вкус, кожаная.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "I have acquired a new addiction to ignoring your late-night drunk texts forever.",
               "sentence_ru": "Я приобрел новую зависимость — вечно игнорировать твои пьяные ночные смски.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "That expensive leather sofa is my newly acquired scratching post, human.",
-              "sentence_ru": "Этот дорогой кожаный диван — моя новоприобретенная когтеточка, двуногая.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 999141,
+          "due_tick": 999281,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-27T10:30:14.961171+00:00",
-          "pending_msg": 2706,
+          "last_sent_at": "2026-12-30T08:30:27.286803+00:00",
+          "pending_msg": 2754,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999232,
+      "last_deliver_tick": 999233,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "This face cream didn't smooth my wrinkles, but reading the local gossip was worth every penny.",
+              "sentence_ru": "Этот крем для лица не разгласил мои морщины, но чтение местных сплетен стоило каждой копейки.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "Drinking iced coffee and chewing on fresh gossip like it's a gourmet brunch.",
               "sentence_ru": "Пью айс-кофе и пережевываю свежие сплетни, как будто это изысканный бранч.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Stop discussing my divorce on the stairs, your gossip is boring and smells like garbage.",
               "sentence_ru": "Хватит обсуждать мой развод на лестнице, ваши сплетни скучны и воняют мусором.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "My rotting corpse will still be chewing on this juicy gossip.",
-              "sentence_ru": "Мой гниющий труп всё ещё будет пережёвывать эти сочные сплетни.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 999142,
+          "due_tick": 999281,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-27T11:00:05.388136+00:00",
-          "pending_msg": 2709,
+          "last_sent_at": "2026-12-30T08:30:39.008065+00:00",
+          "pending_msg": 2755,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999232,
+      "last_deliver_tick": 999233,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
