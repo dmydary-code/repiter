@@ -583,6 +583,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Human, if you ever lifts a finger in the house, I might stop plotting your murder.",
+              "sentence_ru": "Человек, если ты хоть раз ударишь палец о палец по дому, я могу перестать планировать твое убийство.",
+              "word_form": "lifts a finger in the house"
+            },
+            {
               "sentence": "My lazy roommate never lifts a finger in the house, even when the trash talks back.",
               "sentence_ru": "Мой ленивый сосед по комнате никогда не ударяет палец о палец по дому, даже когда мусор начинает огрызаться.",
               "word_form": "lifts a finger in the house"
@@ -601,20 +606,15 @@
               "sentence": "A lazy husband never lifts a finger in the house, so his wife summons a demonic vacuum cleaner.",
               "sentence_ru": "Ленивый муж никогда не ударяет палец о палец по дому, поэтому жена вызывает демонический пылесос.",
               "word_form": "lifts a finger in the house"
-            },
-            {
-              "sentence": "If Greg lifts a finger in the house, the apocalypse is definitely upon us.",
-              "sentence_ru": "Если Грег ударит палец о палец дома, апокалипсис точно наступил.",
-              "word_form": "lifts a finger in the house"
             }
           ],
           "created_at": "2026-08-30T18:34:08.277035+00:00",
-          "due_tick": 999139,
+          "due_tick": 999279,
           "id": "4063be8339",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-27T09:48:53.128069+00:00",
-          "pending_msg": 2702,
+          "last_sent_at": "2026-12-30T07:30:28.592124+00:00",
+          "pending_msg": 2750,
           "reps": 0,
           "step": 0,
           "word": "lifts a finger in the house",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999230,
+      "last_deliver_tick": 999231,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1397,6 +1397,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It seems to me that your cat is plotting a bloody coup again.",
+              "sentence_ru": "Мне кажется, что твой кот снова замышляет кровавый переворот.",
+              "word_form": "It seems to me"
+            },
+            {
               "sentence": "It seems to me your cat is plotting a global domination coup right now.",
               "sentence_ru": "Мне кажется, твой кот прямо сейчас планирует переворот для захвата мира.",
               "word_form": "It seems to me"
@@ -1415,20 +1420,15 @@
               "sentence": "It seems to me your new boyfriend's face was made by a blind welder.",
               "sentence_ru": "Мне кажется, лицо твоего нового бойфренда собрал слепой сварщик.",
               "word_form": "It seems to me"
-            },
-            {
-              "sentence": "It seems to me someone is stealing cabbages from the 4th floor balcony again.",
-              "sentence_ru": "Мне кажется, кто-то снова ворует капусту с балкона четвёртого этажа.",
-              "word_form": "It seems to me"
             }
           ],
           "created_at": "2026-08-29T12:02:32.650513+00:00",
-          "due_tick": 999140,
+          "due_tick": 999279,
           "id": "e9cb907104",
           "lang": "en",
           "lapses": 3,
-          "last_sent_at": "2026-12-27T10:00:27.818139+00:00",
-          "pending_msg": 2705,
+          "last_sent_at": "2026-12-30T07:30:38.084402+00:00",
+          "pending_msg": 2751,
           "reps": 1,
           "step": 0,
           "word": "it seems to me",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999230,
+      "last_deliver_tick": 999231,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
