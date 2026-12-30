@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I am rolling in money, yet my soul remains a cold, empty dumpster.",
+              "sentence_ru": "Я купаюсь в деньгах, но моя душа остается холодным пустые мусорным контейнером.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "My cat is rolling in money after selling his bathwater to simps online.",
               "sentence_ru": "Мой кот купается в деньгах после продажи воды из своей ванны интернет-симпрам.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "Our neighbor who is rolling in money still steals toilet paper from the lobby.",
               "sentence_ru": "Наш сосед, который купается в деньгах, всё равно ворует туалетную бумагу из холла.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "My pet raccoon is rolling in money after robbing three local banks.",
-              "sentence_ru": "Мой домашний енот купается в деньгах после ограбления трёх местных банков.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 999140,
+          "due_tick": 999280,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-27T10:00:25.656912+00:00",
-          "pending_msg": 2704,
+          "last_sent_at": "2026-12-30T08:00:18.733630+00:00",
+          "pending_msg": 2752,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999231,
+      "last_deliver_tick": 999232,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1110,6 +1110,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow you will undergo a brutal exorcism after eating that sketchy street taco.",
+              "sentence_ru": "Завтра ты подвергнешься жестокому экзорцизму после того сомнительного уличного тако.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "Mutant politician had to undergo cosmetic surgery after losing a face-off with a blender.",
               "sentence_ru": "Политику-мутанту пришлось перенести пластическую операцию после битвы с блендером.",
               "word_form": "undergo"
@@ -1128,20 +1133,15 @@
               "sentence": "Tomorrow you will undergo a brutal plastic surgery because Saturn is sick of your ugly face.",
               "sentence_ru": "Завтра ты подвергнешься жестокой пластической операции, потому что Сатурн устал от твоего уродливого лица.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "Tomorrow you will undergo a brutal exorcism after eating that sketchy street tacos.",
-              "sentence_ru": "Завтра тебе предстоить перенести жесткий экзорцизм после съеденного сомнительного уличного тако.",
-              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 999141,
+          "due_tick": 999280,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-27T10:30:17.771177+00:00",
-          "pending_msg": 2707,
+          "last_sent_at": "2026-12-30T08:00:22.804856+00:00",
+          "pending_msg": 2753,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999231,
+      "last_deliver_tick": 999232,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
