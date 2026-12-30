@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I used to be a toxic narcissist, but losing you made me so humble I could cry.",
+              "sentence_ru": "Раньше я был токсичным нарциссом, но потеря сделал меня настолько скромным, что хоть плачь.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "Our humble neighbor finally stopped playing death metal at 4 AM and died in silence.",
               "sentence_ru": "Наш скромный сосед наконец-то перестал играть дэт-метал в 4 утра и сдох в тишине.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Even in his humble sweatpants, the HOA president acts like he owns the entire block.",
               "sentence_ru": "Даже в своих скромных трениках председатель ТСЖ ведет себя так, будто владеет всем кварталом.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Even in his gold-plated Ferrari, billionaire Chad claims he is totally humble.",
-              "sentence_ru": "Даже в своём позолоченном Ferrari миллиардер Чед утверждает, что он безумно скромный.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 999182,
+          "due_tick": 999283,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T07:00:06.421988+00:00",
-          "pending_msg": 2710,
+          "last_sent_at": "2026-12-30T09:30:24.415387+00:00",
+          "pending_msg": 2758,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999234,
+      "last_deliver_tick": 999235,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,6 +1192,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "An unexpected influx of aggressive badgers ruined our polite tea party.",
+              "sentence_ru": "Неожиданный наплыв агрессивных барсуков испортил наше вежливое чаепитие.",
+              "word_form": "influx"
+            },
+            {
               "sentence": "Tomorrow brings a massive influx of angry exes crashing your stupid party.",
               "sentence_ru": "Завтра ожидается огромный наплыв злых бывших, которые ворвутся на твою тупую вечеринку.",
               "word_form": "influx"
@@ -1210,20 +1215,15 @@
               "sentence": "An unexpected influx of angry badgers ruined our underground poker night.",
               "sentence_ru": "Неожиданный наплыв злых барсуков сорвал наш подпольный покер.",
               "word_form": "influx"
-            },
-            {
-              "sentence": "Massive influx of naked goblins paralyzed the central bank today.",
-              "sentence_ru": "Массовый наплыв голых гоблинов парализовал сегодня центральный банк.",
-              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 999183,
+          "due_tick": 999283,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-28T07:30:09.322226+00:00",
-          "pending_msg": 2713,
+          "last_sent_at": "2026-12-30T09:30:25.632947+00:00",
+          "pending_msg": 2759,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999234,
+      "last_deliver_tick": 999235,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
