@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That was a very cheeky move, stealing my salmon while I glared at you.",
+              "sentence_ru": "Это был очень дерзкий ход — украсть мой лосось, пока я сверлил тебя взглядом.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "That cheeky cat stole my last sausage and winked at me.",
               "sentence_ru": "Этот наглый кот украл мою последнюю сосиску и подмигнул мне.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "That cheeky raccoon stole my sandwich and winked at me.",
               "sentence_ru": "Этот наглый енот украл мой бутерброд и подмигнул мне.",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "That cheeky neighbor stole my Wi-Fi password and now streams 4K porn all night.",
-              "sentence_ru": "Этот наглый сосед украл мой пароль от вайфая и теперь качает порнуху в 4K всю ночь.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 999183,
+          "due_tick": 999284,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T07:30:06.720978+00:00",
-          "pending_msg": 2712,
+          "last_sent_at": "2026-12-30T10:00:19.199651+00:00",
+          "pending_msg": 2760,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999235,
+      "last_deliver_tick": 999236,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1233,6 +1233,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Some psycho now and then drills my walls at 3 AM to wake the dead.",
+              "sentence_ru": "Какой-то психопат время от времени сверлит мои стены в 3 часа ночи, чтобы разбудить мертвецов.",
+              "word_form": "now and then"
+            },
+            {
               "sentence": "I use this vibrator now and then when my husband pretends he has a headache.",
               "sentence_ru": "Я использую этот вибратор время от времени, когда мой муж притворяется, что у него болит голова.",
               "word_form": "now and then"
@@ -1251,20 +1256,15 @@
               "sentence": "I still think about your weird toe fungus now and then.",
               "sentence_ru": "Я всё еще вспоминаю твой странный грибок на ногце время от времени.",
               "word_form": "now and then"
-            },
-            {
-              "sentence": "I buy cheap vibrators here now and then, and they surprisingly survive my wild weekend parties.",
-              "sentence_ru": "Я покупаю здесь дешевые вибраторы время от времени, и они удивительно выживают после моих диких выходных.",
-              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 999184,
+          "due_tick": 999284,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-28T08:00:09.398465+00:00",
-          "pending_msg": 2715,
+          "last_sent_at": "2026-12-30T10:00:20.797624+00:00",
+          "pending_msg": 2761,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999235,
+      "last_deliver_tick": 999236,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
