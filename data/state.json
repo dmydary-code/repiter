@@ -296,6 +296,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop to encourage the neighbor's barking dog with raw meat at 3 AM!",
+              "sentence_ru": "Хватит поощрять лающую собаку соседа сырым мясом в 3 часа ночи!",
+              "word_form": "encourage"
+            },
+            {
               "sentence": "I had to encorage my talking hamster after it watched too many true crime podcasts.",
               "sentence_ru": "Мне пришлось подбодрить своего говорящего хомяка после того, как он посмотрел слишком много подкастов про маньяков.",
               "word_form": "encorage"
@@ -314,20 +319,15 @@
               "sentence": "My ex tried to encorage my new therapist to prescribe stronger psychiatric meds.",
               "sentence_ru": "Мой бывший пытался подбить моего нового психотерапевта выписать мне препаражки посильнее.",
               "word_form": "encorage"
-            },
-            {
-              "sentence": "We encourage you to flush your weird goldfish down the toilet in complete silence.",
-              "sentence_ru": "Мы призываем вас смывать ваших странных золотых рыбок в унитаз в полной тишине.",
-              "word_form": "encourage"
             }
           ],
           "created_at": "2026-08-23T22:10:36.912540+00:00",
-          "due_tick": 999142,
+          "due_tick": 999282,
           "id": "c01e781570",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-27T11:00:03.016472+00:00",
-          "pending_msg": 2708,
+          "last_sent_at": "2026-12-30T09:00:13.019608+00:00",
+          "pending_msg": 2756,
           "reps": 0,
           "step": 0,
           "word": "encorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999233,
+      "last_deliver_tick": 999234,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex had to emerge from the bushes right when I looked like a hot mess.",
+              "sentence_ru": "Мой бывший должен был вылезти из кустов именно тогда, когда я выглядел как полная катастрофа.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "My ex had to emerge from the bushes right when I looked my absolute worst.",
               "sentence_ru": "Моя бывшая обязана была вынырнуть из кустов именно тогда, когда я выглядел максимально отвратительно.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "You should emerge from the kitchen before I eat your leather shoes, human.",
               "sentence_ru": "Тебе стоит вылезти из кухни, пока я не сожрал твои кожаные туфли, кожаная.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "My ex-boyfriend tends to emerge from the toaster whenever I make sad grilled cheese.",
-              "sentence_ru": "Мой бывший парень имеет свойство вылезать из тостера каждый раз, когда я делаю грустные горячие бутерброды.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 999182,
+          "due_tick": 999282,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-28T07:00:07.622948+00:00",
-          "pending_msg": 2711,
+          "last_sent_at": "2026-12-30T09:00:14.341831+00:00",
+          "pending_msg": 2757,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999233,
+      "last_deliver_tick": 999234,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-30",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
