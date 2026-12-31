@@ -829,6 +829,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I stared at my last leftover pizza slice, crying plaintively into the empty box.",
+              "sentence_ru": "Я тупо пялился на свой последний кусок пиццы, жалобно рыдая в пустую коробку.",
+              "word_form": "plaintively"
+            },
+            {
               "sentence": "Neighbor from 42 keeps crying plaintively into the group chat about my bass at 3 AM.",
               "sentence_ru": "Сосед из 42-й продолжает жалобно ныть в чате про мой бас в 3 часа ночи.",
               "word_form": "plaintively"
@@ -847,20 +852,15 @@
               "sentence": "The raccoon barked plaintively at the microwave because the hot pocket was still frozen solid.",
               "sentence_ru": "Енот жалобно орал на микроволновку, потому что горячий бутерброд всё ещё был ледяным.",
               "word_form": "plaintively"
-            },
-            {
-              "sentence": "Staring plaintively at my empty wine glass, praying for a sugar daddy to appear.",
-              "sentence_ru": "Жалобно уставившись на мой пустой бокал вина, молясь о появлении папика.",
-              "word_form": "plaintively"
             }
           ],
           "created_at": "2026-10-19T21:27:47.437465+00:00",
-          "due_tick": 999230,
+          "due_tick": 999331,
           "id": "2cd4f9bb78",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-29T07:00:11.392755+00:00",
-          "pending_msg": 2732,
+          "last_sent_at": "2026-12-31T09:30:17.021386+00:00",
+          "pending_msg": 2774,
           "reps": 0,
           "step": 0,
           "word": "plaintively",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999282,
+      "last_deliver_tick": 999283,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1684,6 +1684,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Stop trying to impose your weird vegan diet on my desk donut, Greg!",
+              "sentence_ru": "Хватит пытаться навязывать свою странную веганскую диету моему пончику на столе, Грег!",
+              "word_form": "impose"
+            },
+            {
               "sentence": "My cat decided to impose a strict tax on all my clean laundry.",
               "sentence_ru": "Мой кот решил навязать строгий налог на всё моё чистое бельё.",
               "word_form": "impose"
@@ -1702,20 +1707,15 @@
               "sentence": "Why must they constantly impose their toxic positivity on my glorious depression?",
               "sentence_ru": "Почему они постоянно навязывают свой токсичный оптимизм моей великолепной депрессии?",
               "word_form": "impose"
-            },
-            {
-              "sentence": "This weird seller tried to impose his cursed collection of creepy dolls on me.",
-              "sentence_ru": "Этот странный продавец попытался навязать мне свою проклятую коллекцию жутких кукол.",
-              "word_form": "impose"
             }
           ],
           "created_at": "2026-08-29T12:05:29.102440+00:00",
-          "due_tick": 999231,
+          "due_tick": 999331,
           "id": "72bf877189",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-29T07:30:07.757933+00:00",
-          "pending_msg": 2735,
+          "last_sent_at": "2026-12-31T09:30:18.201758+00:00",
+          "pending_msg": 2775,
           "reps": 0,
           "step": 0,
           "word": "impose",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999282,
+      "last_deliver_tick": 999283,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
