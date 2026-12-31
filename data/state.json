@@ -665,6 +665,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That absolute clown right there is the aforementioned thief who stole my crypto.",
+              "sentence_ru": "Тот абсолютный клоун — это вышеупомянутый вор, который украл мою крипту.",
+              "word_form": "aforementioned"
+            },
+            {
               "sentence": "The cat stared coldly at me while devouring the aforementioned stolen sausage from my plate.",
               "sentence_ru": "Кот холодно пялился на меня, пока пожирал вышеупомянутую краденую сосиску с моей тарелки.",
               "word_form": "aforementioned"
@@ -683,20 +688,15 @@
               "sentence": "Who the hell let the aforementioned goat eat my doormat again?",
               "sentence_ru": "Кто, черт возьми, позволил вышеупомянутому козлу снова сжрать мой коврик у двери?",
               "word_form": "aforementioned"
-            },
-            {
-              "sentence": "I still think about the aforementioned mistake, unlike your new bald boyfriend.",
-              "sentence_ru": "Я всё ещё думаю о вышеупомянутой ошибке, в отличие от твоего нового лысого бойфренда.",
-              "word_form": "aforementioned"
             }
           ],
           "created_at": "2026-09-01T05:14:12.481829+00:00",
-          "due_tick": 999188,
+          "due_tick": 999327,
           "id": "f939077a5c",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T10:00:22.691129+00:00",
-          "pending_msg": 2724,
+          "last_sent_at": "2026-12-31T07:30:08.806420+00:00",
+          "pending_msg": 2766,
           "reps": 0,
           "step": 0,
           "word": "aforementioned",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999278,
+      "last_deliver_tick": 999279,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow your ex will lose their mind and vanish altogether, thank god.",
+              "sentence_ru": "Завтра твой бывший сойдет с ума и исчезнет нахрен целиком, слава богу.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "Tomorrow your ex and their new partner will look altogether ridiculous in public.",
               "sentence_ru": "Завтра твой бывший и их новый партнер будут выглядеть в обществе совершенно нелепо.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "Your terrible loud music has altogether destroyed my Sunday morning peace, idiots!",
               "sentence_ru": "Ваша ужасная громкая музыка полностью уничтожила мой покой воскресным утром, идиоты!",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "Your terrible life choices are altogether hilarious, human.",
-              "sentence_ru": "Твои ужасные жизненные выборы в целом уморительны, кожаный.",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 999189,
+          "due_tick": 999327,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-28T10:30:20.487919+00:00",
-          "pending_msg": 2727,
+          "last_sent_at": "2026-12-31T07:30:09.855669+00:00",
+          "pending_msg": 2767,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999278,
+      "last_deliver_tick": 999279,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
