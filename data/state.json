@@ -460,6 +460,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "If Greg sets his heart on stealing my stapler again, I’m calling corporate.",
+              "sentence_ru": "Если Грег снова загорится идеей украсть мой степлер, я звоню в главный офис.",
+              "word_form": "sets his heart on"
+            },
+            {
               "sentence": "A chaotic goblin has set heart on stealing the moon for a loud midnight rave.",
               "sentence_ru": "Безумный гоблин твердо нацелился украсть луну ради громкого полуночного рейва.",
               "word_form": "set heart on"
@@ -478,20 +483,15 @@
               "sentence": "Aries, you set your heart on stealing a billionaire's yacht tomorrow, but expect coast guard drama.",
               "sentence_ru": "Овен, завтра ты страстно возжелаешь угнать яхту миллиардера, но жди драмы с береговой охраной.",
               "word_form": "set your heart on"
-            },
-            {
-              "sentence": "I set my heart on stealing your cat at 3 AM because he respects me more than you.",
-              "sentence_ru": "Я твердо нацелился украсть твоего кота в 3 ночи, потому что он уважает меня больше, чем тебя.",
-              "word_form": "set my heart on"
             }
           ],
           "created_at": "2026-08-30T18:11:04.644388+00:00",
-          "due_tick": 999232,
+          "due_tick": 999333,
           "id": "e4d46e59da",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-29T08:00:18.457725+00:00",
-          "pending_msg": 2736,
+          "last_sent_at": "2026-12-31T10:30:22.434944+00:00",
+          "pending_msg": 2778,
           "reps": 0,
           "step": 0,
           "word": "set heart on",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999284,
+      "last_deliver_tick": 999285,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -946,6 +946,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "He lost his pants and dignity while sprinting through the shady backstreets from an angry badger.",
+              "sentence_ru": "Он потерял штаны и достоинство, пока бежал через темные задворки от злого барсука.",
+              "word_form": "backstreets"
+            },
+            {
               "sentence": "Bro, my ex lives in the darkest backstreets where even Google Maps cries for help.",
               "sentence_ru": "Брат, моя бывшая живет в таких темных трущобах, где даже Гугл Карты плачут о помощи.",
               "word_form": "backstreets"
@@ -964,20 +969,15 @@
               "sentence": "Cats smoking in the backstreets know about your illegal crypto debts, pay tonight.",
               "sentence_ru": "Коты, курящие в переулках, знают о твоих нелегальных криптодолгах, плати сегодня ночью.",
               "word_form": "backstreets"
-            },
-            {
-              "sentence": "Lost cats and suspicious addicts only gather in these dark backstreets after midnight.",
-              "sentence_ru": "Потерянные коты и подозрительные наркоманы собираются в этих темных переулках только после полуночи.",
-              "word_form": "backstreets"
             }
           ],
           "created_at": "2026-08-23T22:09:15.179231+00:00",
-          "due_tick": 999235,
+          "due_tick": 999333,
           "id": "db2a0b8fd3",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-29T09:59:07.533047+00:00",
-          "pending_msg": 2739,
+          "last_sent_at": "2026-12-31T10:30:23.671463+00:00",
+          "pending_msg": 2779,
           "reps": 4,
           "step": 4,
           "word": "backstreets",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999284,
+      "last_deliver_tick": 999285,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
