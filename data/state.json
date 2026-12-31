@@ -337,6 +337,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I still try to wash away the blood, but my hands just keep getting dirtier.",
+              "sentence_ru": "Я всё еще пытаюсь смыть кровь, но мои руки становятся только грязнее.",
+              "word_form": "try"
+            },
+            {
               "sentence": "i know you blocked me, but let me try to explain why your cat hates me",
               "sentence_ru": "я знаю, что ты меня заблокировала, но дай мне попытаться объяснить, почему твой кот меня ненавидит",
               "word_form": "try"
@@ -355,20 +360,15 @@
               "sentence": "I tried to cook this horrible soup, but even my cat refused to try it.",
               "sentence_ru": "Я попытался приготовить этот ужасный суп, но даже мой кот отказался его пробовать.",
               "word_form": "tried"
-            },
-            {
-              "sentence": "I still try to wash away your toxic memory with cheap gin, but my soul just smells like a cheap bar.",
-              "sentence_ru": "Я всё ещё пытаюсь смыть твою токсичную память дешёвым джином, но моя душа просто воняет дешёвым кабаком.",
-              "word_form": "try"
             }
           ],
           "created_at": "2026-08-24T20:47:11.163427+00:00",
-          "due_tick": 999191,
+          "due_tick": 999330,
           "id": "46d4d717fd",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T11:30:23.011894+00:00",
-          "pending_msg": 2730,
+          "last_sent_at": "2026-12-31T09:00:14.888014+00:00",
+          "pending_msg": 2772,
           "reps": 3,
           "step": 3,
           "word": "Try",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999281,
+      "last_deliver_tick": 999282,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1643,6 +1643,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Time to ramp up the chaos and steal all the neighbor's flamingos.",
+              "sentence_ru": "Время наращивать хаос и украсть всех розовых фламинго у соседа.",
+              "word_form": "ramp up"
+            },
+            {
               "sentence": "We need to ramp up productivity, or the boss will feed us to his chinchillas.",
               "sentence_ru": "Нам нужно нарастить производительность, иначе босс скормит нас своим шиншиллам.",
               "word_form": "ramp up"
@@ -1661,20 +1666,15 @@
               "sentence": "We need to ramp up the caffeine intake before HR fires us all.",
               "sentence_ru": "Нам нужно нарастить потребление кофеина, пока HR нас всех не уволил.",
               "word_form": "ramp up"
-            },
-            {
-              "sentence": "Bro had to ramp up his caffeine intake just to survive Monday morning.",
-              "sentence_ru": "Чел был вынужден нарастить дозу кофеина, просто чтобы выжить в понедельник утром.",
-              "word_form": "ramp up"
             }
           ],
           "created_at": "2026-08-29T12:05:27.959704+00:00",
-          "due_tick": 999230,
+          "due_tick": 999330,
           "id": "d698cc24d3",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-29T07:00:15.170560+00:00",
-          "pending_msg": 2733,
+          "last_sent_at": "2026-12-31T09:00:16.662234+00:00",
+          "pending_msg": 2773,
           "reps": 0,
           "step": 0,
           "word": "ramp up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999281,
+      "last_deliver_tick": 999282,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
