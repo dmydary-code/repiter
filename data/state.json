@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I try not to discorage you from crying, but can you do it outside my cubicle?",
+              "sentence_ru": "Я стараюсь не отговаривать тебя плакать, но можно делать это за пределами моего отсека?",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "Mutant raccoons discorage local politicians from wearing bright neon suits.",
               "sentence_ru": "Мутировавшие еноты отговаривают местных политиков носить яркие неоновые костюмы.",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "My ex tried to discorage me from eating pizza in bed, so I dumped him.",
               "sentence_ru": "Мой бывший пытался отговорить меня жрать пиццу в постели, так что я его бросила.",
               "word_form": "discorage"
-            },
-            {
-              "sentence": "Please do not discorage our weird tenants from sacrificing pigeons in the elevator.",
-              "sentence_ru": "Пожалуйста, не отговаривайте наших странных жильцов приносить в жертву голубей в лифте.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 999189,
+          "due_tick": 999328,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T10:30:18.887939+00:00",
-          "pending_msg": 2726,
+          "last_sent_at": "2026-12-31T08:00:12.870270+00:00",
+          "pending_msg": 2768,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999279,
+      "last_deliver_tick": 999280,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1479,6 +1479,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Had to adjust the bra straps so my third boob could finally breathe.",
+              "sentence_ru": "Пришлось отрегулировать лямки лифчика, чтобы моя третья грудь наконец смогла вздохнуть.",
+              "word_form": "adjust"
+            },
+            {
               "sentence": "He had to adjust his cat's VR headset so the demon pigs looked realistic.",
               "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы свиньи-демоны выглядели реалистично.",
               "word_form": "adjust"
@@ -1497,20 +1502,15 @@
               "sentence": "He had to adjust his cat's VR headset so the fluffy idiot stopped headbutting the microwave.",
               "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы этот пушистый идиот перестал бодаться с микроволновкой.",
               "word_form": "adjust"
-            },
-            {
-              "sentence": "He had to adjust his cat's VR headset so the demon rabbit looked smaller.",
-              "sentence_ru": "Ему пришлось настроить VR-очки своего кота, чтобы кролик-демон казался меньше.",
-              "word_form": "adjust"
             }
           ],
           "created_at": "2026-08-29T12:03:40.091424+00:00",
-          "due_tick": 999190,
+          "due_tick": 999328,
           "id": "949abe18a2",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-28T11:00:25.082987+00:00",
-          "pending_msg": 2729,
+          "last_sent_at": "2026-12-31T08:00:17.111645+00:00",
+          "pending_msg": 2769,
           "reps": 3,
           "step": 2,
           "word": "to adjust",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999279,
+      "last_deliver_tick": 999280,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
