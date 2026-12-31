@@ -132,6 +132,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Your new boyfriend cannot undermine my legendary bed skills, sleep well.",
+              "sentence_ru": "Твой новый бойфренд не сможет подорвать мои легендарные навыки в постели, спи спокойно.",
+              "word_form": "undermine"
+            },
+            {
               "sentence": "Stop digging your disgusting potato holes in the front yard to undermine the neighbor's porch!",
               "sentence_ru": "Хватит рыть свои отвратительные картофельные ямы во дворе, чтобы подкопаться под крыльцо соседа!",
               "word_form": "undermine"
@@ -150,20 +155,15 @@
               "sentence": "Saturn will undermine your career plans by making your boss slip on a banana peel.",
               "sentence_ru": "Сатурн подорвет твои карьерные планы, заставив твоего босса поскользнуться на банановой кожуре.",
               "word_form": "undermine"
-            },
-            {
-              "sentence": "A jealous raccoon tried to undermine the mayor's podium with a tiny golden shovel.",
-              "sentence_ru": "Ревнивый енот попытался подорвать трибуну мэра крошечной золотой лопатой.",
-              "word_form": "undermine"
             }
           ],
           "created_at": "2026-08-23T22:10:09.041472+00:00",
-          "due_tick": 999190,
+          "due_tick": 999329,
           "id": "50211aa97d",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T11:00:15.725053+00:00",
-          "pending_msg": 2728,
+          "last_sent_at": "2026-12-31T08:30:15.099453+00:00",
+          "pending_msg": 2770,
           "reps": 0,
           "step": 0,
           "word": "undermine",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999280,
+      "last_deliver_tick": 999281,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1602,6 +1602,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My cheap blender started to seize up the second I dumped frozen berries into it.",
+              "sentence_ru": "Мой дешёвый блендер начал заклинивать в тот момент, когда я закинул туда замороженные ягоды.",
+              "word_form": "to seize up"
+            },
+            {
               "sentence": "My brain tends to seize up whenever my toxic ex tries to talk to me.",
               "sentence_ru": "Мой мозг обычно заклинивает, когда мой токсичный бывший пытается со мной заговорить.",
               "word_form": "seize up"
@@ -1620,20 +1625,15 @@
               "sentence": "My knees always seize up when grandma tries to teach me her aggressive techno dance.",
               "sentence_ru": "Мои колени вечно заклинивает, когда бабушка пытается научить меня своему агрессивному техно-танцу.",
               "word_form": "seize up"
-            },
-            {
-              "sentence": "My brain tends to seize up completely whenever I see your midnight texts.",
-              "sentence_ru": "Мой мозг обычно полностью заклинивает всякий раз, когда я вижу твои полуночные смски.",
-              "word_form": "seize up"
             }
           ],
           "created_at": "2026-08-29T12:05:26.408952+00:00",
-          "due_tick": 999191,
+          "due_tick": 999329,
           "id": "b7d191b063",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-28T11:30:24.317242+00:00",
-          "pending_msg": 2731,
+          "last_sent_at": "2026-12-31T08:30:16.065374+00:00",
+          "pending_msg": 2771,
           "reps": 0,
           "step": 0,
           "word": "to seize up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999280,
+      "last_deliver_tick": 999281,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
