@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "If you buy another cheap sofa, I will completely devastate your apartment tonight.",
+              "sentence_ru": "Если ты купишь ещё один дешёвый диван, я сегодня же ночью разнесу твою квартиру к чертям.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "I will devastate your new boyfriend's entire Spotify playlist while you are asleep.",
               "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в спотифае, пока ты спишь.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "My ex tried to devastate my bank account, but I blocked his card first.",
               "sentence_ru": "Мой бывший пытался опустошить мой банковский счет, но я заблокировала его карту первой.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "Your wild cocaine parties will devastate this подъезд, so clean up your mess, scumbags.",
-              "sentence_ru": "Ваши дикие кокаиновые тусовки опустошат этот подъезд, так что убирайте за собой мусор, ублюдки.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 999187,
+          "due_tick": 999326,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-28T09:49:27.222518+00:00",
-          "pending_msg": 2722,
+          "last_sent_at": "2026-12-31T07:00:06.016711+00:00",
+          "pending_msg": 2764,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999253,
+      "last_deliver_tick": 999278,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1438,6 +1438,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I'm inclined to think that my sanity packed its bags years ago.",
+              "sentence_ru": "Я склонен думать, что мой рассудок собрал вещи еще много лет назад.",
+              "word_form": "I'm inclined to think that"
+            },
+            {
               "sentence": "I'm inclined to think that my ex is crying into a salad right now.",
               "sentence_ru": "Я склонен думать, что моя бывшая сейчас рыдает в салат.",
               "word_form": "I'm inclined to think that"
@@ -1456,20 +1461,15 @@
               "sentence": "I'm inclined to think that your ex will regret dumping you while drowning in debt.",
               "sentence_ru": "Я склонен думать, что твой бывший пожалеет о том, что бросил тебя, захлебываясь в долгах.",
               "word_form": "I'm inclined to think that"
-            },
-            {
-              "sentence": "I'm inclined to think that your new boyfriend is just a potato in a wig.",
-              "sentence_ru": "Я склонен думать, что твой новый парень — это просто картофелина в парике.",
-              "word_form": "I'm inclined to think that"
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 999188,
+          "due_tick": 999326,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-28T10:00:24.025111+00:00",
-          "pending_msg": 2725,
+          "last_sent_at": "2026-12-31T07:00:10.302880+00:00",
+          "pending_msg": 2765,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999253,
+      "last_deliver_tick": 999278,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
