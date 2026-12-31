@@ -419,6 +419,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Own your ex's soul whenever Mercury is in retrograde for maximum cosmic dominance.",
+              "sentence_ru": "Владей душой своего бывшего всякий раз, когда Меркурий ретроградный, для максимального космического доминирования.",
+              "word_form": "whenever"
+            },
+            {
               "sentence": "This weird guy stares at me whenever I buy cucumbers and Vaseline.",
               "sentence_ru": "Этот странный чувак пялится на меня всякий раз, когда я покупаю огурцы и вазелин.",
               "word_form": "whenever"
@@ -437,20 +442,15 @@
               "sentence": "Whenever my ex cries, I pop champagne and start a mosh pit.",
               "sentence_ru": "Всякий раз, когда моя бывшая плачет, я открываю шампанское и устраиваю слэм.",
               "word_form": "Whenever"
-            },
-            {
-              "sentence": "Scorpio, your ex will text you whenever Mercury gets retrograde and drunk.",
-              "sentence_ru": "Скорпион, твой бывший напишет тебе всякий раз, когда Меркурий станет ретроградным и пьяным.",
-              "word_form": "whenever"
             }
           ],
           "created_at": "2026-08-30T18:09:08.382193+00:00",
-          "due_tick": 999231,
+          "due_tick": 999332,
           "id": "e107b86335",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-29T07:30:06.534681+00:00",
-          "pending_msg": 2734,
+          "last_sent_at": "2026-12-31T10:00:17.728867+00:00",
+          "pending_msg": 2776,
           "reps": 0,
           "step": 0,
           "word": "whenever",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999283,
+      "last_deliver_tick": 999284,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1356,6 +1356,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I hold the view that your new boyfriend looks like a wet potato.",
+              "sentence_ru": "Я считаю, что твой новый парень выглядит как мокрая картофелина.",
+              "word_form": "I hold the view that"
+            },
+            {
               "sentence": "I hold the view that this cursed blender is possessed by a vengeful goblin.",
               "sentence_ru": "Я придерживаюсь мнения, что этот проклятый блендер одержим мстительным гоблином.",
               "word_form": "I hold the view that"
@@ -1374,20 +1379,15 @@
               "sentence": "I hold the view that whoever plays techno at 3 AM deserves to step on Lego forever.",
               "sentence_ru": "Я придерживаюсь мнения, что тот, кто включает техно в 3 часа ночи, заслуживает вечно наступать на Лего.",
               "word_form": "I hold the view that"
-            },
-            {
-              "sentence": "I hold the view that this cursed vibrating blender is possessed by Satan himself.",
-              "sentence_ru": "Я придерживаюсь мнения, что этот проклятый вибрирующий блендер одержим самим Сатаной.",
-              "word_form": "I hold the view that"
             }
           ],
           "created_at": "2026-08-29T12:01:53.038165+00:00",
-          "due_tick": 999232,
+          "due_tick": 999332,
           "id": "a416a94e6e",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-29T08:00:19.625332+00:00",
-          "pending_msg": 2737,
+          "last_sent_at": "2026-12-31T10:00:21.165272+00:00",
+          "pending_msg": 2777,
           "reps": 0,
           "step": 0,
           "word": "I hold the view that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999283,
+      "last_deliver_tick": 999284,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2026-12-31",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
