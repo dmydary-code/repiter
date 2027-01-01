@@ -583,6 +583,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Chad never lifts a finger in the house, unless spilling his protein shake counts as chores.",
+              "sentence_ru": "Чад вечно палец о палец не ударяет по дому, если только пролитие протеинового шейка не считается уборкой.",
+              "word_form": "lifts a finger in the house"
+            },
+            {
               "sentence": "Human, if you ever lifts a finger in the house, I might stop plotting your murder.",
               "sentence_ru": "Человек, если ты хоть раз ударишь палец о палец по дому, я могу перестать планировать твое убийство.",
               "word_form": "lifts a finger in the house"
@@ -601,20 +606,15 @@
               "sentence": "My lazy roommate never lifts a finger in the house while I drown in filth.",
               "sentence_ru": "Мой ленивый сосед по комнате никогда не ударяет палец о палец по дому, пока я тону в грязи.",
               "word_form": "lifts a finger in the house"
-            },
-            {
-              "sentence": "A lazy husband never lifts a finger in the house, so his wife summons a demonic vacuum cleaner.",
-              "sentence_ru": "Ленивый муж никогда не ударяет палец о палец по дому, поэтому жена вызывает демонический пылесос.",
-              "word_form": "lifts a finger in the house"
             }
           ],
           "created_at": "2026-08-30T18:34:08.277035+00:00",
-          "due_tick": 999279,
+          "due_tick": 999381,
           "id": "4063be8339",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-30T07:30:28.592124+00:00",
-          "pending_msg": 2750,
+          "last_sent_at": "2027-01-01T10:30:27.424796+00:00",
+          "pending_msg": 2792,
           "reps": 0,
           "step": 0,
           "word": "lifts a finger in the house",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999332,
+      "last_deliver_tick": 999333,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1110,6 +1110,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Residents of apt. 42 must undergo immediate exorcism before using the elevator.",
+              "sentence_ru": "Жители квартиры 42 обязаны пройти срочный экзорцизм перед использованием лифта.",
+              "word_form": "undergo"
+            },
+            {
               "sentence": "Tomorrow you will undergo a brutal exorcism after eating that sketchy street taco.",
               "sentence_ru": "Завтра ты подвергнешься жестокому экзорцизму после того сомнительного уличного тако.",
               "word_form": "undergo"
@@ -1128,20 +1133,15 @@
               "sentence": "My pet raccoon had to undergo a strict etiquette course after biting the mayor.",
               "sentence_ru": "Моему домашнему еноту пришлось пройти строгий курс этикета после того, как он укусил мэра.",
               "word_form": "undergo"
-            },
-            {
-              "sentence": "Tomorrow you will undergo a brutal plastic surgery because Saturn is sick of your ugly face.",
-              "sentence_ru": "Завтра ты подвергнешься жестокой пластической операции, потому что Сатурн устал от твоего уродливого лица.",
-              "word_form": "undergo"
             }
           ],
           "created_at": "2026-08-29T11:57:25.251148+00:00",
-          "due_tick": 999280,
+          "due_tick": 999381,
           "id": "4fea416258",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-30T08:00:22.804856+00:00",
-          "pending_msg": 2753,
+          "last_sent_at": "2027-01-01T10:30:30.298700+00:00",
+          "pending_msg": 2793,
           "reps": 0,
           "step": 0,
           "word": "to undergo",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999332,
+      "last_deliver_tick": 999333,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 6,
+      "sent_today": 7,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
