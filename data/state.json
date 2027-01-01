@@ -91,6 +91,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Dear neighbors, the corpse in the elevator is only slightly smelling, please do not panic.",
+              "sentence_ru": "Дорогие соседи, труп в лифте пахнет лишь слегка, пожалуйста, не паникуйте.",
+              "word_form": "slightly"
+            },
+            {
               "sentence": "Attention! The lift is slightly haunted, so please tip the ghost with snacks.",
               "sentence_ru": "Внимание! Лифт слегка с привидением, поэтому, пожалуйста, давайте призраку чаевые в виде закусок.",
               "word_form": "slightly"
@@ -109,20 +114,15 @@
               "sentence": "My ex looks slightly better after being run over by a steamroller.",
               "sentence_ru": "Мой бывший выглядит слегка лучше после того, как по нему проехал паровой каток.",
               "word_form": "slightly"
-            },
-            {
-              "sentence": "Feeling slightly dead inside while smiling for my ex's new wedding.",
-              "sentence_ru": "Чувствую себя слегка мертвым внутри, улыбаясь на новой свадьбе моего бывшего.",
-              "word_form": "slightly"
             }
           ],
           "created_at": "2026-08-23T22:07:19.179263+00:00",
-          "due_tick": 999238,
+          "due_tick": 999378,
           "id": "c05e0bd2dd",
           "lang": "en",
           "lapses": 1,
-          "last_sent_at": "2026-12-29T11:00:04.736565+00:00",
-          "pending_msg": 2744,
+          "last_sent_at": "2027-01-01T09:18:16.451681+00:00",
+          "pending_msg": 2786,
           "reps": 0,
           "step": 0,
           "word": "slightly",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999328,
+      "last_deliver_tick": 999330,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1028,6 +1028,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I see you continue to flourish while my life is a total dumpster fire.",
+              "sentence_ru": "Смотрю, ты продолжаешь процветать, пока моя жизнь — полная помойка в огне.",
+              "word_form": "flourish"
+            },
+            {
               "sentence": "My ex's new relationship started to flourish right after she found my hidden crypto wallet.",
               "sentence_ru": "Новые отношения моей бывшей начали процветать сразу после того, как она нашла мой скрытый криптокошелек.",
               "word_form": "to flourish"
@@ -1046,20 +1051,15 @@
               "sentence": "Local cats flourish after successfully staging a coup against the neighborhood dogs.",
               "sentence_ru": "Местные коты процветают после успешного госпереворота против дворовых собак.",
               "word_form": "flourish"
-            },
-            {
-              "sentence": "Drug dealers flourish in this entryway, so clean your syringes before leaving.",
-              "sentence_ru": "Наркоторговцы процветают в этом подъезде, так что убирайте свои шприцы перед выходом.",
-              "word_form": "flourish"
             }
           ],
           "created_at": "2026-08-29T11:55:13.315751+00:00",
-          "due_tick": 999239,
+          "due_tick": 999378,
           "id": "a6c2ac26cd",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-29T11:30:13.811853+00:00",
-          "pending_msg": 2747,
+          "last_sent_at": "2027-01-01T09:18:20.928406+00:00",
+          "pending_msg": 2787,
           "reps": 0,
           "step": 0,
           "word": "to flourish",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999328,
+      "last_deliver_tick": 999330,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
