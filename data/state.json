@@ -501,6 +501,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I won't mince words at 3 AM: your new boyfriend looks like a sad thumb.",
+              "sentence_ru": "Я не буду церемониться в выражениях в 3 ночи: твой новый парень выглядит как унылый палец.",
+              "word_form": "mince words"
+            },
+            {
               "sentence": "Don't mince words, human, just admit my food bowl is empty and you're pathetic.",
               "sentence_ru": "Не церемонись, человек, просто признай, что моя миска пуста и ты ничтожен.",
               "word_form": "mince words"
@@ -519,20 +524,15 @@
               "sentence": "Management will not mince words when evicting you for unpaid rent, unlike your weak excuses.",
               "sentence_ru": "Администрация не будет церемониться в выражениях, выселяя вас за неуплату, в отличие от ваших жалких отговорок.",
               "word_form": "mince words"
-            },
-            {
-              "sentence": "Boss doesn't mince words when he fires interns over Slack.",
-              "sentence_ru": "Босс не церемонится в выражениях, когда увольняет стажеров через Slack.",
-              "word_form": "mince words"
             }
           ],
           "created_at": "2026-08-30T18:15:16.479334+00:00",
-          "due_tick": 999237,
+          "due_tick": 999376,
           "id": "28a1fe0ff2",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-29T10:30:03.106045+00:00",
-          "pending_msg": 2742,
+          "last_sent_at": "2027-01-01T08:00:23.920206+00:00",
+          "pending_msg": 2784,
           "reps": 0,
           "step": 0,
           "word": "mince words",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999327,
+      "last_deliver_tick": 999328,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -905,6 +905,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Why are the walls in our lobby so drab, like a depressed prison cell?",
+              "sentence_ru": "Почему стены в нашем вестибюле такие унылые, как в депрессивной тюремной камере?",
+              "word_form": "drab"
+            },
+            {
               "sentence": "Your soul is just as drab as this beige cubicle, Kevin.",
               "sentence_ru": "Твоя душа такая же унылая, как этот бежевый опенспейс, Кевин.",
               "word_form": "drab"
@@ -923,20 +928,15 @@
               "sentence": "Aliens refuse to invade Earth, calling our radioactive mutant wasteland too drab.",
               "sentence_ru": "Инопланетяне отказываются захватывать Землю, называя нашу радиоактивную мутантскую пустошь слишком унылой.",
               "word_form": "drab"
-            },
-            {
-              "sentence": "My ex's personality was so drab that even the houseplants decided to dry up and die.",
-              "sentence_ru": "Характер моего бывшего был настолько унылым, что даже комнатные растения решили засохнуть и умереть.",
-              "word_form": "drab"
             }
           ],
           "created_at": "2026-08-23T22:09:15.147197+00:00",
-          "due_tick": 999238,
+          "due_tick": 999376,
           "id": "7047657d33",
           "lang": "en",
           "lapses": 9,
-          "last_sent_at": "2026-12-29T11:00:06.060441+00:00",
-          "pending_msg": 2745,
+          "last_sent_at": "2027-01-01T08:00:24.783725+00:00",
+          "pending_msg": 2785,
           "reps": 1,
           "step": 0,
           "word": "drab",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999327,
+      "last_deliver_tick": 999328,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
