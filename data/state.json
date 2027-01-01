@@ -706,6 +706,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By crying into my gin, I only perpetuate this pathetic, endless tragedy.",
+              "sentence_ru": "Рыдая в свой джин, я лишь увековечиваю эту жалкую, бесконечную трагедию.",
+              "word_form": "perpetuate"
+            },
+            {
               "sentence": "This terrible cream seems to perpetuate my eternal suffering and disgusting wrinkles!",
               "sentence_ru": "Этот ужасный крем, кажется, увековечивает мои вечные страдания и отвратительные морщины!",
               "word_form": "perpetuate"
@@ -724,20 +729,15 @@
               "sentence": "Stop throwing trash in the elevator, you only perpetuate this stinky nightmare!",
               "sentence_ru": "Хватит кидать мусор в лифте, вы только увековечиваете этот вонючий кошмар!",
               "word_form": "perpetuate"
-            },
-            {
-              "sentence": "Posting selfies to perpetuate the delusion that I have my life together.",
-              "sentence_ru": "Выкладываю селфи, чтобы увековечить иллюзию того, что моя жизнь под контролем.",
-              "word_form": "perpetuate"
             }
           ],
           "created_at": "2026-09-28T13:23:34.579525+00:00",
-          "due_tick": 999235,
+          "due_tick": 999374,
           "id": "d0dd591c9b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-29T09:59:06.232930+00:00",
-          "pending_msg": 2738,
+          "last_sent_at": "2027-01-01T07:00:01.186383+00:00",
+          "pending_msg": 2780,
           "reps": 0,
           "step": 0,
           "word": "perpetuate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999301,
+      "last_deliver_tick": 999326,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1315,6 +1315,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "It would be hard to deny that my sanity officially packed its bags and left.",
+              "sentence_ru": "Трудно отрицать, что мой рассудок официально собрал чемоданы и ушел.",
+              "word_form": "It would be hard to deny that"
+            },
+            {
               "sentence": "It would be hard to deny that my cat wears a tuxedo better than I do.",
               "sentence_ru": "Трудно отрицать, что мой кот носит смокинг лучше, чем я.",
               "word_form": "It would be hard to deny that"
@@ -1333,20 +1338,15 @@
               "sentence": "It would be hard to deny that someone is stealing pickled cucumbers from the third floor.",
               "sentence_ru": "Трудно отрицать, что кто-то ворует маринованные огурцы с третьего этажа.",
               "word_form": "It would be hard to deny that"
-            },
-            {
-              "sentence": "It would be hard to deny that I ate the whole cake while crying.",
-              "sentence_ru": "Трудно отрицать, что я сожрал весь торт, пока рыдал.",
-              "word_form": "It would be hard to deny that"
             }
           ],
           "created_at": "2026-08-29T12:01:35.182307+00:00",
-          "due_tick": 999236,
+          "due_tick": 999374,
           "id": "0a85ee39ef",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-29T10:00:27.030426+00:00",
-          "pending_msg": 2741,
+          "last_sent_at": "2027-01-01T07:00:02.019151+00:00",
+          "pending_msg": 2781,
           "reps": 5,
           "step": 5,
           "word": "it would be hard to deny that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999301,
+      "last_deliver_tick": 999326,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
