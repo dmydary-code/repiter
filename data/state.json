@@ -624,6 +624,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex said I'd never succeed, and now I'm rolling in money while he cries into instant noodles.",
+              "sentence_ru": "Моя бывшая говорила, что я не преуспею, а теперь я купаюсь в деньгах, пока он плачет в доширак.",
+              "word_form": "rolling in money"
+            },
+            {
               "sentence": "I am rolling in money, yet my soul remains a cold, empty dumpster.",
               "sentence_ru": "Я купаюсь в деньгах, но моя душа остается холодным пустые мусорным контейнером.",
               "word_form": "rolling in money"
@@ -642,20 +647,15 @@
               "sentence": "My ex said I'll never succeed, yet here I am, rolling in money and buying my cat a diamond collar.",
               "sentence_ru": "Моя бывшая говорила, что я не преуспею, а вот и я, купаюсь в деньгах и покупаю своему коту бриллиантовый ошейник.",
               "word_form": "rolling in money"
-            },
-            {
-              "sentence": "Our neighbor who is rolling in money still steals toilet paper from the lobby.",
-              "sentence_ru": "Наш сосед, который купается в деньгах, всё равно ворует туалетную бумагу из холла.",
-              "word_form": "rolling in money"
             }
           ],
           "created_at": "2026-08-30T19:08:47.644887+00:00",
-          "due_tick": 999280,
+          "due_tick": 999382,
           "id": "74b498bb9f",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-30T08:00:18.733630+00:00",
-          "pending_msg": 2752,
+          "last_sent_at": "2027-01-01T11:00:20.351402+00:00",
+          "pending_msg": 2794,
           "reps": 0,
           "step": 0,
           "word": "rolling in money",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999333,
+      "last_deliver_tick": 999334,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -987,6 +987,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow you will spread juicy gossip about your boss while hiding in the office toilet.",
+              "sentence_ru": "Завтра ты будешь распускать сочные сплетни о своем боссе, прятясь в туалете офиса.",
+              "word_form": "gossip"
+            },
+            {
               "sentence": "This face cream didn't smooth my wrinkles, but reading the local gossip was worth every penny.",
               "sentence_ru": "Этот крем для лица не разгласил мои морщины, но чтение местных сплетен стоило каждой копейки.",
               "word_form": "gossip"
@@ -1005,20 +1010,15 @@
               "sentence": "Tomorrow your ex will start a stupid gossip about your invisible cat.",
               "sentence_ru": "Завтра твой бывший запустит тупую сплетню о твоем невидимом коте.",
               "word_form": "gossip"
-            },
-            {
-              "sentence": "Stop discussing my divorce on the stairs, your gossip is boring and smells like garbage.",
-              "sentence_ru": "Хватит обсуждать мой развод на лестнице, ваши сплетни скучны и воняют мусором.",
-              "word_form": "gossip"
             }
           ],
           "created_at": "2026-08-29T11:53:01.080333+00:00",
-          "due_tick": 999281,
+          "due_tick": 999382,
           "id": "b624df5b77",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-30T08:30:39.008065+00:00",
-          "pending_msg": 2755,
+          "last_sent_at": "2027-01-01T11:00:22.876828+00:00",
+          "pending_msg": 2795,
           "reps": 3,
           "step": 3,
           "word": "gossip",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999333,
+      "last_deliver_tick": 999334,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-01",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
