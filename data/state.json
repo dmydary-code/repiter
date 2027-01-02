@@ -173,6 +173,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Mutated raccoons compound stolen radioactive waste to build an underground nuclear casino.",
+              "sentence_ru": "Мутировавшие еноты смешивают украденные радиоактивные отходы для построения подземного ядерного казино.",
+              "word_form": "compound"
+            },
+            {
               "sentence": "Who threw a toxic chemical compound into the kids' sandbox in our yard?",
               "sentence_ru": "Кто бросил токсичное химическое вещество в детскую песочницу в нашем дворе?",
               "word_form": "compound"
@@ -191,20 +196,15 @@
               "sentence": "Do not throw your stale fish into the compound yard, or the baboons will eat your shoes.",
               "sentence_ru": "Не бросайте тухлую рыбу во двор компаунда, иначе павианы сожрут ваши ботинки.",
               "word_form": "compound"
-            },
-            {
-              "sentence": "Don't compound your mistakes by texting me back at this ungodly hour.",
-              "sentence_ru": "Не усугубляй свои ошибки, отвечая мне на смс в этот нечестивый час.",
-              "word_form": "compound"
             }
           ],
           "created_at": "2026-08-23T22:10:16.418766+00:00",
-          "due_tick": 999285,
+          "due_tick": 999426,
           "id": "686e85be11",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-30T10:30:08.748893+00:00",
-          "pending_msg": 2762,
+          "last_sent_at": "2027-01-02T09:00:07.914588+00:00",
+          "pending_msg": 2804,
           "reps": 0,
           "step": 0,
           "word": "compound",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999377,
+      "last_deliver_tick": 999378,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1438,6 +1438,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I'm inclined to think that your new boyfriend looks like a boiled potato.",
+              "sentence_ru": "Я склонен думать, что твой новый парень похож на вареную картошку.",
+              "word_form": "I'm inclined to think that"
+            },
+            {
               "sentence": "I'm inclined to think that my sanity packed its bags years ago.",
               "sentence_ru": "Я склонен думать, что мой рассудок собрал вещи еще много лет назад.",
               "word_form": "I'm inclined to think that"
@@ -1456,20 +1461,15 @@
               "sentence": "I'm inclined to think that sentient pigeons orchestrated the mayor's bizarre disappearance.",
               "sentence_ru": "Я склоняюсь к мысли, что разумные голуби подстроили странное исчезновение мэра.",
               "word_form": "I'm inclined to think that"
-            },
-            {
-              "sentence": "I'm inclined to think that your ex will regret dumping you while drowning in debt.",
-              "sentence_ru": "Я склонен думать, что твой бывший пожалеет о том, что бросил тебя, захлебываясь в долгах.",
-              "word_form": "I'm inclined to think that"
             }
           ],
           "created_at": "2026-08-29T12:03:24.338708+00:00",
-          "due_tick": 999326,
+          "due_tick": 999426,
           "id": "2c7cfcc022",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-31T07:00:10.302880+00:00",
-          "pending_msg": 2765,
+          "last_sent_at": "2027-01-02T09:00:08.866582+00:00",
+          "pending_msg": 2805,
           "reps": 0,
           "step": 0,
           "word": "I'm inclined to think that",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999377,
+      "last_deliver_tick": 999378,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 4,
+      "sent_today": 5,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
