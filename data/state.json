@@ -9,6 +9,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Even when he won the lottery, he tried to stay humble while buying a gold-plated tank.",
+              "sentence_ru": "Даже когда он выиграл в лотерею, он пытался оставаться скромным, покупая позолоченный танк.",
+              "word_form": "humble"
+            },
+            {
               "sentence": "I used to be a toxic narcissist, but losing you made me so humble I could cry.",
               "sentence_ru": "Раньше я был токсичным нарциссом, но потеря сделал меня настолько скромным, что хоть плачь.",
               "word_form": "humble"
@@ -27,20 +32,15 @@
               "sentence": "Even in my designer gold chains, I try to remain humble for the gram.",
               "sentence_ru": "Даже в моих дизайнерских золотых цепях я стараюсь оставаться скромным ради инстаграма.",
               "word_form": "humble"
-            },
-            {
-              "sentence": "Even in his humble sweatpants, the HOA president acts like he owns the entire block.",
-              "sentence_ru": "Даже в своих скромных трениках председатель ТСЖ ведет себя так, будто владеет всем кварталом.",
-              "word_form": "humble"
             }
           ],
           "created_at": "2026-08-23T22:06:09.433465+00:00",
-          "due_tick": 999283,
+          "due_tick": 999424,
           "id": "651741443b",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-30T09:30:24.415387+00:00",
-          "pending_msg": 2758,
+          "last_sent_at": "2027-01-02T08:00:17.740764+00:00",
+          "pending_msg": 2800,
           "reps": 0,
           "step": 0,
           "word": "humble",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999375,
+      "last_deliver_tick": 999376,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1233,6 +1233,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Tomorrow the stars advise you to scream at pigeons now and then to assert dominance.",
+              "sentence_ru": "Завтра звезды советуют вам время от времени орать на голубей, чтобы заявить о своем превосходстве.",
+              "word_form": "now and then"
+            },
+            {
               "sentence": "Some psycho now and then drills my walls at 3 AM to wake the dead.",
               "sentence_ru": "Какой-то психопат время от времени сверлит мои стены в 3 часа ночи, чтобы разбудить мертвецов.",
               "word_form": "now and then"
@@ -1251,20 +1256,15 @@
               "sentence": "My ex texts me now and then just to ruin my peaceful gaming session.",
               "sentence_ru": "Моя бывшая пишет мне время от времени просто чтобы испортить мою спокойную игровую сессию.",
               "word_form": "now and then"
-            },
-            {
-              "sentence": "I still think about your weird toe fungus now and then.",
-              "sentence_ru": "Я всё еще вспоминаю твой странный грибок на ногце время от времени.",
-              "word_form": "now and then"
             }
           ],
           "created_at": "2026-08-29T12:00:56.716514+00:00",
-          "due_tick": 999284,
+          "due_tick": 999424,
           "id": "bfa6d7c76d",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-30T10:00:20.797624+00:00",
-          "pending_msg": 2761,
+          "last_sent_at": "2027-01-02T08:00:18.719158+00:00",
+          "pending_msg": 2801,
           "reps": 0,
           "step": 0,
           "word": "now and then",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999375,
+      "last_deliver_tick": 999376,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 2,
+      "sent_today": 3,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
