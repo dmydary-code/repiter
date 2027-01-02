@@ -296,6 +296,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "You should encourage me with salmon when I puke in your shoes.",
+              "sentence_ru": "Ты должна поощрять меня лососем, когда я блеваю тебе в туфли.",
+              "word_form": "encourage"
+            },
+            {
               "sentence": "Stop to encourage the neighbor's barking dog with raw meat at 3 AM!",
               "sentence_ru": "Хватит поощрять лающую собаку соседа сырым мясом в 3 часа ночи!",
               "word_form": "encourage"
@@ -314,20 +319,15 @@
               "sentence": "My dealer tried to encorage me, saying these illegal crypto-gummies would definitely make me fly.",
               "sentence_ru": "Мой барыга пытался меня подбодрить, говоря, что эти нелегальные крипто-мармеладки точно заставят меня летать.",
               "word_form": "encorage"
-            },
-            {
-              "sentence": "My ex tried to encorage my new therapist to prescribe stronger psychiatric meds.",
-              "sentence_ru": "Мой бывший пытался подбить моего нового психотерапевта выписать мне препаражки посильнее.",
-              "word_form": "encorage"
             }
           ],
           "created_at": "2026-08-23T22:10:36.912540+00:00",
-          "due_tick": 999282,
+          "due_tick": 999423,
           "id": "c01e781570",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-30T09:00:13.019608+00:00",
-          "pending_msg": 2756,
+          "last_sent_at": "2027-01-02T07:30:15.714821+00:00",
+          "pending_msg": 2798,
           "reps": 0,
           "step": 0,
           "word": "encorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999374,
+      "last_deliver_tick": 999375,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1192,6 +1192,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "Due to an influx of feral raccoons in the lobby, please use the back stairs.",
+              "sentence_ru": "Из-за наплыва диких енотов в холле, пожалуйста, пользуйтесь чёрной лестницей.",
+              "word_form": "influx"
+            },
+            {
               "sentence": "An unexpected influx of aggressive badgers ruined our polite tea party.",
               "sentence_ru": "Неожиданный наплыв агрессивных барсуков испортил наше вежливое чаепитие.",
               "word_form": "influx"
@@ -1210,20 +1215,15 @@
               "sentence": "This influx of stray cats in our kitchen is getting out of hand, human.",
               "sentence_ru": "Этот наплыв бродячих котов на нашей кухне выходит из-под контроля, двуногая.",
               "word_form": "influx"
-            },
-            {
-              "sentence": "An unexpected influx of angry badgers ruined our underground poker night.",
-              "sentence_ru": "Неожиданный наплыв злых барсуков сорвал наш подпольный покер.",
-              "word_form": "influx"
             }
           ],
           "created_at": "2026-08-29T12:00:40.836638+00:00",
-          "due_tick": 999283,
+          "due_tick": 999423,
           "id": "fc7abba39f",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-30T09:30:25.632947+00:00",
-          "pending_msg": 2759,
+          "last_sent_at": "2027-01-02T07:30:17.271316+00:00",
+          "pending_msg": 2799,
           "reps": 0,
           "step": 0,
           "word": "influx",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999374,
+      "last_deliver_tick": 999375,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 1,
+      "sent_today": 2,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
