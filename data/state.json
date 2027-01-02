@@ -214,6 +214,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My ex tried to devastate my bank account, but I blocked her card first.",
+              "sentence_ru": "Моя бывшая попыталась опустошить мой банковский счет, но я заблокировал ее карту первым.",
+              "word_form": "devastate"
+            },
+            {
               "sentence": "If you buy another cheap sofa, I will completely devastate your apartment tonight.",
               "sentence_ru": "Если ты купишь ещё один дешёвый диван, я сегодня же ночью разнесу твою квартиру к чертям.",
               "word_form": "devastate"
@@ -232,20 +237,15 @@
               "sentence": "I will devastate your new boyfriend's entire Spotify playlist just like you devastated me.",
               "sentence_ru": "Я опустошу плейлист твоего нового бойфренда в Spotify точно так же, как ты опустошила меня.",
               "word_form": "devastate"
-            },
-            {
-              "sentence": "My ex tried to devastate my bank account, but I blocked his card first.",
-              "sentence_ru": "Мой бывший пытался опустошить мой банковский счет, но я заблокировала его карту первой.",
-              "word_form": "devastate"
             }
           ],
           "created_at": "2026-08-23T22:10:22.099135+00:00",
-          "due_tick": 999326,
+          "due_tick": 999427,
           "id": "d2fb8c3ce3",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-31T07:00:06.016711+00:00",
-          "pending_msg": 2764,
+          "last_sent_at": "2027-01-02T09:30:09.472450+00:00",
+          "pending_msg": 2806,
           "reps": 0,
           "step": 0,
           "word": "devastate",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999378,
+      "last_deliver_tick": 999379,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1520,6 +1520,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "I threw away your things and my dignity altogether at 3 AM.",
+              "sentence_ru": "Я выбросил твои вещи и своё достоинство целиком в три часа ночи.",
+              "word_form": "altogether"
+            },
+            {
               "sentence": "Tomorrow your ex will lose their mind and vanish altogether, thank god.",
               "sentence_ru": "Завтра твой бывший сойдет с ума и исчезнет нахрен целиком, слава богу.",
               "word_form": "altogether"
@@ -1538,20 +1543,15 @@
               "sentence": "If we count your screw-ups, you've ruined the Q3 report altogether, Gary.",
               "sentence_ru": "Если посчитать твои косяки, ты полностью завалил отчет за третий квартал, Гэри.",
               "word_form": "altogether"
-            },
-            {
-              "sentence": "Your terrible loud music has altogether destroyed my Sunday morning peace, idiots!",
-              "sentence_ru": "Ваша ужасная громкая музыка полностью уничтожила мой покой воскресным утром, идиоты!",
-              "word_form": "altogether"
             }
           ],
           "created_at": "2026-08-29T12:05:00.451769+00:00",
-          "due_tick": 999327,
+          "due_tick": 999427,
           "id": "56692d5953",
           "lang": "en",
           "lapses": 4,
-          "last_sent_at": "2026-12-31T07:30:09.855669+00:00",
-          "pending_msg": 2767,
+          "last_sent_at": "2027-01-02T09:30:10.549291+00:00",
+          "pending_msg": 2807,
           "reps": 0,
           "step": 0,
           "word": "altogether",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999378,
+      "last_deliver_tick": 999379,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 5,
+      "sent_today": 6,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
