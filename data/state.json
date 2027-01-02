@@ -378,6 +378,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That weird smell in the elevator is an acquired taste, deal with it.",
+              "sentence_ru": "Этот странный запах в лифте — приобретенный вкус, смиритесь с этим.",
+              "word_form": "acquired"
+            },
+            {
               "sentence": "That acquired taste for expensive caviar completely ruined my broke student budget.",
               "sentence_ru": "Эта приобретенная тяга к дорогой икре окончательно уничтожила мой студенческий бюджет нищеброда.",
               "word_form": "acquired"
@@ -396,20 +401,15 @@
               "sentence": "I acquired this cursed antique mirror just to piss off my mother-in-law.",
               "sentence_ru": "Я приобрел это проклятое антикварное зеркало только чтобы взбесить тещу.",
               "word_form": "acquired"
-            },
-            {
-              "sentence": "I have acquired a new addiction to ignoring your late-night drunk texts forever.",
-              "sentence_ru": "Я приобрел новую зависимость — вечно игнорировать твои пьяные ночные смски.",
-              "word_form": "acquired"
             }
           ],
           "created_at": "2026-08-24T22:26:20.645634+00:00",
-          "due_tick": 999281,
+          "due_tick": 999422,
           "id": "4a1a6fb462",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-30T08:30:27.286803+00:00",
-          "pending_msg": 2754,
+          "last_sent_at": "2027-01-02T07:00:14.420492+00:00",
+          "pending_msg": 2796,
           "reps": 0,
           "step": 0,
           "word": "acquired",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999347,
+      "last_deliver_tick": 999374,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1151,6 +1151,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My angry ex-wife managed to emerge from my toaster during breakfast.",
+              "sentence_ru": "Моя злая бывшая жена умудрилась вылезти из моего тостера во время завтрака.",
+              "word_form": "emerge"
+            },
+            {
               "sentence": "My ex had to emerge from the bushes right when I looked like a hot mess.",
               "sentence_ru": "Мой бывший должен был вылезти из кустов именно тогда, когда я выглядел как полная катастрофа.",
               "word_form": "emerge"
@@ -1169,20 +1174,15 @@
               "sentence": "A very judgemental cat managed to emerge from my secret snack drawer.",
               "sentence_ru": "Крайне осуждающий кот умудрился вылезти из моего секретного ящика с едой.",
               "word_form": "emerge"
-            },
-            {
-              "sentence": "You should emerge from the kitchen before I eat your leather shoes, human.",
-              "sentence_ru": "Тебе стоит вылезти из кухни, пока я не сожрал твои кожаные туфли, кожаная.",
-              "word_form": "emerge"
             }
           ],
           "created_at": "2026-08-29T11:58:28.644560+00:00",
-          "due_tick": 999282,
+          "due_tick": 999422,
           "id": "f8c593a6d8",
           "lang": "en",
           "lapses": 6,
-          "last_sent_at": "2026-12-30T09:00:14.341831+00:00",
-          "pending_msg": 2757,
+          "last_sent_at": "2027-01-02T07:00:17.341516+00:00",
+          "pending_msg": 2797,
           "reps": 0,
           "step": 0,
           "word": "to emerge",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999347,
+      "last_deliver_tick": 999374,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 0,
+      "sent_today": 1,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
