@@ -255,6 +255,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My talking potato tried to discorage me from eating French fries, but I showed it no mercy.",
+              "sentence_ru": "Моя говорящая картошка пыталась отговорить меня есть картофель фри, но я не проявил к ней жалости.",
+              "word_form": "discorage"
+            },
+            {
               "sentence": "I try not to discorage you from crying, but can you do it outside my cubicle?",
               "sentence_ru": "Я стараюсь не отговаривать тебя плакать, но можно делать это за пределами моего отсека?",
               "word_form": "discorage"
@@ -273,20 +278,15 @@
               "sentence": "Mars will discourage you from robbing banks tomorrow, but do it anyway.",
               "sentence_ru": "Марс отговорит тебя грабить банки завтра, но всё равно сделай это.",
               "word_form": "discourage"
-            },
-            {
-              "sentence": "My ex tried to discorage me from eating pizza in bed, so I dumped him.",
-              "sentence_ru": "Мой бывший пытался отговорить меня жрать пиццу в постели, так что я его бросила.",
-              "word_form": "discorage"
             }
           ],
           "created_at": "2026-08-23T22:10:30.499749+00:00",
-          "due_tick": 999328,
+          "due_tick": 999429,
           "id": "f99b1c1135",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-31T08:00:12.870270+00:00",
-          "pending_msg": 2768,
+          "last_sent_at": "2027-01-02T10:30:25.577975+00:00",
+          "pending_msg": 2810,
           "reps": 0,
           "step": 0,
           "word": "discorage",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999380,
+      "last_deliver_tick": 999381,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1602,6 +1602,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "My cheap blender started to seize up the second time I tried to crush ice.",
+              "sentence_ru": "Мой дешевый блендер начал заклинивать уже во второй раз, когда я попытался колоть лед.",
+              "word_form": "seize up"
+            },
+            {
               "sentence": "My cheap blender started to seize up the second I dumped frozen berries into it.",
               "sentence_ru": "Мой дешёвый блендер начал заклинивать в тот момент, когда я закинул туда замороженные ягоды.",
               "word_form": "to seize up"
@@ -1620,20 +1625,15 @@
               "sentence": "Robot dictator's knees suddenly seize up live on air while executing a clumsy breakdance.",
               "sentence_ru": "Колени робота-диктатора внезапно заклинило в прямом эфире во время исполнения неловкого брейк-данса.",
               "word_form": "seize up"
-            },
-            {
-              "sentence": "My knees always seize up when grandma tries to teach me her aggressive techno dance.",
-              "sentence_ru": "Мои колени вечно заклинивает, когда бабушка пытается научить меня своему агрессивному техно-танцу.",
-              "word_form": "seize up"
             }
           ],
           "created_at": "2026-08-29T12:05:26.408952+00:00",
-          "due_tick": 999329,
+          "due_tick": 999429,
           "id": "b7d191b063",
           "lang": "en",
           "lapses": 2,
-          "last_sent_at": "2026-12-31T08:30:16.065374+00:00",
-          "pending_msg": 2771,
+          "last_sent_at": "2027-01-02T10:30:26.897239+00:00",
+          "pending_msg": 2811,
           "reps": 0,
           "step": 0,
           "word": "to seize up",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999380,
+      "last_deliver_tick": 999381,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 7,
+      "sent_today": 8,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
