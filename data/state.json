@@ -50,6 +50,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "That cheeky smile of yours still haunts me, but I am blocking you anyway.",
+              "sentence_ru": "Твоя наглая улыбка всё ещё преследует меня, но я всё равно тебя блокирую.",
+              "word_form": "cheeky"
+            },
+            {
               "sentence": "That was a very cheeky move, stealing my salmon while I glared at you.",
               "sentence_ru": "Это был очень дерзкий ход — украсть мой лосось, пока я сверлил тебя взглядом.",
               "word_form": "cheeky"
@@ -68,20 +73,15 @@
               "sentence": "That cheeky neighbor parked his trash can right in front of my garage again!",
               "sentence_ru": "Этот наглый сосед опять поставил свой мусорный бак прямо перед моим гаражом!",
               "word_form": "cheeky"
-            },
-            {
-              "sentence": "That cheeky raccoon stole my sandwich and winked at me.",
-              "sentence_ru": "Этот наглый енот украл мой бутерброд и подмигнул мне.",
-              "word_form": "cheeky"
             }
           ],
           "created_at": "2026-08-23T22:06:34.955180+00:00",
-          "due_tick": 999284,
+          "due_tick": 999425,
           "id": "2a07714536",
           "lang": "en",
           "lapses": 0,
-          "last_sent_at": "2026-12-30T10:00:19.199651+00:00",
-          "pending_msg": 2760,
+          "last_sent_at": "2027-01-02T08:30:24.785283+00:00",
+          "pending_msg": 2802,
           "reps": 0,
           "step": 0,
           "word": "cheeky",
@@ -870,11 +870,11 @@
       "chat_id": 1090554427,
       "created_at": "2026-08-23T22:02:49.329232+00:00",
       "lang": "en",
-      "last_deliver_tick": 999376,
+      "last_deliver_tick": 999377,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
@@ -1274,6 +1274,11 @@
           "archived": false,
           "cache": [
             {
+              "sentence": "By and large, your trash bags in the hallway are disgusting, so clean this garbage up.",
+              "sentence_ru": "В целом, ваши мусорные пакеты в коридоре отвратительны, так что уберите этот мусор.",
+              "word_form": "By and large"
+            },
+            {
               "sentence": "By and large, mutant raccoons now control the entire subway system.",
               "sentence_ru": "В целом, мутировавшие еноты теперь контролируют всю систему метрополитена.",
               "word_form": "By and large"
@@ -1292,20 +1297,15 @@
               "sentence": "By and large, my life is just a circus burning down with me inside.",
               "sentence_ru": "В общем и целом, моя жизнь — это просто цирк, который горит вместе со мной внутри.",
               "word_form": "By and large"
-            },
-            {
-              "sentence": "By and large, my life is just a circus burning to the ground.",
-              "sentence_ru": "В общем и целом, моя жизнь — это просто цирк, который горит дотла.",
-              "word_form": "By and large"
             }
           ],
           "created_at": "2026-08-29T12:00:57.855772+00:00",
-          "due_tick": 999285,
+          "due_tick": 999425,
           "id": "c1cf472110",
           "lang": "en",
           "lapses": 5,
-          "last_sent_at": "2026-12-30T10:30:20.052244+00:00",
-          "pending_msg": 2763,
+          "last_sent_at": "2027-01-02T08:30:34.651466+00:00",
+          "pending_msg": 2803,
           "reps": 0,
           "step": 0,
           "word": "by and large",
@@ -1725,11 +1725,11 @@
       "chat_id": 729233651,
       "created_at": "2026-08-23T22:06:06.432499+00:00",
       "lang": "en",
-      "last_deliver_tick": 999376,
+      "last_deliver_tick": 999377,
       "max_per_day": 8,
       "paused": false,
       "sent_date": "2027-01-02",
-      "sent_today": 3,
+      "sent_today": 4,
       "stage": "ready",
       "tz": "Europe/Moscow",
       "window": [
